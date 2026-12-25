@@ -1,0 +1,50 @@
+<section id="generalize"><span class="eyeline">06　/　INDEPENDENT SYNTHETIC SPLITS</span>
+<h2>概率校准得更好，能否排出更好的异常顺序？</h2>
+<p>在 201.6 万训练窗对应的正式发行版中，选取 validation、test 各 192 个八通道、2,048 点的完整等间隔窗口。每个划分四类机制各 48 个不同结构世界，使用公开输入和已知逐点目标。仅在合成 validation 拟合诊断读出。以下合成测试按所有已知时间点合并计算，AP 为平均精度，不能与 TSB 的逐文件 VUS-PR 直接比较。</p>
+<h3>训练和推理用的参照不相同</h3>
+<p>生成器用去除预热段后、裁窗之外的前 64 个健康网格内各通道实际可见值计算中心和尺度，之后裁剪至 ±30。训练加载不再做第二次标准化。发布推理使用各倍率整窗，参照可能包含异常。把已裁剪的合成输入在原倍率再次做整窗归一，平均绝对 logit 改变 0.513，正常均值从 −3.695 升到 −3.361；AP 从 76.35% 变为 77.22%。这表明参照会改变输出，不足以认定整窗一定更差。重标准化不能逆转原有裁剪。</p>
+<h3>把“概率不准”和“信息丢失”分开</h3>
+<p>同一段 2,048 点分别按 d 取均值，每路重新归一化，原生每格输出按块复制，不做最大值恢复。在有效点上用交叉熵拟合 z′<sub>d</sub>＝a<sub>d</sub> z<sub>d</sub>＋b<sub>d</sub>，要求 a<sub>d</sub>≥0。六路得到的斜率都为正，单路排序保持不变。负对数似然 NLL 衡量真实标签下的对数损失，Brier 衡量预测概率与二值标签的均方差。</p>
+__SYN__
+<p>从 1× 到 32×，正常与异常平均 logit 的间隔从 4.49 缩小到 1.61，AP 从 77.22% 降到 37.57%。粗化后，瞬时扰动可被平均，同一格还可能覆盖不同标签。整窗归一不能恢复已丢失的时间细节。也不能仅凭这个实验判定长上下文无用，这里两端物理区间相同。将统计槽全部置零后，原倍率 AP 只剩 42.11%，所以直接删除统计分支风险很高。</p>
+<h3>把合成验证集学到的系数原封不动迁往 180 个文件</h3>
+__MOVE__
+<p>逐倍率仿射修正后，恢复前单路平均 Brier 从 0.07896 降至 0.07168，NLL 从 0.28867 降至 0.28734。两者按文件、倍率等权，先对每路做 Sigmoid。校准改善了总体概率损失，跨路融合排名却下降。给现行系统再叠加这组仿射修正也只有 55.36%。</p>
+<details><summary>联合读出为什么在合成测试上涨，在实测迁移时却下降？</summary>
+<p>直接以六路对齐 logit 为输入，拟合 p＝σ(b＋∑a<sub>d</sub>z<sub>d</sub>)，所有 a 非负，联合最小化逐点交叉熵。在按块复制、12d 恢复两种定义下分别独立拟合。推理以融合 logit 作排序分数。TSB-AD-M 评测不参与拟合。</p>
+__JOINT__
+<p>两组读出都把 32× 系数压到零。相同 2,048 原始点下，32× 只剩 64 格，容易丢掉细节。在长序列上，32× 还承担 65,536 个原始点的上下文，这种价值在训练这两个读出时没有体现。该差异与迁移失败相符。不同噪声、事件时长和标签也有可能造成迁移差异，尚不能把失败唯一归因于长度。</p></details>
+<div class="note amber"><b>为什么更有理论依据的校准也未必提高 VUS-PR？</b> 预测同一个二值目标时，严格适当的概率损失约束条件概率。跨路融合还受各路遗漏信息、误差依赖以及尺度互补性影响。若二值标签后验为 p＝σ(z)，Softplus(z)＝−log(1−p)，六路均值对应六个正常概率几何平均的负对数，本身没有给出联合后验。即使每一路边缘可靠，也不能由此推出融合最优。</div>
+</section>
+<section id="nextsteps"><span class="eyeline">07　/　PROPOSED ARCHITECTURE</span>
+<h2>从输入、时间坐标和训练目标三处修正</h2>
+<p>下面是下一版的可检验改动。当前验证的是问题机制和冻结模型的反事实，未训练新主干。每一步独立对照，沿用相同样本顺序和相同预算，避免把新数据、新主干与后处理混在一起。</p>
+<h3>第一步　把单位不变性做成输入契约</h3>
+<p>在生成器、训练、评测三端共用同一实现。每通道只用有效样本，在高精度下计算中位数 m、IQR q 和绕中位数的 RMS r。无有效点保持缺失掩码，r＝0 则有效点返回零。先以本次实测的 q&gt;0 时取 q/1.349，否则取 r 作为对照。另测连续版本，防止近零 q 把普通跳变放大到饱和。</p>
+<div class="math">s(x) ＝ √[(q / 1.349)² ＋ λ² r²]　　r² ＝ mean[(x − m)²]　　u ＝ clip((x − m) / s, −30, 30)</div>
+<p>λ 是严格为正的无量纲系数，只在合成验证集确定。对任意 a&gt;0，s(ax+b)＝a·s(x)，因此 u 在正仿射换算下不变。常量、稀疏开关、近零 IQR、零偏和有限精度是必测边界。若工程量程本身有物理意义，可额外提供经相同单位换算的标称量程比。不要把未处理的原始幅度从统计分支绕回主干。</p>
+<h3>第二步　让时间分辨率可见，同时保留原生统计</h3>
+<p>对外部倍率 d、内部步幅 s∈{1,8,32}、原采样间隔 Δt，显式传入 log₂ d 和实际 patch 覆盖时长 log(8sdΔt/Δt₀)。时间单位未知时只用原始采样点计数，尾块使用实际计数。把尺度嵌入通过零初始化的增量仿射层分别作用于值分支和统计分支，再进入共享主干。时间坐标还要用于 ATF 对齐。保持现有 8 项统计，增加池化前后能量保留率。</p>
+<div class="math">ρ ＝ ∑<sub>b</sub> n<sub>b</sub>(x̄<sub>b</sub>−x̄)² / ∑<sub>t</sub>(x<sub>t</sub>−x̄)²　　0 ≤ ρ ≤ 1</div>
+<p>在每个支持段内用原始有效点构造互不重叠的块 b，n<sub>b</sub> 为有效数。方差分解保证上述界和单位不变性。常量段令 ρ＝1 并提供常量标志。该量刻画块均值保留的方差，不能直接当作异常可见概率。训练时需在原始分块前计算，兼顾毛刺和长平台。</p>
+<h3>第三步　先规定每路分数的含义，再学习何时信任它</h3>
+<p>用同一个底层过程生成两种配对视图。一类共享原始时间范围，分辨率不同。另一类保留相同格数，围绕同一查询点读取长短不同的上下文。真正的 32× 满窗需 65,536 个连续原始点，原有短裁窗无法提供。应在同一世界延长生成，在裁切前构造嵌套视图，保留同一干预、时间戳和缺失标志，禁止直接拼接独立窗口。</p>
+<div class="math">q<sub>db</sub> ＝ ∑<sub>t∈b</sub> m<sub>t</sub> y<sub>t</sub> / ∑<sub>t∈b</sub> m<sub>t</sub>　　 p<sub>t</sub> ＝ ∑<sub>d</sub> w<sub>dt</sub> σ(z<sub>d,b(t)</sub>)<br>w<sub>dt</sub> ＝ softmax<sub>d</sub> g(h<sub>dt</sub>, log₂ d, ρ<sub>dt</sub>, 有效覆盖率)</div>
+<p>m 标记目标已知点。无已知点的块跳过辅助监督。用有效点数加权的块占比 BCE，严格等价于对块内相同 logit 重复逐点 BCE，因为 BCE 对目标是仿射函数。这样粗路的输出表示块内异常占比，不把一个脉冲标成整段异常。主目标仍为逐点 BCE，辅助项先在每路按有效点归一，再跨路取均值。根因与重建目标保持原定义。门控只读取输入和表征，不使用标签或来源名称；以直接对齐的概率混合作为无后校正版本，同时保留原 12d 对照。不能把最大传播后的分数重新解释成占比。</p>
+<h3>第四步　检验 GW-SRSA 是否值得改成有向关系建模</h3>
+<p>优先保留 G，先把“读取多少”和“读取谁”分开。控制相同行总量，对比原 G、等非对角均值和去公共方向的键 Gram。用中心化前后独立噪声与已知副本之间的区分度、真实根因 MRR 和检测 VUS-PR 共同决策。若需要传播解释，在独立分支以正向滞后匹配键，明确滞后符号与物理时间。先验证父节点、反向边、共同驱动和干预前后响应，再决定是否引入图监督。只在合成过程中直接受观测、可辨认的边上定义辅助任务，不能把真实数据的注意力图称作因果真值。</p>
+<div class="note"><b>验收顺序</b>　先要求等价换算前后的归一输入在数值容差内一致，再检查健康点尾部、短事件召回、长事件中段覆盖、合成留出 NLL 和分来源 VUS-PR。优先看无后校正版本，最后单列现行校正能增加多少。用新的世界、长度、故障模板和未参与设计的真实来源定案。当前 180 条已被反复查看，只作回归检查。</div>
+</section>
+<section id="evidence"><span class="eyeline">08　/　REPRODUCIBILITY</span>
+<h2>实验清单与复现</h2>
+<p>全部结论对应同一 19k 权重，未改公开仓库、模型文件或推理默认值。回放使用冻结的原始六路 logits。路由取自完整网络，逐层干预使用部署检测路径。不同精度下的配对只在同一运行内部比较。所有图表和切换数据已嵌入 HTML，以下链接指向随报告附带的文件。</p>
+<div class="scroller"><table><thead><tr><th>问题</th><th>实验程序</th><th>明细与复现</th></tr></thead><tbody>
+<tr><td>亲和与冗余</td><td><a href="sg/probe.py">取矩阵</a> · <a href="sg/align.py">图对齐</a> · <a href="sg/analyze.py">探针</a></td><td><a href="sg/README.md">步骤</a> · <a href="sg/heads.csv">384 单元</a> · <a href="sg/matrices.json">样例矩阵</a></td></tr>
+<tr><td>六路分布</td><td><a href="population.py">归档回放</a></td><td><a href="population.csv">180 文件</a> · <a href="cal/streams.csv">1,080 路</a></td></tr>
+<tr><td>冻结干预</td><td><a href="intervene.py">同区间</a> · <a href="equal_length.py">同格数</a></td><td><a href="pairs.csv">310 对</a> · <a href="fixed.csv">108 对</a></td></tr>
+<tr><td>计量单位</td><td><a href="unit/census.py">普查</a> · <a href="unit/paths.py">分支替换</a></td><td><a href="unit/README.md">步骤</a> · <a href="unit/paired_results.csv">完整序列</a> · <a href="unit/paths.csv">路径</a></td></tr>
+<tr><td>校正与统计</td><td><a href="cal/policy.py">候选</a> · <a href="cal/intervene.py">干预</a></td><td><a href="cal/README.md">步骤</a> · <a href="cal/methods.csv">48 列</a> · <a href="cal/interventions.csv">14 列</a></td></tr>
+<tr><td>合成到真实</td><td><a href="transfer.py">仿射</a> · <a href="joint.py">联合</a> · <a href="transfer_tsb.py">迁移</a></td><td><a href="transfer.csv">合成</a> · <a href="affine_transfer.csv">真实</a> · <a href="joint.json">系数</a></td></tr>
+</tbody></table></div>
+<p class="mini"><a href="README.md">复现总说明</a>　·　<a href="https://github.com/ayumurephael/Multi-resolution-TRACE/tree/556e27debad99c552b36abae6d092ef274215bec">主模型 556e27d</a>　·　<a href="https://github.com/ayumurephael/TSB-AD/tree/2f1dde402ded4b2e8ca77703b7bd53e97c9bf102/TSB_AD/models">推理版本 2f1dde4</a>　·　<a href="https://github.com/ayumurephael/Data-Generator/tree/3b31e5a33301e04f8606b601302814d08711d55e/sster_data">生成器 3b31e5a</a>　·　<a href="https://huggingface.co/ayumurephael/MR-TRACE-19k">权重</a></p>
+</section>

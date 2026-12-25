@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MR-TRACE 19k｜通道路由、单位与跨倍率诊断</title><style>__CSS__</style></head>
+<body><header id="start"><div class="wrap">
+<div class="eyebrow"><span>MR-TRACE(ZS)　/　19,000 STEPS</span><span>TSB-AD-M　×　结构因果合成数据</span></div>
+<h1>跨倍率的分数为何失衡？</h1>
+<p>同一段时序，换计量单位、改变采样间隔，或者换一组参与路由的传感器，模型还能作出相同判断吗？本报告用冻结权重逐项改变输入和中间量，追踪变化从哪里出现，又怎样影响最终排名。</p>
+</div></header>
+<nav><div class="wrap"><a href="#start">结论</a><a href="#sg-probe">01　S 与 G</a><a href="#view">02　逐文件</a><a href="#mechanism">03　倍率干预</a><a href="#unit">04　单位</a><a href="#calibration">05　校正</a><a href="#generalize">06　迁移</a><a href="#nextsteps">07　重设计</a><a href="#evidence">复现</a></div></nav>
+<main>
+<div class="cards">
+<a href="#sg-probe"><span>能否把通道路由当作因果图？</span><b>49.70% 辨向准确率</b><span>亲和度 S 几乎无法辨向。G 确实减少了被读取的键之间的重复，但无法解释为原始传感器的冗余度。</span></a>
+<a href="#unit"><span>同一数据换单位会怎样？</span><b>94.83% → 1.33%</b><span>SMAP 166 只缩小一个通道就发生检测性能骤降。修正除数能消除单位影响，跨倍率分数差异仍然存在。</span></a>
+<a href="#calibration"><span>55.79% 的增量来自哪里？</span><b>87.36% 来自 GHL</b><span>相对 12d 恢复后直接融合，23 条 GHL 文件贡献了 7.03 个百分点中的 6.14 个。没有发现可稳妥替换现行方案的校正。</span></a>
+</div>
+<div class="note"><strong>建议先改输入和时间尺度建模，保留现行校正作为比较基准。</strong> 统计特征会放大跨倍率偏移，同时承载了大量检测信息。应给模型提供采样间隔、真实时间支持和池化损失，并让各路预测同一时间目标。直接删除统计特征或统一拉齐六路分布均有明显风险。<a href="#nextsteps">查看架构改动和验收方式</a></div>
+__SG__
+<section id="view"><span class="eyeline">02　/　180 SEQUENCES</span>
+<h2>恢复前六路已存在偏差</h2>
+<p>先区分三个尺度。外部视图按 d＝1、2、4、8、16、32 对整条序列做非重叠块均值。每个视图独立切窗、逐通道归一化，输入最多 2,048 格，步长 512 格。网络内部另外使用 1、8、32 倍特征，ATF 融合后只由细尺度头打分。下文的 12d 只表示恢复分数的覆盖宽度。</p>
+<div class="route">
+<div><strong>原倍率</strong><em>35.176%</em><br><small>只使用 d＝1 原生 logit</small></div>
+<div><strong>六路对齐</strong><em>47.438%</em><br><small>按块复制到原长，再 Softplus 等权平均</small></div>
+<div><strong>重叠最大值</strong><em>48.766%</em><br><small>1× 不变，其他路按 12d 恢复再平均</small></div>
+<div><strong>现行推理</strong><em>55.791%</em><br><small>恢复后按整条序列统计选择强或轻分支</small></div>
+</div>
+<p class="mini">同档案回放，VUS-PR ↑ 为 180 文件等权均值。共 19,588,816 个时间点、17 个来源、164 个不同输入哈希。原倍率采用原生 logit，后续各项均为独立完整评分。该顺序下的增量依赖对照定义。</p>
+<h3>逐条检查分数分布与各路贡献</h3>
+<div class="ctrl"><label><span>来源</span><select id="source"></select></label><label><span>排序</span><select id="by"><option value="f">文件顺序</option><option value="gap">恢复前均值跨度最大</option><option value="tail">恢复前 P99 跨度最大</option><option value="gain">校正增益最大</option><option value="loss">校正退化最大</option></select></label><label class="grow"><span>当前序列</span><select id="file"></select></label><button id="prev">上一条</button><button id="next">下一条</button></div>
+<div class="ctrl"><label><span>左图统计量</span><select id="measure"><option value="0">正常点平均 logit</option><option value="2">正常点 P99 logit</option><option value="4">异常点平均 logit</option></select></label><strong id="labelFile"></strong></div>
+<div class="readouts" id="readouts"></div>
+<div class="duo">
+<figure class="heroPlot"><strong>单路 logit · 最大值恢复前后</strong><div id="pairedPlot"></div><figcaption><b style="color:#365d8d">● 按块重复</b>　<b style="color:#bc5a2b">● 最大值恢复</b>　数值为校正之前的输出。</figcaption></figure>
+<figure class="heroPlot"><strong>异常点的分数份额 · 校正前后</strong><div id="sharePlot"></div><figcaption><b style="color:#365d8d">■ 恢复后直接融合</b>　<b style="color:#bc5a2b">■ 现行融合</b>　分母为全部异常点、全部路的加权分数之和。</figcaption></figure>
+</div>
+<div class="scroller"><table><thead><tr><th>倍率</th><th>参考长度</th><th>正常均值 · 前</th><th>后</th><th>正常 P99 · 前</th><th>后</th><th>异常均值 · 前</th><th>后</th><th>单路 VUS-PR ↑</th><th>正常份额 · 前</th><th>后</th></tr></thead><tbody id="caseRows"></tbody></table></div>
+<p class="mini">左侧六列比较最大值恢复前后。单路 VUS-PR 使用恢复后未校正的分数。末两列是正常点的分数份额，对比直接融合和现行融合。参考长度达标表示该路拥有至少 16,384 个原生格。标签只用于分层统计和评测。</p>
+<h3>分布中心与高分尾部受到了不同影响</h3>
+<p>每个文件先取六路在同一组正常点上的均值或 P99，再用最大值减最小值，最后对文件等权平均。最大值恢复前，正常均值的平均跨度为 <b>0.991</b>，77 条超过 1。恢复后降到 <b>0.954</b>，59 条超过 1。P99 的平均跨度却由 <b>2.061 增到 2.221</b>。排除距任一标注事件不超过 224 点的位置后，仍有正常点的 169 个文件均值跨度为 1.049 → 1.006。此操作只隔离附近的最大值扩散，模型窗口仍可能看见远处事件。</p>
+<p>归并滑窗时先平均落在同一格的 logits。恢复时对覆盖 t 的区间 [c−6d, c+6d) 取最大值，c 是分块实际中心。相比按块复制，五个降采样路逐文件计算后平均有 90.98% 的位置变高，无位置降低。若候选同分布且独立，最大值分布为 F(z)<sup>m</sup>，尾部会向高值移动。真实相邻格相关，m 还受边界影响，这只能解释移位方向，不能据此硬套 12 个独立样本。</p>
+</section>
+<section id="mechanism"><span class="eyeline">03　/　CONTROLLED INTERVENTIONS</span>
+<h2>同一段信号，改变一次采样到底改变了什么？</h2>
+<p>先固定覆盖的物理区间，再固定网络看到的格数。两项对照相互补充，均在最大值恢复和后校正之前测量，使用 19k 检测网络 FP32 前向。这里比较每次干预后的原始 logit 差异，不把差异缩小直接视为性能提升。</p>
+<h3>实验 A　固定原始 2,048 点</h3>
+<p>从 TSB-AD-M 选择长度至少 2,048、通道不超过 128 的文件，按内容去重后共 155 条、16 个来源。每条取居中、起点对齐 32 点的窗口。选择窗口不读取标签。每个文件计算一次逐点绝对差均值，再跨文件平均。</p>
+<div class="route"><div><strong>A　原始输入</strong>以原始窗的中位数和 IQR 归一化。</div><div><strong>B　只变平滑</strong>分块取均值，沿用 A 的统计量并把每格复制 d 次。</div><div><strong>C　重算统计量</strong>先对块均值重新归一化，再重复到原长度。</div><div><strong>D　压缩时间轴</strong>直接输入 C 的未重复值。将输出复制 d 次与 A 对齐。</div></div>
+__PAIR__
+<p>32× 的 B→C 已能改变 0.420 个 logit，但 C→D 在数值相同、重复次数不同的情况下仍然改变 1.153。去掉重复值同时改变了 patch 数、物理感受野、统计块和位置编码。D 只有 64 格，即 8 个细 patch。这些影响不能归给单一模块。各段变化会相互抵消，绝对差不能相加分摊贡献。</p>
+<details><summary>冻结网络中分别绕过 ATF、统计输入、关系流和时间流</summary>
+__CUT__
+<p>上表用每窗两路平均 logit 的绝对差，区别于实验 A 主表逐点取绝对值。原路扰动衡量在 d＝1 端相对未修改模型的逐点绝对差。关系流从零开始且后续无偏置，切断所有 GW 跨通道输出与在 ATF 后把关系半部置零在 310 对上得到相同的汇总值。PMA 仍能跨通道读取。取消关系流扩大了倍率偏移，把问题单归因于 GW-SRSA 与这项干预不符。绕过 ATF 在原倍率就带来 1.37 的改动，无法用它干净隔离某个内部尺度。</p></details>
+<h3>实验 B　固定输入 2,048 格，换成更长的真实上下文</h3>
+<p>取上述样本中足够长的 76 条、10 个来源。比较中间 2,048 点与覆盖它的 65,536 点按 32 取均值后的 2,048 格。两端独立做发布版归一化。对照组再生成 16 对八通道独立高斯白噪声及对应的 16 对 AR(1) 信号，系数 0.99，创新标准差 √(1−0.99²)，零初态。合成对照没有异常事件。</p>
+<div class="duo"><div class="box"><b>平均绝对差 · 两端窗口均值</b>__FIXBARS__</div><div class="box"><b>同边际尺度下的时间结构</b>__FCONTROLS__<p class="mini">Δ₁ 为细尺度 8 格统计槽的一阶平均绝对差分。跨窗口、通道与 patch 取平均。最后一列比较两端窗口平均 logit。</p></div></div>
+<p>白噪声取均值再归一化后仍近似白噪声。AR 信号相邻原点高度相似，32 倍均值间隔下相关性改变，差分与局部标准差随之变化。<b>仅改变时间结构，未引入任何异常，也能重现显著的 logit 偏移。</b>真实文件的 15 个全正常长窗同样有 0.705 的平均绝对差，统计量置零后为 0.379。</p>
+<details><summary>统计特征到底是哪一组在起作用？</summary>__FIXED__<p>把每个待测统计槽在两端输入中同时置零，其余 token 内容保持原样。真实窗口中删除全部统计量会使平均窗内标准差从 1.039 降到 0.512。单删一组的结果依赖输入类型，例如去掉差分会扩大 AR 对照的偏移。各槽存在交互，不能相加。<a href="#generalize">合成测试还显示检测能力明显下降。</a></p></details>
+<div class="note"><b>源码中的时间单位丢失。</b> 外部视图进入网络后，时钟都从 0 按 1 递增。位置编码还会除以相邻有效步长的中位数。主干可以借助数据内容间接猜测倍率，但得不到明确的外部 d。传入等比例放大的时钟也可能在归一后抵消。内部统计槽用 8、64、256 格，折回原序列覆盖 8d、64d、256d 个点。相同统计数值的物理含义会改变。</div>
+</section>
+__UNIT__
+__CAL__
+__TAIL__
+</main><footer class="wrap">MR-TRACE(ZS)　·　冻结权重诊断　/　可离线交互　<a href="#start">返回顶部</a></footer><script>__JS__</script></body></html>

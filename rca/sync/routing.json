@@ -1,0 +1,1214 @@
+{
+  "summary": {
+    "tau": [
+      0.091436,
+      2.540859,
+      5.225312
+    ],
+    "threshold": [
+      -0.298396,
+      -0.202018,
+      -0.107069
+    ],
+    "gamma": [
+      0.923399,
+      0.984776,
+      1.068601
+    ],
+    "negative_thresholds": 128,
+    "orthogonal_1": {
+      "bound": 0,
+      "null": [
+        0.685468,
+        0.794564,
+        0.897441
+      ]
+    },
+    "orthogonal_7": {
+      "bound": 123,
+      "null": [
+        0.0,
+        0.0,
+        0.282084
+      ]
+    },
+    "orthogonal_9": {
+      "bound": 127,
+      "null": [
+        0.0,
+        0.0,
+        0.076965
+      ]
+    },
+    "orthogonal_15": {
+      "bound": 128,
+      "null": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "orthogonal_31": {
+      "bound": 128,
+      "null": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "heads": [
+    {
+      "layer": 1,
+      "head": 0,
+      "slot": 0,
+      "tau": 0.10131379269709095,
+      "threshold": -0.18183493705673096,
+      "gamma": 1.0463537836131396,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 1,
+      "head": 0,
+      "slot": 1,
+      "tau": 0.4167538356909743,
+      "threshold": -0.16288824526945744,
+      "gamma": 1.0686014991402597,
+      "unit_gram_equal_zero_donor_count": 7
+    },
+    {
+      "layer": 1,
+      "head": 1,
+      "slot": 0,
+      "tau": 0.7638825650847547,
+      "threshold": -0.2211534797991735,
+      "gamma": 0.9979935479568113,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 1,
+      "head": 1,
+      "slot": 1,
+      "tau": 1.067711398678946,
+      "threshold": -0.1985469714235256,
+      "gamma": 1.007428865808318,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 1,
+      "head": 2,
+      "slot": 0,
+      "tau": 1.462592420281305,
+      "threshold": -0.1884507567059336,
+      "gamma": 1.022727828684162,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 1,
+      "head": 2,
+      "slot": 1,
+      "tau": 1.7666240430467623,
+      "threshold": -0.19018950235245016,
+      "gamma": 1.019184266524101,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 1,
+      "head": 3,
+      "slot": 0,
+      "tau": 2.083420483374397,
+      "threshold": -0.21965281302087533,
+      "gamma": 0.9805057104830253,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 1,
+      "head": 3,
+      "slot": 1,
+      "tau": 2.341870637673896,
+      "threshold": -0.1751595285017792,
+      "gamma": 1.0156859879318276,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 1,
+      "head": 4,
+      "slot": 0,
+      "tau": 2.6705756731150503,
+      "threshold": -0.17018035810257207,
+      "gamma": 1.0292691367952802,
+      "unit_gram_equal_zero_donor_count": 7
+    },
+    {
+      "layer": 1,
+      "head": 4,
+      "slot": 1,
+      "tau": 2.971822053587021,
+      "threshold": -0.21819274503266292,
+      "gamma": 0.9889754134749498,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 1,
+      "head": 5,
+      "slot": 0,
+      "tau": 3.4380051384628603,
+      "threshold": -0.23942495033744765,
+      "gamma": 0.9732229735462538,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 1,
+      "head": 5,
+      "slot": 1,
+      "tau": 3.8069309078078675,
+      "threshold": -0.2414535751347472,
+      "gamma": 0.9917290584403728,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 1,
+      "head": 6,
+      "slot": 0,
+      "tau": 4.04286226747118,
+      "threshold": -0.1628372859773732,
+      "gamma": 1.0559989682593534,
+      "unit_gram_equal_zero_donor_count": 7
+    },
+    {
+      "layer": 1,
+      "head": 6,
+      "slot": 1,
+      "tau": 4.316981009167692,
+      "threshold": -0.14008221438558732,
+      "gamma": 1.055760247561051,
+      "unit_gram_equal_zero_donor_count": 8
+    },
+    {
+      "layer": 1,
+      "head": 7,
+      "slot": 0,
+      "tau": 4.629831962054146,
+      "threshold": -0.16285652092754072,
+      "gamma": 1.0415630808932832,
+      "unit_gram_equal_zero_donor_count": 7
+    },
+    {
+      "layer": 1,
+      "head": 7,
+      "slot": 1,
+      "tau": 5.023324753220063,
+      "threshold": -0.16788912149425128,
+      "gamma": 1.031605926931875,
+      "unit_gram_equal_zero_donor_count": 7
+    },
+    {
+      "layer": 2,
+      "head": 0,
+      "slot": 0,
+      "tau": 0.10042568814488398,
+      "threshold": -0.2052246571821225,
+      "gamma": 0.9906283965594688,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 2,
+      "head": 0,
+      "slot": 1,
+      "tau": 0.4268867217334567,
+      "threshold": -0.18251896309998486,
+      "gamma": 1.0075150237859216,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 2,
+      "head": 1,
+      "slot": 0,
+      "tau": 0.7655259428286834,
+      "threshold": -0.18903437872998055,
+      "gamma": 1.0270518011517216,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 2,
+      "head": 1,
+      "slot": 1,
+      "tau": 1.1177094168119723,
+      "threshold": -0.21962324289136478,
+      "gamma": 1.0007659998555833,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 2,
+      "head": 2,
+      "slot": 0,
+      "tau": 1.4331742676444537,
+      "threshold": -0.1945435799653251,
+      "gamma": 1.022259837035595,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 2,
+      "head": 2,
+      "slot": 1,
+      "tau": 1.7009209043708133,
+      "threshold": -0.15360662676799994,
+      "gamma": 1.0404243317542181,
+      "unit_gram_equal_zero_donor_count": 7
+    },
+    {
+      "layer": 2,
+      "head": 3,
+      "slot": 0,
+      "tau": 2.1317662833822153,
+      "threshold": -0.22015096288796426,
+      "gamma": 0.9964905077714296,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 2,
+      "head": 3,
+      "slot": 1,
+      "tau": 2.3728483457650325,
+      "threshold": -0.17807136657660866,
+      "gamma": 1.0010841490769704,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 2,
+      "head": 4,
+      "slot": 0,
+      "tau": 2.750490500899806,
+      "threshold": -0.22194729714662093,
+      "gamma": 0.9830103863382349,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 2,
+      "head": 4,
+      "slot": 1,
+      "tau": 3.0539452199742247,
+      "threshold": -0.1848580928903774,
+      "gamma": 1.0251234056574603,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 2,
+      "head": 5,
+      "slot": 0,
+      "tau": 3.3815868235660425,
+      "threshold": -0.23348808917119834,
+      "gamma": 0.980239403980348,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 2,
+      "head": 5,
+      "slot": 1,
+      "tau": 3.7205063068302247,
+      "threshold": -0.254891508585673,
+      "gamma": 0.9733011400183494,
+      "unit_gram_equal_zero_donor_count": 4
+    },
+    {
+      "layer": 2,
+      "head": 6,
+      "slot": 0,
+      "tau": 4.0641050082077435,
+      "threshold": -0.19092462303252994,
+      "gamma": 1.019380716938576,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 2,
+      "head": 6,
+      "slot": 1,
+      "tau": 4.353985315501847,
+      "threshold": -0.18519281382105404,
+      "gamma": 1.0279333845898264,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 2,
+      "head": 7,
+      "slot": 0,
+      "tau": 4.6784455216313185,
+      "threshold": -0.19273213128119832,
+      "gamma": 0.9962782048783658,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 2,
+      "head": 7,
+      "slot": 1,
+      "tau": 5.040761453259071,
+      "threshold": -0.2582046461768475,
+      "gamma": 0.9663125122733113,
+      "unit_gram_equal_zero_donor_count": 4
+    },
+    {
+      "layer": 3,
+      "head": 0,
+      "slot": 0,
+      "tau": 0.10050071962626525,
+      "threshold": -0.17589912019886175,
+      "gamma": 1.0648864867849883,
+      "unit_gram_equal_zero_donor_count": 7
+    },
+    {
+      "layer": 3,
+      "head": 0,
+      "slot": 1,
+      "tau": 0.4341817450234236,
+      "threshold": -0.2280327981737007,
+      "gamma": 0.964671542281166,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 3,
+      "head": 1,
+      "slot": 0,
+      "tau": 0.7588348685259009,
+      "threshold": -0.18078050390674483,
+      "gamma": 1.0165493625114461,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 3,
+      "head": 1,
+      "slot": 1,
+      "tau": 1.0543639231961102,
+      "threshold": -0.12509689934837936,
+      "gamma": 1.0286282485409315,
+      "unit_gram_equal_zero_donor_count": 9
+    },
+    {
+      "layer": 3,
+      "head": 2,
+      "slot": 0,
+      "tau": 1.4060572492093646,
+      "threshold": -0.20819368652715975,
+      "gamma": 0.9759389827352846,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 3,
+      "head": 2,
+      "slot": 1,
+      "tau": 1.6788412519118368,
+      "threshold": -0.1489593208087802,
+      "gamma": 1.010785365742025,
+      "unit_gram_equal_zero_donor_count": 7
+    },
+    {
+      "layer": 3,
+      "head": 3,
+      "slot": 0,
+      "tau": 1.993115804131918,
+      "threshold": -0.22513349326845558,
+      "gamma": 0.9771857585633854,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 3,
+      "head": 3,
+      "slot": 1,
+      "tau": 2.403047993255012,
+      "threshold": -0.18525309327538855,
+      "gamma": 1.0163944144793724,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 3,
+      "head": 4,
+      "slot": 0,
+      "tau": 2.701312880392426,
+      "threshold": -0.16872829785564797,
+      "gamma": 1.0120430017576474,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 3,
+      "head": 4,
+      "slot": 1,
+      "tau": 3.0646230806959345,
+      "threshold": -0.17891560010942326,
+      "gamma": 1.0086497028175436,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 3,
+      "head": 5,
+      "slot": 0,
+      "tau": 3.351671278503667,
+      "threshold": -0.16069538694460628,
+      "gamma": 0.9841227621825701,
+      "unit_gram_equal_zero_donor_count": 7
+    },
+    {
+      "layer": 3,
+      "head": 5,
+      "slot": 1,
+      "tau": 3.696624074273002,
+      "threshold": -0.2287679710148576,
+      "gamma": 0.9612316337070171,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 3,
+      "head": 6,
+      "slot": 0,
+      "tau": 4.010341829008811,
+      "threshold": -0.21204012333941047,
+      "gamma": 1.0027813218886694,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 3,
+      "head": 6,
+      "slot": 1,
+      "tau": 4.297210710710186,
+      "threshold": -0.23425079744499883,
+      "gamma": 0.9516037147725921,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 3,
+      "head": 7,
+      "slot": 0,
+      "tau": 4.689340207137872,
+      "threshold": -0.23642138287976172,
+      "gamma": 0.9705233581483401,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 3,
+      "head": 7,
+      "slot": 1,
+      "tau": 4.988091792021061,
+      "threshold": -0.2056480440990187,
+      "gamma": 0.9936146910494813,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 4,
+      "head": 0,
+      "slot": 0,
+      "tau": 0.10004719993271807,
+      "threshold": -0.1876893030643062,
+      "gamma": 0.9817766429635733,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 4,
+      "head": 0,
+      "slot": 1,
+      "tau": 0.43947882387850096,
+      "threshold": -0.19727410258591313,
+      "gamma": 0.9823882739958434,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 4,
+      "head": 1,
+      "slot": 0,
+      "tau": 0.7558987916124433,
+      "threshold": -0.18904028425191996,
+      "gamma": 0.9986278620302105,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 4,
+      "head": 1,
+      "slot": 1,
+      "tau": 1.0698623104354983,
+      "threshold": -0.18604530234161254,
+      "gamma": 1.0341045658740595,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 4,
+      "head": 2,
+      "slot": 0,
+      "tau": 1.4159328063655925,
+      "threshold": -0.21538126164883212,
+      "gamma": 0.9811497739289101,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 4,
+      "head": 2,
+      "slot": 1,
+      "tau": 1.749007088908867,
+      "threshold": -0.18741908755120046,
+      "gamma": 0.9949577227836367,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 4,
+      "head": 3,
+      "slot": 0,
+      "tau": 2.054159181744957,
+      "threshold": -0.21485071377919168,
+      "gamma": 0.9887877771520134,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 4,
+      "head": 3,
+      "slot": 1,
+      "tau": 2.411141832766387,
+      "threshold": -0.2149897440346718,
+      "gamma": 0.9828336712542917,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 4,
+      "head": 4,
+      "slot": 0,
+      "tau": 2.7327969821167937,
+      "threshold": -0.2728018639522615,
+      "gamma": 0.9500986787274918,
+      "unit_gram_equal_zero_donor_count": 4
+    },
+    {
+      "layer": 4,
+      "head": 4,
+      "slot": 1,
+      "tau": 3.0289672958148812,
+      "threshold": -0.18199684010344092,
+      "gamma": 0.9817901726947384,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 4,
+      "head": 5,
+      "slot": 0,
+      "tau": 3.377175435049622,
+      "threshold": -0.22970267534909758,
+      "gamma": 0.9801093757842805,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 4,
+      "head": 5,
+      "slot": 1,
+      "tau": 3.7054129788881585,
+      "threshold": -0.21283909117385474,
+      "gamma": 0.9648609288459323,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 4,
+      "head": 6,
+      "slot": 0,
+      "tau": 4.042643692763774,
+      "threshold": -0.20360496055541497,
+      "gamma": 1.0001748660159424,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 4,
+      "head": 6,
+      "slot": 1,
+      "tau": 4.3547802838284735,
+      "threshold": -0.213376248185605,
+      "gamma": 1.0057441767334403,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 4,
+      "head": 7,
+      "slot": 0,
+      "tau": 4.710202558275872,
+      "threshold": -0.21203337774530565,
+      "gamma": 0.9724181823690976,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 4,
+      "head": 7,
+      "slot": 1,
+      "tau": 4.99849319804321,
+      "threshold": -0.1677195133469796,
+      "gamma": 1.0165869415526114,
+      "unit_gram_equal_zero_donor_count": 7
+    },
+    {
+      "layer": 5,
+      "head": 0,
+      "slot": 0,
+      "tau": 0.10015622880725736,
+      "threshold": -0.23765390172895406,
+      "gamma": 0.9805185595173405,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 5,
+      "head": 0,
+      "slot": 1,
+      "tau": 0.43050962412450294,
+      "threshold": -0.22910283084732713,
+      "gamma": 0.9752108807828599,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 5,
+      "head": 1,
+      "slot": 0,
+      "tau": 0.7750715773825866,
+      "threshold": -0.2517753150320696,
+      "gamma": 0.9544096286142373,
+      "unit_gram_equal_zero_donor_count": 4
+    },
+    {
+      "layer": 5,
+      "head": 1,
+      "slot": 1,
+      "tau": 1.0579764605934512,
+      "threshold": -0.1929150857797421,
+      "gamma": 1.0094343835841069,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 5,
+      "head": 2,
+      "slot": 0,
+      "tau": 1.420661706180545,
+      "threshold": -0.18676680177944185,
+      "gamma": 0.9841314214123023,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 5,
+      "head": 2,
+      "slot": 1,
+      "tau": 1.7410903056422906,
+      "threshold": -0.2105568031287557,
+      "gamma": 0.972993075131528,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 5,
+      "head": 3,
+      "slot": 0,
+      "tau": 2.053202085816477,
+      "threshold": -0.1996133102260877,
+      "gamma": 0.991192955849543,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 5,
+      "head": 3,
+      "slot": 1,
+      "tau": 2.3590056172000065,
+      "threshold": -0.17390280532208371,
+      "gamma": 1.017101375657358,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 5,
+      "head": 4,
+      "slot": 0,
+      "tau": 2.72762484894278,
+      "threshold": -0.2241624514472377,
+      "gamma": 0.983062531672688,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 5,
+      "head": 4,
+      "slot": 1,
+      "tau": 3.095743210355651,
+      "threshold": -0.18215399346960687,
+      "gamma": 0.9233994035626888,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 5,
+      "head": 5,
+      "slot": 0,
+      "tau": 3.382293770308306,
+      "threshold": -0.25230837934243505,
+      "gamma": 0.9690136934482538,
+      "unit_gram_equal_zero_donor_count": 4
+    },
+    {
+      "layer": 5,
+      "head": 5,
+      "slot": 1,
+      "tau": 3.738341952682339,
+      "threshold": -0.22858205559944714,
+      "gamma": 0.9767570687930612,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 5,
+      "head": 6,
+      "slot": 0,
+      "tau": 4.0701321112694835,
+      "threshold": -0.25493361374168944,
+      "gamma": 0.9593079851974625,
+      "unit_gram_equal_zero_donor_count": 4
+    },
+    {
+      "layer": 5,
+      "head": 6,
+      "slot": 1,
+      "tau": 4.290661343510273,
+      "threshold": -0.1740154448302935,
+      "gamma": 1.001847909489127,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 5,
+      "head": 7,
+      "slot": 0,
+      "tau": 4.584204755703736,
+      "threshold": -0.10706946883772882,
+      "gamma": 1.0439748500814192,
+      "unit_gram_equal_zero_donor_count": 10
+    },
+    {
+      "layer": 5,
+      "head": 7,
+      "slot": 1,
+      "tau": 5.225311520028707,
+      "threshold": -0.29839569013332995,
+      "gamma": 0.9486972149663518,
+      "unit_gram_equal_zero_donor_count": 4
+    },
+    {
+      "layer": 6,
+      "head": 0,
+      "slot": 0,
+      "tau": 0.09955837458206013,
+      "threshold": -0.18707024547651707,
+      "gamma": 1.0062248418811675,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 6,
+      "head": 0,
+      "slot": 1,
+      "tau": 0.41196052265540056,
+      "threshold": -0.12845556118291004,
+      "gamma": 1.024953835070731,
+      "unit_gram_equal_zero_donor_count": 8
+    },
+    {
+      "layer": 6,
+      "head": 1,
+      "slot": 0,
+      "tau": 0.7449999172270786,
+      "threshold": -0.15874720413397087,
+      "gamma": 1.0330111977701368,
+      "unit_gram_equal_zero_donor_count": 7
+    },
+    {
+      "layer": 6,
+      "head": 1,
+      "slot": 1,
+      "tau": 1.117571509851769,
+      "threshold": -0.21347556323336175,
+      "gamma": 0.9823677671017348,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 6,
+      "head": 2,
+      "slot": 0,
+      "tau": 1.439069061302061,
+      "threshold": -0.21103134763304998,
+      "gamma": 1.0029381599844167,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 6,
+      "head": 2,
+      "slot": 1,
+      "tau": 1.7545374527399795,
+      "threshold": -0.21799268902079352,
+      "gamma": 0.9855256180284678,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 6,
+      "head": 3,
+      "slot": 0,
+      "tau": 2.085233738036285,
+      "threshold": -0.2366317344831442,
+      "gamma": 0.9720235951147347,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 6,
+      "head": 3,
+      "slot": 1,
+      "tau": 2.3548047691954883,
+      "threshold": -0.18339648483712417,
+      "gamma": 0.9992937057683537,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 6,
+      "head": 4,
+      "slot": 0,
+      "tau": 2.7373551501997424,
+      "threshold": -0.23840168673418488,
+      "gamma": 0.9684697719366656,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 6,
+      "head": 4,
+      "slot": 1,
+      "tau": 3.0443327535456537,
+      "threshold": -0.21932198750687995,
+      "gamma": 0.9641644130738476,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 6,
+      "head": 5,
+      "slot": 0,
+      "tau": 3.321853675639255,
+      "threshold": -0.1761646899262005,
+      "gamma": 0.984878448376082,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 6,
+      "head": 5,
+      "slot": 1,
+      "tau": 3.807563566692707,
+      "threshold": -0.24314109805600573,
+      "gamma": 1.0001739240421277,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 6,
+      "head": 6,
+      "slot": 0,
+      "tau": 3.9899917273681424,
+      "threshold": -0.15764985774976578,
+      "gamma": 1.0194390810429907,
+      "unit_gram_equal_zero_donor_count": 7
+    },
+    {
+      "layer": 6,
+      "head": 6,
+      "slot": 1,
+      "tau": 4.374773035196559,
+      "threshold": -0.19885784595566963,
+      "gamma": 1.0015920657557584,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 6,
+      "head": 7,
+      "slot": 0,
+      "tau": 4.67783971843894,
+      "threshold": -0.227139823477276,
+      "gamma": 0.9846727494210372,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 6,
+      "head": 7,
+      "slot": 1,
+      "tau": 5.067866807949227,
+      "threshold": -0.23553596975774838,
+      "gamma": 0.9530278521810054,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 7,
+      "head": 0,
+      "slot": 0,
+      "tau": 0.09924203096207096,
+      "threshold": -0.20099712505699227,
+      "gamma": 0.9609342687419641,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 7,
+      "head": 0,
+      "slot": 1,
+      "tau": 0.39647011419635264,
+      "threshold": -0.17173074408930863,
+      "gamma": 0.9817550627102841,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 7,
+      "head": 1,
+      "slot": 0,
+      "tau": 0.7137047246157551,
+      "threshold": -0.19388534358715306,
+      "gamma": 0.983572843516572,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 7,
+      "head": 1,
+      "slot": 1,
+      "tau": 1.0971217846902475,
+      "threshold": -0.22221561977004406,
+      "gamma": 0.9543965438276764,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 7,
+      "head": 2,
+      "slot": 0,
+      "tau": 1.396465101890075,
+      "threshold": -0.22388221548725526,
+      "gamma": 0.9702771811226274,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 7,
+      "head": 2,
+      "slot": 1,
+      "tau": 1.6526411507668308,
+      "threshold": -0.20822568939922864,
+      "gamma": 0.9545100954912367,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 7,
+      "head": 3,
+      "slot": 0,
+      "tau": 2.033227941564273,
+      "threshold": -0.2030378828496929,
+      "gamma": 0.9775042909608439,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 7,
+      "head": 3,
+      "slot": 1,
+      "tau": 2.4110876338032576,
+      "threshold": -0.21580562832220804,
+      "gamma": 0.9824250751806684,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 7,
+      "head": 4,
+      "slot": 0,
+      "tau": 2.7268624091552303,
+      "threshold": -0.19314648564152814,
+      "gamma": 0.9846231673881137,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 7,
+      "head": 4,
+      "slot": 1,
+      "tau": 3.0461378925761533,
+      "threshold": -0.21945249409462994,
+      "gamma": 0.9555936587833967,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 7,
+      "head": 5,
+      "slot": 0,
+      "tau": 3.401543352142982,
+      "threshold": -0.1873586140484878,
+      "gamma": 0.9815597722451975,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 7,
+      "head": 5,
+      "slot": 1,
+      "tau": 3.648491129531827,
+      "threshold": -0.15888814320119252,
+      "gamma": 1.0074556170816427,
+      "unit_gram_equal_zero_donor_count": 7
+    },
+    {
+      "layer": 7,
+      "head": 6,
+      "slot": 0,
+      "tau": 4.097596399936004,
+      "threshold": -0.22399720163229653,
+      "gamma": 0.9689876192477976,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 7,
+      "head": 6,
+      "slot": 1,
+      "tau": 4.334626527971288,
+      "threshold": -0.1862642962644181,
+      "gamma": 0.9794993991763867,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 7,
+      "head": 7,
+      "slot": 0,
+      "tau": 4.604397902954426,
+      "threshold": -0.1865755942427846,
+      "gamma": 1.0142549472323659,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 7,
+      "head": 7,
+      "slot": 1,
+      "tau": 5.150122624364664,
+      "threshold": -0.22874053312365566,
+      "gamma": 0.949689026764166,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 8,
+      "head": 0,
+      "slot": 0,
+      "tau": 0.09143591703389253,
+      "threshold": -0.16704978865518225,
+      "gamma": 0.9678097952685193,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 8,
+      "head": 0,
+      "slot": 1,
+      "tau": 0.427514594743847,
+      "threshold": -0.2077261514721314,
+      "gamma": 0.9794615831512697,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 8,
+      "head": 1,
+      "slot": 0,
+      "tau": 0.7554004458043707,
+      "threshold": -0.1953896878402939,
+      "gamma": 0.954797639418557,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 8,
+      "head": 1,
+      "slot": 1,
+      "tau": 1.0670215406639516,
+      "threshold": -0.19356827243448768,
+      "gamma": 0.9692566658077543,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 8,
+      "head": 2,
+      "slot": 0,
+      "tau": 1.354196439403139,
+      "threshold": -0.17446628959613028,
+      "gamma": 0.9962711373414432,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 8,
+      "head": 2,
+      "slot": 1,
+      "tau": 1.7421934002764008,
+      "threshold": -0.20991737028899188,
+      "gamma": 0.9601246369313284,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 8,
+      "head": 3,
+      "slot": 0,
+      "tau": 2.047195658333964,
+      "threshold": -0.2160961034903363,
+      "gamma": 0.9663175154550834,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 8,
+      "head": 3,
+      "slot": 1,
+      "tau": 2.4010995388749445,
+      "threshold": -0.20664552813544496,
+      "gamma": 0.9733549279744645,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 8,
+      "head": 4,
+      "slot": 0,
+      "tau": 2.7323614166484655,
+      "threshold": -0.23487351510989402,
+      "gamma": 0.9628439586656468,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 8,
+      "head": 4,
+      "slot": 1,
+      "tau": 2.970865155736693,
+      "threshold": -0.1496240625509541,
+      "gamma": 1.0365771532936552,
+      "unit_gram_equal_zero_donor_count": 7
+    },
+    {
+      "layer": 8,
+      "head": 5,
+      "slot": 0,
+      "tau": 3.3603018663136193,
+      "threshold": -0.19363627088244809,
+      "gamma": 0.9756841031320471,
+      "unit_gram_equal_zero_donor_count": 6
+    },
+    {
+      "layer": 8,
+      "head": 5,
+      "slot": 1,
+      "tau": 3.6556093710316704,
+      "threshold": -0.20630922425178136,
+      "gamma": 1.0003697149780089,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 8,
+      "head": 6,
+      "slot": 0,
+      "tau": 3.990792202347295,
+      "threshold": -0.14116043691025454,
+      "gamma": 1.0218039469175406,
+      "unit_gram_equal_zero_donor_count": 8
+    },
+    {
+      "layer": 8,
+      "head": 6,
+      "slot": 1,
+      "tau": 4.498862586108312,
+      "threshold": -0.2584336915781605,
+      "gamma": 0.9720230578469459,
+      "unit_gram_equal_zero_donor_count": 4
+    },
+    {
+      "layer": 8,
+      "head": 7,
+      "slot": 0,
+      "tau": 4.729251695159823,
+      "threshold": -0.21824787926787084,
+      "gamma": 0.9955380769013279,
+      "unit_gram_equal_zero_donor_count": 5
+    },
+    {
+      "layer": 8,
+      "head": 7,
+      "slot": 1,
+      "tau": 5.0594123119185355,
+      "threshold": -0.22093763806415295,
+      "gamma": 0.9663838690689374,
+      "unit_gram_equal_zero_donor_count": 5
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<section id="cases">
+<h2>逐事件回放 · 75 起直接目标</h2>
+<p>选择一个事件，将同一通道在各轮的证据对齐。曲线展示各轮的细尺度读出，下方表格给出整个事件聚合后的前三名。绿色框标记真实目标。单击图中的通道可设为对手。</p>
+<div class="options"><label>选择事件<select id="ex_case"></select></label><label>目标通道<select id="ex_truth"></select></label><label>比较通道<select id="ex_rival"></select></label></div>
+<div id="ex_span"></div><div id="ex_traces"></div><div id="ex_table" class="scroll"></div>
+<label>二维矩阵<select id="ex_stage"><option value="3">第 3 轮</option><option value="2">第 2 轮</option><option value="1">第 1 轮</option><option value="0">ATF 后 · 更新前</option></select></label>
+<p class="tiny">原始 logit，非概率。横轴为该窗的 patch 索引，纵轴为候选。仅本窗内着色。把鼠标移到色块上可读数值。</p>
+<div id="ex_map" class="scroll heat"></div>
+<p class="tiny">每起事件默认显示原生事件排名最高的真实目标，并取其第三轮峰值最高的窗口，便于查看证据如何被保留或丢失。选择仅影响可视化，不影响评分。所有窗口、所有候选及完整精度分数保存在 <a href="results/records.zip">原始输出包</a>。</p>
+</section>
+<script type="application/json" id="matrixData">__DATA__</script>
+<script>
+(()=>{
+const data=JSON.parse(document.getElementById('matrixData').textContent), el=x=>document.getElementById('ex_'+x);
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),groups=['MSDS 服务','SWaT','WADI.A2'];
+const opt=(i,x)=>'<option value="'+i+'">'+esc(x)+'</option>';
+el('case').innerHTML=data.map((d,i)=>opt(i,groups[d.i]+' · '+d.id+'　#'+d.ranks.native+' → #'+d.ranks.four_native)).join('');
+const selected=()=>data[Number(el('case').value)];
+function change(){
+const d=selected();el('truth').innerHTML=d.truth.map(i=>opt(i,d.ids[i])).join('');el('truth').value=d.t;
+el('rival').innerHTML=d.ids.map((x,i)=>opt(i,x)).join('');el('rival').value=d.r;draw()
+}
+function draw(){
+const d=selected(),t=+el('truth').value,r=+el('rival').value,stage=+el('stage').value;
+const n=d.data[0][t].length;
+el('span').textContent='事件长 '+d.n+' 点　·　'+d.ids.length+' 个候选　·　展示第 '+(d.win+1)+' / '+d.nwin+' 窗　·　相对范围 ['+d.bounds.join(', ')+')　·　'+n+' 个 patch';
+const vals=d.data.flatMap(a=>a[t].concat(a[r])),lo=Math.min(...vals),hi=Math.max(...vals),dy=hi-lo||1;
+let chart='<svg viewBox="0 0 1030 368" width="100%" role="img" aria-label="逐轮目标与竞争者的证据轨迹">';
+const text=(x,y,s,c='#244554',a='start')=>'<text x="'+x+'" y="'+y+'" font-size="14" fill="'+c+'" text-anchor="'+a+'">'+esc(s)+'</text>';
+const X=i=>120+(n===1?433:866*i/(n-1));const Y=(v,j)=>j*85+73-(v-lo)*56/dy;
+for(let j=0;j<4;j++){
+ chart+=text(1,j*85+38,j?'第 '+j+' 轮':'更新前');
+ for(const v of [lo,(lo+hi)/2,hi]){let y=Y(v,j);chart+='<path d="M120 '+y+' H986" stroke="#dfe8ec"/>'+text(111,y+5,v.toFixed(2),'#587180','end')}
+ for(const [k,c] of [[r,'#ba5c36'],[t,'#00756c']]){
+ const y=d.data[j][k]; chart+='<polyline points="'+y.map((v,i)=>X(i)+','+Y(v,j)).join(' ')+'" stroke="'+c+'" stroke-width="2.1" fill="none"/>';
+ y.forEach((v,i)=>chart+='<circle cx="'+X(i)+'" cy="'+Y(v,j)+'" r="'+(n<8?4:2)+'" fill="'+c+'"><title>'+esc(d.ids[k])+' · patch '+i+' · '+v.toFixed(4)+'</title></circle>')
+ }}
+for(let i of new Set([0,Math.floor((n-1)/2),n-1]))chart+=text(X(i),361,'p'+i,'#587180','middle');
+el('traces').innerHTML='<p><b style="color:#00756c">● '+esc(d.ids[t])+'</b>　<b style="color:#ba5c36">● '+esc(d.ids[r])+'</b>　四行共用 logit 纵轴</p>'+chart+'</svg>';
+el('table').innerHTML='<table><thead><tr><th>整个事件</th><th>首个目标名次 ↓</th><th>第 1 名</th><th>第 2 名</th><th>第 3 名</th></tr></thead><tbody>'+Object.entries({r0:'更新前',r1:'第 1 轮',r2:'第 2 轮',native:'第 3 轮',scan1:'一轮扫描',pair:'对称窗口',paired:'旧三路',four_native:'四路等权'}).map(([k,v])=>'<tr><td>'+v+'</td><td>'+d.ranks[k]+'</td>'+d.fused[k].map(i=>'<td>'+(d.truth.includes(i)?'<mark>'+esc(d.ids[i])+'</mark>':esc(d.ids[i]))+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const a=d.data[stage],mn=Math.min(...a.flat()),mx=Math.max(...a.flat());
+const order=Array.from(new Set([t,r,...d.truth,...a.map((_,i)=>i).sort((i,k)=>Math.max(...a[k])-Math.max(...a[i]))]));
+el('map').innerHTML='<table><thead><tr><th>通道 · '+mn.toFixed(2)+' 到 '+mx.toFixed(2)+'</th>'+a[0].map((_,p)=>'<th>'+p+'</th>').join('')+'</tr></thead><tbody>'+order.map(i=>'<tr data-i="'+i+'"><th>'+(d.truth.includes(i)?'<mark>'+esc(d.ids[i])+'</mark>':esc(d.ids[i]))+'</th>'+a[i].map((v,p)=>'<td tabindex="-1" style="background:hsl(187,52%,'+(97-69*(v-mn)/(mx-mn||1))+'%)" title="'+esc(d.ids[i])+'  p'+p+'  '+v+'"></td>').join('')+'</tr>').join('')+'</tbody></table>';
+el('map').querySelectorAll('tr[data-i]').forEach(row=>row.onclick=()=>{el('rival').value=row.dataset.i;draw()})
+}
+el('case').onchange=change;for(let name of ['stage','truth','rival'])el(name).onchange=draw;
+el('case').value=data.findIndex(d=>d.i===1&&d.id==='A36');change();
+})();
+</script>

@@ -1,0 +1,7 @@
+* -text
+LICENSE text=auto
+*.zip binary
+*.npz binary
+*.gz binary
+*.png binary
+*.xz binary

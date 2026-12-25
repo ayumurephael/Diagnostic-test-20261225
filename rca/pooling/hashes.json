@@ -1,0 +1,9 @@
+{
+  "blocks.zip": "f66ed8da6a4becfa94301dd51ef99d3e185521f505bfc815b9a593516b8ba5d8",
+  "roster.json": "4a64830921a8adac54a7f9e612c812e4fd8808acf1fb05f7aad3dd1bf7ecbd3a",
+  "report.json": "adf7aab2c8bf9f8fc3dc0cdede28b443ece1ec3fa861b93fd7cf16322689a3c7",
+  "rankings.npz": "e3f30ffe8a2d19c31e64fb32bbd84699f9241eac8b606a2e8f63e11ebc2063d4",
+  "PLAN.md": "dca4febaf172ebc9af6c2565f3fd3084aad1b017050972dc8bed4e5b8f6dc207",
+  "rules.py": "103ce2ab5f11559be41fed79b084ac52e7e9a1be69ff295435eac031dc2e9f18",
+  "evaluate.py": "54f09d7f7b976caefee245f53cbad2d04d560b95e7ff328beb2643e002e5787c"
+}

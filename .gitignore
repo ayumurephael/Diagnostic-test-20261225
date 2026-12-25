@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.log
+.DS_Store
+work/
+scratch/
+.pytest_cache/
+rca/sync/replay/
+rca/weights/
+architecture/qa*.png

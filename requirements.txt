@@ -1,0 +1,6 @@
+# Archived-score replay and offline HTML. Live model inference also needs PyTorch and the model source.
+numpy>=1.26
+scipy>=1.11
+beautifulsoup4>=4.12
+scikit-learn>=1.4
+pandas>=2.0
