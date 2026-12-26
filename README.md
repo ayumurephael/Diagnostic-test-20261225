@@ -1,13 +1,14 @@
 # MR-TRACE 19k 诊断实验
 
-这份归档追踪同一组冻结权重的两类问题。12 月 22 日的实验检查路由、计量单位与多倍率异常分数。12 月 19 日的实验检查逐轮根因排名、通道竞争与时间读出。两组实验都保留了负对照。
+本仓库归档同一组冻结权重的三次诊断。最新的 [197 组单路根因实验](rca-197/README.md) 可直接逐事件检索，逐窗张量及完整搜索输出单独[按需下载](rca-197/data/README.md)。
 
 **[下载完整仓库](https://github.com/ayumurephael/Diagnostic-test-20261225/archive/refs/heads/main.zip)**　·　[实验与证据索引](docs/EVIDENCE.md)　·　[复核与来源](docs/REPRODUCTION.md)
 
-解压后用浏览器打开下表中的 HTML。两份报告均可离线交互。请保留解压后的目录结构，以便从报告跳转至源码和逐项数据。
+解压后用浏览器打开下表中的 HTML。三份报告均可离线交互。请保留解压后的目录结构，以便从报告跳转至源码和逐项数据。
 
 | 先看什么 | 报告 | 代码和结果 |
 |---|---|---|
+| 197 组单路干预如何改变首位命中和多根召回 | [rca-197/report.html](rca-197/report.html) | [按问题导航](rca-197/README.md) · [全表](rca-197/results/all_arms.csv) · [重现实验](rca-197/reproduction/README.md) |
 | 路由矩阵代表什么，为什么换单位或倍率会改变得分 | [architecture/MR-TRACE架构诊断.html](architecture/MR-TRACE架构诊断.html) | [实验说明](architecture/README.md) · [原始复现包](archives/MR-TRACE诊断实验与复现.zip) |
 | 真实根因在哪一轮掉队，哪些时间聚合会改变排名 | [rca/report.html](rca/report.html) | [根因实验](rca/README.md) · [架构审计](rca/sync/audit.md) · [结果字典](rca/results/README.md) |
 
@@ -33,6 +34,6 @@ python tools/verify.py
 python tools/verify.py --rebuild --replay
 ```
 
-第一条检查命令校验归档、数据覆盖、报告链接、时间池化和排名汇总。第二条还在临时目录重建两份报告，并从冻结分数复算根因排名。模型前向重跑另需对应权重、源码和数据，详见[复核与来源](docs/REPRODUCTION.md)。
+上面的命令适用于最初两项研究。新增研究的验证和查询见 [197 组验证记录](rca-197/reproduction/VALIDATION.md)。第一条检查命令校验归档、数据覆盖、报告链接、时间池化和排名汇总。第二条还在临时目录重建两份报告，并从冻结分数复算根因排名。模型前向重跑另需对应权重、源码和数据，详见[复核与来源](docs/REPRODUCTION.md)。
 
 本仓库沿用 [Apache-2.0](LICENSE)。外部数据、权重和第三方代码遵循各自的使用条款。

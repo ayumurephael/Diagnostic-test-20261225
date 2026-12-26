@@ -1,0 +1,3278 @@
+[
+ {
+  "name": "pair · lse4 对 raw · ema60",
+  "new": "pair/4x8/lse4/max/ema60",
+  "ref": "pair/4x8/raw/max/ema60",
+  "d": [
+   -0.96367,
+   -3.80952,
+   -2.14012
+  ],
+  "s": [
+   [
+    0.37356,
+    0.0,
+    -6.89655
+   ],
+   [
+    -5.16977,
+    -11.42857,
+    0.47619
+   ],
+   [
+    1.9052,
+    0.0,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -4.28099,
+    -8.57143,
+    -11.74608
+   ],
+   [
+    2.45281,
+    0.0,
+    7.80501
+   ]
+  ],
+  "worst": "SWaT Hit@1",
+  "min": -11.428571428571429,
+  "win": 17,
+  "lose": 20,
+  "changed": 24,
+  "hit_new": [
+   "SWaT A01"
+  ],
+  "hit_lost": [
+   "SWaT A20",
+   "SWaT A32",
+   "SWaT A34",
+   "SWaT A38",
+   "SWaT A40"
+  ]
+ },
+ {
+  "name": "pair · lse4 对 raw · avg",
+  "new": "pair/4x8/lse4/max/avg",
+  "ref": "pair/4x8/raw/max/avg",
+  "d": [
+   -0.20704,
+   -2.6601,
+   -2.14012
+  ],
+  "s": [
+   [
+    2.12644,
+    3.44828,
+    -6.89655
+   ],
+   [
+    -4.83358,
+    -11.42857,
+    0.47619
+   ],
+   [
+    2.08602,
+    0.0,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -3.67023,
+    -7.61905,
+    -11.74608
+   ],
+   [
+    3.39251,
+    2.29885,
+    7.80501
+   ]
+  ],
+  "worst": "SWaT Hit@1",
+  "min": -11.428571428571429,
+  "win": 15,
+  "lose": 22,
+  "changed": 25,
+  "hit_new": [
+   "MSDS network-iteration-5000+boot-iteration-1250",
+   "SWaT A01"
+  ],
+  "hit_lost": [
+   "SWaT A20",
+   "SWaT A32",
+   "SWaT A34",
+   "SWaT A38",
+   "SWaT A40"
+  ]
+ },
+ {
+  "name": "pair · lse4 等权对 EMA",
+  "new": "pair/4x8/lse4/max/avg",
+  "ref": "pair/4x8/lse4/max/ema60",
+  "d": [
+   0.10676,
+   0.0,
+   1.14943
+  ],
+  "s": [
+   [
+    0.71839,
+    0.0,
+    3.44828
+   ],
+   [
+    -0.08631,
+    0.0,
+    0.0
+   ],
+   [
+    -0.3118,
+    0.0,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -0.2756,
+    0.0,
+    0.0
+   ],
+   [
+    0.52575,
+    0.0,
+    3.44828
+   ]
+  ],
+  "worst": "WADI.A2 MRR",
+  "min": -0.3117998281122674,
+  "win": 7,
+  "lose": 7,
+  "changed": 0,
+  "hit_new": [],
+  "hit_lost": []
+ },
+ {
+  "name": "pair · second 对 raw · ema60",
+  "new": "pair/4x8/second/max/ema60",
+  "ref": "pair/4x8/raw/max/ema60",
+  "d": [
+   -2.89995,
+   -5.88745,
+   -2.61631
+  ],
+  "s": [
+   [
+    0.4844,
+    0.0,
+    -6.89655
+   ],
+   [
+    -4.10038,
+    -8.57143,
+    -0.95238
+   ],
+   [
+    -5.08388,
+    -9.09091,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -7.74422,
+    -13.85281,
+    -12.26786
+   ],
+   [
+    1.70155,
+    0.95238,
+    7.39097
+   ]
+  ],
+  "worst": "WADI.A2 Hit@1",
+  "min": -9.090909090909092,
+  "win": 19,
+  "lose": 20,
+  "changed": 26,
+  "hit_new": [
+   "SWaT A01",
+   "SWaT A24"
+  ],
+  "hit_lost": [
+   "SWaT A20",
+   "SWaT A32",
+   "SWaT A34",
+   "SWaT A38",
+   "SWaT A40",
+   "WADI.A2 A11"
+  ]
+ },
+ {
+  "name": "pair · second 对 raw · avg",
+  "new": "pair/4x8/second/max/avg",
+  "ref": "pair/4x8/raw/max/avg",
+  "d": [
+   -2.66083,
+   -5.88745,
+   -3.19102
+  ],
+  "s": [
+   [
+    0.11494,
+    0.0,
+    -8.62069
+   ],
+   [
+    -3.65152,
+    -8.57143,
+    -0.95238
+   ],
+   [
+    -4.44592,
+    -9.09091,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -7.74815,
+    -14.68234,
+    -13.001
+   ],
+   [
+    2.29003,
+    1.54351,
+    7.10952
+   ]
+  ],
+  "worst": "WADI.A2 Hit@1",
+  "min": -9.090909090909092,
+  "win": 20,
+  "lose": 21,
+  "changed": 26,
+  "hit_new": [
+   "MSDS network-iteration-5000+boot-iteration-1250",
+   "SWaT A01",
+   "SWaT A24"
+  ],
+  "hit_lost": [
+   "MSDS boot-iteration-500",
+   "SWaT A20",
+   "SWaT A32",
+   "SWaT A34",
+   "SWaT A38",
+   "SWaT A40",
+   "WADI.A2 A11"
+  ]
+ },
+ {
+  "name": "pair · second 等权对 EMA",
+  "new": "pair/4x8/second/max/avg",
+  "ref": "pair/4x8/second/max/ema60",
+  "d": [
+   -0.41075,
+   -1.14943,
+   0.57471
+  ],
+  "s": [
+   [
+    -1.40394,
+    -3.44828,
+    1.72414
+   ],
+   [
+    0.02636,
+    0.0,
+    0.0
+   ],
+   [
+    0.14535,
+    0.0,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -1.69477,
+    -3.44828,
+    0.0
+   ],
+   [
+    0.35871,
+    0.0,
+    1.72414
+   ]
+  ],
+  "worst": "MSDS Hit@1",
+  "min": -3.4482758620689653,
+  "win": 9,
+  "lose": 9,
+  "changed": 3,
+  "hit_new": [],
+  "hit_lost": [
+   "MSDS boot-iteration-500"
+  ]
+ },
+ {
+  "name": "pair · second 对 lse4 · ema60",
+  "new": "pair/4x8/second/max/ema60",
+  "ref": "pair/4x8/lse4/max/ema60",
+  "d": [
+   -1.93628,
+   -2.07792,
+   -0.47619
+  ],
+  "s": [
+   [
+    0.11084,
+    0.0,
+    0.0
+   ],
+   [
+    1.06939,
+    2.85714,
+    -1.42857
+   ],
+   [
+    -6.98908,
+    -9.09091,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -5.35597,
+    -9.09091,
+    -3.33333
+   ],
+   [
+    0.54406,
+    2.85714,
+    2.38095
+   ]
+  ],
+  "worst": "WADI.A2 Hit@1",
+  "min": -9.090909090909092,
+  "win": 9,
+  "lose": 12,
+  "changed": 2,
+  "hit_new": [
+   "SWaT A24"
+  ],
+  "hit_lost": [
+   "WADI.A2 A11"
+  ]
+ },
+ {
+  "name": "pair · second 对 lse4 · avg",
+  "new": "pair/4x8/second/max/avg",
+  "ref": "pair/4x8/lse4/max/avg",
+  "d": [
+   -2.45379,
+   -3.22735,
+   -1.0509
+  ],
+  "s": [
+   [
+    -2.01149,
+    -3.44828,
+    -1.72414
+   ],
+   [
+    1.18206,
+    2.85714,
+    -1.42857
+   ],
+   [
+    -6.53193,
+    -9.09091,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -6.10574,
+    -10.24033,
+    -4.97537
+   ],
+   [
+    0.37531,
+    1.90476,
+    2.578
+   ]
+  ],
+  "worst": "WADI.A2 Hit@1",
+  "min": -9.090909090909092,
+  "win": 11,
+  "lose": 10,
+  "changed": 5,
+  "hit_new": [
+   "SWaT A24"
+  ],
+  "hit_lost": [
+   "MSDS boot-iteration-500",
+   "WADI.A2 A11"
+  ]
+ },
+ {
+  "name": "pair · 简式对主式",
+  "new": "pair/4x8/second/max/avg",
+  "ref": "pair/4x8/lse4/max/ema60",
+  "d": [
+   -2.34703,
+   -3.22735,
+   0.09852
+  ],
+  "s": [
+   [
+    -1.2931,
+    -3.44828,
+    1.72414
+   ],
+   [
+    1.09575,
+    2.85714,
+    -1.42857
+   ],
+   [
+    -6.84373,
+    -9.09091,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -6.01115,
+    -10.24033,
+    -2.85714
+   ],
+   [
+    0.4175,
+    1.90476,
+    3.15271
+   ]
+  ],
+  "worst": "WADI.A2 Hit@1",
+  "min": -9.090909090909092,
+  "win": 12,
+  "lose": 12,
+  "changed": 5,
+  "hit_new": [
+   "SWaT A24"
+  ],
+  "hit_lost": [
+   "MSDS boot-iteration-500",
+   "WADI.A2 A11"
+  ]
+ },
+ {
+  "name": "pair_noATF · lse4 对 raw · ema60",
+  "new": "pair_noATF/4x8/lse4/max/ema60",
+  "ref": "pair_noATF/4x8/raw/max/ema60",
+  "d": [
+   -3.39666,
+   -8.1863,
+   0.90461
+  ],
+  "s": [
+   [
+    -4.02299,
+    -6.89655,
+    -6.89655
+   ],
+   [
+    -6.38017,
+    -8.57143,
+    -8.57143
+   ],
+   [
+    0.21317,
+    -9.09091,
+    18.18182
+   ]
+  ],
+  "ci": [
+   [
+    -10.60542,
+    -20.18212,
+    -7.8402
+   ],
+   [
+    3.966,
+    3.61248,
+    10.92462
+   ]
+  ],
+  "worst": "WADI.A2 Hit@1",
+  "min": -9.090909090909092,
+  "win": 19,
+  "lose": 27,
+  "changed": 32,
+  "hit_new": [
+   "SWaT A24",
+   "SWaT A31",
+   "SWaT A40",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS network-iteration-1500",
+   "MSDS boot-iteration-1000",
+   "SWaT A01",
+   "SWaT A20",
+   "SWaT A27",
+   "SWaT A32",
+   "SWaT A34",
+   "SWaT A38",
+   "WADI.A2 A08",
+   "WADI.A2 A11"
+  ]
+ },
+ {
+  "name": "pair_noATF · lse4 对 raw · avg",
+  "new": "pair_noATF/4x8/lse4/max/avg",
+  "ref": "pair_noATF/4x8/raw/max/avg",
+  "d": [
+   -2.06074,
+   -5.88745,
+   2.05404
+  ],
+  "s": [
+   [
+    0.43103,
+    0.0,
+    -3.44828
+   ],
+   [
+    -6.33455,
+    -8.57143,
+    -8.57143
+   ],
+   [
+    -0.27869,
+    -9.09091,
+    18.18182
+   ]
+  ],
+  "ci": [
+   [
+    -9.40875,
+    -18.37924,
+    -6.30542
+   ],
+   [
+    5.63751,
+    6.28153,
+    11.56352
+   ]
+  ],
+  "worst": "WADI.A2 Hit@1",
+  "min": -9.090909090909092,
+  "win": 17,
+  "lose": 24,
+  "changed": 34,
+  "hit_new": [
+   "MSDS network-iteration-500",
+   "MSDS image-iteration-2000",
+   "SWaT A24",
+   "SWaT A31",
+   "SWaT A40",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS network-iteration-1500",
+   "MSDS boot-iteration-1000",
+   "SWaT A01",
+   "SWaT A20",
+   "SWaT A27",
+   "SWaT A32",
+   "SWaT A34",
+   "SWaT A38",
+   "WADI.A2 A08",
+   "WADI.A2 A11"
+  ]
+ },
+ {
+  "name": "pair_noATF · lse4 等权对 EMA",
+  "new": "pair_noATF/4x8/lse4/max/avg",
+  "ref": "pair_noATF/4x8/lse4/max/ema60",
+  "d": [
+   0.48303,
+   1.14943,
+   0.0
+  ],
+  "s": [
+   [
+    1.64204,
+    3.44828,
+    0.0
+   ],
+   [
+    -0.06756,
+    0.0,
+    0.0
+   ],
+   [
+    -0.12538,
+    0.0,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -0.25387,
+    0.0,
+    0.0
+   ],
+   [
+    1.76859,
+    3.44828,
+    0.0
+   ]
+  ],
+  "worst": "WADI.A2 MRR",
+  "min": -0.1253796708342163,
+  "win": 4,
+  "lose": 8,
+  "changed": 3,
+  "hit_new": [
+   "MSDS image-iteration-2000"
+  ],
+  "hit_lost": []
+ },
+ {
+  "name": "pair_noATF · second 对 raw · ema60",
+  "new": "pair_noATF/4x8/second/max/ema60",
+  "ref": "pair_noATF/4x8/raw/max/ema60",
+  "d": [
+   -1.66813,
+   -4.95895,
+   1.3808
+  ],
+  "s": [
+   [
+    -2.06486,
+    -3.44828,
+    -6.89655
+   ],
+   [
+    -7.04115,
+    -11.42857,
+    -7.14286
+   ],
+   [
+    4.10161,
+    0.0,
+    18.18182
+   ]
+  ],
+  "ci": [
+   [
+    -8.33039,
+    -15.9785,
+    -7.45484
+   ],
+   [
+    5.46911,
+    5.83968,
+    11.3187
+   ]
+  ],
+  "worst": "SWaT Hit@1",
+  "min": -11.428571428571429,
+  "win": 18,
+  "lose": 27,
+  "changed": 33,
+  "hit_new": [
+   "MSDS image-iteration-2000",
+   "SWaT A24",
+   "SWaT A31",
+   "SWaT A40",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS network-iteration-1500",
+   "MSDS boot-iteration-1000",
+   "SWaT A01",
+   "SWaT A20",
+   "SWaT A25",
+   "SWaT A27",
+   "SWaT A32",
+   "SWaT A34",
+   "SWaT A38",
+   "WADI.A2 A08"
+  ]
+ },
+ {
+  "name": "pair_noATF · second 对 raw · avg",
+  "new": "pair_noATF/4x8/second/max/avg",
+  "ref": "pair_noATF/4x8/raw/max/avg",
+  "d": [
+   0.26587,
+   -1.90476,
+   2.53023
+  ],
+  "s": [
+   [
+    0.74713,
+    0.0,
+    -3.44828
+   ],
+   [
+    -4.34973,
+    -5.71429,
+    -7.14286
+   ],
+   [
+    4.40022,
+    0.0,
+    18.18182
+   ]
+  ],
+  "ci": [
+   [
+    -6.60281,
+    -13.29452,
+    -5.96951
+   ],
+   [
+    7.42179,
+    9.13868,
+    12.29437
+   ]
+  ],
+  "worst": "SWaT Recall@3",
+  "min": -7.142857142857143,
+  "win": 17,
+  "lose": 23,
+  "changed": 35,
+  "hit_new": [
+   "MSDS network-iteration-500",
+   "MSDS image-iteration-2000",
+   "SWaT A24",
+   "SWaT A31",
+   "SWaT A35",
+   "SWaT A40",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS network-iteration-1500",
+   "MSDS boot-iteration-1000",
+   "SWaT A01",
+   "SWaT A20",
+   "SWaT A25",
+   "SWaT A27",
+   "SWaT A34",
+   "SWaT A38",
+   "WADI.A2 A08"
+  ]
+ },
+ {
+  "name": "pair_noATF · second 等权对 EMA",
+  "new": "pair_noATF/4x8/second/max/avg",
+  "ref": "pair_noATF/4x8/second/max/ema60",
+  "d": [
+   1.08111,
+   1.90476,
+   0.0
+  ],
+  "s": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    2.57823,
+    5.71429,
+    0.0
+   ],
+   [
+    0.66509,
+    0.0,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -0.09524,
+    0.0,
+    0.0
+   ],
+   [
+    2.59138,
+    4.7619,
+    0.0
+   ]
+  ],
+  "worst": "MSDS MRR",
+  "min": 0.0,
+  "win": 5,
+  "lose": 9,
+  "changed": 5,
+  "hit_new": [
+   "SWaT A32",
+   "SWaT A35"
+  ],
+  "hit_lost": []
+ },
+ {
+  "name": "pair_noATF · second 对 lse4 · ema60",
+  "new": "pair_noATF/4x8/second/max/ema60",
+  "ref": "pair_noATF/4x8/lse4/max/ema60",
+  "d": [
+   1.72853,
+   3.22735,
+   0.47619
+  ],
+  "s": [
+   [
+    1.95813,
+    3.44828,
+    0.0
+   ],
+   [
+    -0.66098,
+    -2.85714,
+    1.42857
+   ],
+   [
+    3.88844,
+    9.09091,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -0.95541,
+    -1.90476,
+    0.0
+   ],
+   [
+    5.51016,
+    10.43738,
+    1.42857
+   ]
+  ],
+  "worst": "SWaT Hit@1",
+  "min": -2.857142857142857,
+  "win": 13,
+  "lose": 11,
+  "changed": 5,
+  "hit_new": [
+   "MSDS image-iteration-2000",
+   "WADI.A2 A11"
+  ],
+  "hit_lost": [
+   "SWaT A25"
+  ]
+ },
+ {
+  "name": "pair_noATF · second 对 lse4 · avg",
+  "new": "pair_noATF/4x8/second/max/avg",
+  "ref": "pair_noATF/4x8/lse4/max/avg",
+  "d": [
+   2.32661,
+   3.98268,
+   0.47619
+  ],
+  "s": [
+   [
+    0.31609,
+    0.0,
+    0.0
+   ],
+   [
+    1.98482,
+    2.85714,
+    1.42857
+   ],
+   [
+    4.67891,
+    9.09091,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -0.48558,
+    -0.95238,
+    0.0
+   ],
+   [
+    6.1015,
+    10.99567,
+    1.42857
+   ]
+  ],
+  "worst": "MSDS Hit@1",
+  "min": 0.0,
+  "win": 14,
+  "lose": 10,
+  "changed": 6,
+  "hit_new": [
+   "SWaT A32",
+   "SWaT A35",
+   "WADI.A2 A11"
+  ],
+  "hit_lost": [
+   "SWaT A25"
+  ]
+ },
+ {
+  "name": "pair_noATF · 简式对主式",
+  "new": "pair_noATF/4x8/second/max/avg",
+  "ref": "pair_noATF/4x8/lse4/max/ema60",
+  "d": [
+   2.80964,
+   5.13211,
+   0.47619
+  ],
+  "s": [
+   [
+    1.95813,
+    3.44828,
+    0.0
+   ],
+   [
+    1.91725,
+    2.85714,
+    1.42857
+   ],
+   [
+    4.55353,
+    9.09091,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -0.21633,
+    -0.95238,
+    0.0
+   ],
+   [
+    6.80659,
+    13.09748,
+    1.42857
+   ]
+  ],
+  "worst": "MSDS Recall@3",
+  "min": 0.0,
+  "win": 12,
+  "lose": 13,
+  "changed": 8,
+  "hit_new": [
+   "MSDS image-iteration-2000",
+   "SWaT A32",
+   "SWaT A35",
+   "WADI.A2 A11"
+  ],
+  "hit_lost": [
+   "SWaT A25"
+  ]
+ },
+ {
+  "name": "polarity · lse4 对 raw · ema60",
+  "new": "polarity/4x8/lse4/max/ema60",
+  "ref": "polarity/4x8/raw/max/ema60",
+  "d": [
+   5.89929,
+   10.24033,
+   -1.28427
+  ],
+  "s": [
+   [
+    2.29885,
+    3.44828,
+    0.0
+   ],
+   [
+    -0.51271,
+    0.0,
+    5.2381
+   ],
+   [
+    15.91173,
+    27.27273,
+    -9.09091
+   ]
+  ],
+  "ci": [
+   [
+    -0.25397,
+    -0.02388,
+    -8.61472
+   ],
+   [
+    12.54201,
+    21.21272,
+    4.44444
+   ]
+  ],
+  "worst": "WADI.A2 Recall@3",
+  "min": -9.090909090909092,
+  "win": 18,
+  "lose": 14,
+  "changed": 25,
+  "hit_new": [
+   "MSDS network-iteration-2000",
+   "MSDS image-iteration-1750",
+   "SWaT A19",
+   "SWaT A23",
+   "SWaT A33",
+   "WADI.A2 A01",
+   "WADI.A2 A07",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS boot-iteration-250",
+   "SWaT A30",
+   "SWaT A34",
+   "SWaT A38"
+  ]
+ },
+ {
+  "name": "polarity · lse4 对 raw · avg",
+  "new": "polarity/4x8/lse4/max/avg",
+  "ref": "polarity/4x8/raw/max/avg",
+  "d": [
+   4.05194,
+   5.86356,
+   6.45221
+  ],
+  "s": [
+   [
+    0.0,
+    -3.44828,
+    8.62069
+   ],
+   [
+    1.8253,
+    2.85714,
+    6.19048
+   ],
+   [
+    10.33051,
+    18.18182,
+    4.54545
+   ]
+  ],
+  "ci": [
+   [
+    -1.61796,
+    -3.44828,
+    -0.84217
+   ],
+   [
+    10.394,
+    16.12778,
+    15.01885
+   ]
+  ],
+  "worst": "MSDS Hit@1",
+  "min": -3.4482758620689653,
+  "win": 19,
+  "lose": 17,
+  "changed": 24,
+  "hit_new": [
+   "MSDS network-iteration-2000",
+   "SWaT A19",
+   "SWaT A23",
+   "SWaT A33",
+   "SWaT A37",
+   "WADI.A2 A01",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS boot-iteration-250",
+   "MSDS boot-iteration-1000",
+   "SWaT A30",
+   "SWaT A34",
+   "SWaT A38"
+  ]
+ },
+ {
+  "name": "polarity · lse4 等权对 EMA",
+  "new": "polarity/4x8/lse4/max/avg",
+  "ref": "polarity/4x8/lse4/max/ema60",
+  "d": [
+   -2.51703,
+   -4.17973,
+   -0.04827
+  ],
+  "s": [
+   [
+    -1.18227,
+    -3.44828,
+    3.44828
+   ],
+   [
+    0.75944,
+    0.0,
+    0.95238
+   ],
+   [
+    -7.12826,
+    -9.09091,
+    -4.54545
+   ]
+  ],
+  "ci": [
+   [
+    -7.46959,
+    -11.38976,
+    -3.91053
+   ],
+   [
+    0.54654,
+    0.0,
+    3.44828
+   ]
+  ],
+  "worst": "WADI.A2 Hit@1",
+  "min": -9.090909090909092,
+  "win": 7,
+  "lose": 9,
+  "changed": 2,
+  "hit_new": [],
+  "hit_lost": [
+   "MSDS boot-iteration-1000",
+   "WADI.A2 A07"
+  ]
+ },
+ {
+  "name": "polarity · second 对 raw · ema60",
+  "new": "polarity/4x8/second/max/ema60",
+  "ref": "polarity/4x8/raw/max/ema60",
+  "d": [
+   5.12139,
+   9.09091,
+   -1.28427
+  ],
+  "s": [
+   [
+    0.57471,
+    0.0,
+    0.0
+   ],
+   [
+    -0.4379,
+    0.0,
+    5.2381
+   ],
+   [
+    15.22736,
+    27.27273,
+    -9.09091
+   ]
+  ],
+  "ci": [
+   [
+    -1.21188,
+    -1.19719,
+    -8.61472
+   ],
+   [
+    12.0114,
+    20.25974,
+    4.44444
+   ]
+  ],
+  "worst": "WADI.A2 Recall@3",
+  "min": -9.090909090909092,
+  "win": 17,
+  "lose": 13,
+  "changed": 26,
+  "hit_new": [
+   "MSDS network-iteration-2000",
+   "MSDS image-iteration-1750",
+   "SWaT A19",
+   "SWaT A23",
+   "SWaT A33",
+   "WADI.A2 A01",
+   "WADI.A2 A07",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS boot-iteration-250",
+   "MSDS boot-iteration-500",
+   "SWaT A30",
+   "SWaT A34",
+   "SWaT A38"
+  ]
+ },
+ {
+  "name": "polarity · second 对 raw · avg",
+  "new": "polarity/4x8/second/max/avg",
+  "ref": "polarity/4x8/raw/max/avg",
+  "d": [
+   6.16553,
+   8.89386,
+   7.96736
+  ],
+  "s": [
+   [
+    0.49261,
+    -3.44828,
+    8.62069
+   ],
+   [
+    1.16339,
+    2.85714,
+    6.19048
+   ],
+   [
+    16.84061,
+    27.27273,
+    9.09091
+   ]
+  ],
+  "ci": [
+   [
+    -0.35442,
+    -1.59419,
+    1.78435
+   ],
+   [
+    13.18638,
+    19.88954,
+    16.1319
+   ]
+  ],
+  "worst": "MSDS Hit@1",
+  "min": -3.4482758620689653,
+  "win": 18,
+  "lose": 15,
+  "changed": 24,
+  "hit_new": [
+   "MSDS network-iteration-2000",
+   "SWaT A19",
+   "SWaT A23",
+   "SWaT A33",
+   "SWaT A37",
+   "WADI.A2 A01",
+   "WADI.A2 A07",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS boot-iteration-250",
+   "MSDS boot-iteration-1000",
+   "SWaT A30",
+   "SWaT A34",
+   "SWaT A38"
+  ]
+ },
+ {
+  "name": "polarity · second 等权对 EMA",
+  "new": "polarity/4x8/second/max/avg",
+  "ref": "polarity/4x8/second/max/ema60",
+  "d": [
+   0.37447,
+   0.0,
+   1.46689
+  ],
+  "s": [
+   [
+    1.03448,
+    0.0,
+    3.44828
+   ],
+   [
+    0.02272,
+    0.0,
+    0.95238
+   ],
+   [
+    0.0662,
+    0.0,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -1.3803,
+    -3.44828,
+    0.0
+   ],
+   [
+    2.04046,
+    3.44828,
+    4.0832
+   ]
+  ],
+  "worst": "MSDS Hit@1",
+  "min": 0.0,
+  "win": 6,
+  "lose": 5,
+  "changed": 3,
+  "hit_new": [
+   "MSDS boot-iteration-500"
+  ],
+  "hit_lost": [
+   "MSDS boot-iteration-1000"
+  ]
+ },
+ {
+  "name": "polarity · second 对 lse4 · ema60",
+  "new": "polarity/4x8/second/max/ema60",
+  "ref": "polarity/4x8/lse4/max/ema60",
+  "d": [
+   -0.7779,
+   -1.14943,
+   0.0
+  ],
+  "s": [
+   [
+    -1.72414,
+    -3.44828,
+    0.0
+   ],
+   [
+    0.0748,
+    0.0,
+    0.0
+   ],
+   [
+    -0.68437,
+    0.0,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -2.21823,
+    -3.44828,
+    0.0
+   ],
+   [
+    0.15522,
+    0.0,
+    0.0
+   ]
+  ],
+  "worst": "MSDS Hit@1",
+  "min": -3.4482758620689653,
+  "win": 6,
+  "lose": 8,
+  "changed": 2,
+  "hit_new": [],
+  "hit_lost": [
+   "MSDS boot-iteration-500"
+  ]
+ },
+ {
+  "name": "polarity · second 对 lse4 · avg",
+  "new": "polarity/4x8/second/max/avg",
+  "ref": "polarity/4x8/lse4/max/avg",
+  "d": [
+   2.1136,
+   3.0303,
+   1.51515
+  ],
+  "s": [
+   [
+    0.49261,
+    0.0,
+    0.0
+   ],
+   [
+    -0.66191,
+    0.0,
+    0.0
+   ],
+   [
+    6.5101,
+    9.09091,
+    4.54545
+   ]
+  ],
+  "ci": [
+   [
+    -0.81045,
+    0.0,
+    0.0
+   ],
+   [
+    6.98161,
+    9.09091,
+    4.54545
+   ]
+  ],
+  "worst": "SWaT MRR",
+  "min": -0.6619119794294394,
+  "win": 10,
+  "lose": 10,
+  "changed": 1,
+  "hit_new": [
+   "WADI.A2 A07"
+  ],
+  "hit_lost": []
+ },
+ {
+  "name": "polarity · 简式对主式",
+  "new": "polarity/4x8/second/max/avg",
+  "ref": "polarity/4x8/lse4/max/ema60",
+  "d": [
+   -0.40343,
+   -1.14943,
+   1.46689
+  ],
+  "s": [
+   [
+    -0.68966,
+    -3.44828,
+    3.44828
+   ],
+   [
+    0.09753,
+    0.0,
+    0.95238
+   ],
+   [
+    -0.61816,
+    0.0,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -1.98674,
+    -3.44828,
+    0.0
+   ],
+   [
+    0.72858,
+    0.0,
+    4.0832
+   ]
+  ],
+  "worst": "MSDS Hit@1",
+  "min": -3.4482758620689653,
+  "win": 8,
+  "lose": 10,
+  "changed": 1,
+  "hit_new": [],
+  "hit_lost": [
+   "MSDS boot-iteration-1000"
+  ]
+ },
+ {
+  "name": "polarity_noATF · lse4 对 raw · ema60",
+  "new": "polarity_noATF/4x8/lse4/max/ema60",
+  "ref": "polarity_noATF/4x8/raw/max/ema60",
+  "d": [
+   0.44501,
+   -0.55829,
+   1.9794
+  ],
+  "s": [
+   [
+    2.27011,
+    6.89655,
+    -1.72414
+   ],
+   [
+    -4.88646,
+    -8.57143,
+    -1.42857
+   ],
+   [
+    3.95137,
+    0.0,
+    9.09091
+   ]
+  ],
+  "ci": [
+   [
+    -5.73614,
+    -10.77534,
+    -4.77874
+   ],
+   [
+    6.83933,
+    9.50888,
+    10.06758
+   ]
+  ],
+  "worst": "SWaT Hit@1",
+  "min": -8.571428571428571,
+  "win": 13,
+  "lose": 23,
+  "changed": 25,
+  "hit_new": [
+   "MSDS network-iteration-2000",
+   "MSDS image-iteration-1750",
+   "SWaT A19",
+   "SWaT A33",
+   "WADI.A2 A07"
+  ],
+  "hit_lost": [
+   "SWaT A02",
+   "SWaT A23",
+   "SWaT A31",
+   "SWaT A32",
+   "SWaT A34",
+   "WADI.A2 A09"
+  ]
+ },
+ {
+  "name": "polarity_noATF · lse4 对 raw · avg",
+  "new": "polarity_noATF/4x8/lse4/max/avg",
+  "ref": "polarity_noATF/4x8/raw/max/avg",
+  "d": [
+   -0.39031,
+   -1.51067,
+   2.82132
+  ],
+  "s": [
+   [
+    2.49589,
+    6.89655,
+    -5.17241
+   ],
+   [
+    -6.40249,
+    -11.42857,
+    0.0
+   ],
+   [
+    2.73567,
+    0.0,
+    13.63636
+   ]
+  ],
+  "ci": [
+   [
+    -6.64385,
+    -11.77489,
+    -4.79038
+   ],
+   [
+    6.3338,
+    8.72966,
+    11.34975
+   ]
+  ],
+  "worst": "SWaT Hit@1",
+  "min": -11.428571428571429,
+  "win": 14,
+  "lose": 23,
+  "changed": 26,
+  "hit_new": [
+   "MSDS network-iteration-2000",
+   "MSDS image-iteration-1750",
+   "SWaT A19",
+   "SWaT A33",
+   "WADI.A2 A07"
+  ],
+  "hit_lost": [
+   "SWaT A02",
+   "SWaT A23",
+   "SWaT A31",
+   "SWaT A32",
+   "SWaT A34",
+   "SWaT A38",
+   "WADI.A2 A09"
+  ]
+ },
+ {
+  "name": "polarity_noATF · lse4 等权对 EMA",
+  "new": "polarity_noATF/4x8/lse4/max/avg",
+  "ref": "polarity_noATF/4x8/lse4/max/ema60",
+  "d": [
+   -0.28976,
+   -0.95238,
+   -0.67323
+  ],
+  "s": [
+   [
+    0.28736,
+    0.0,
+    -3.44828
+   ],
+   [
+    -1.17501,
+    -2.85714,
+    1.42857
+   ],
+   [
+    0.01839,
+    0.0,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -1.46057,
+    -2.85714,
+    -3.44828
+   ],
+   [
+    0.53734,
+    0.0,
+    1.42857
+   ]
+  ],
+  "worst": "MSDS Recall@3",
+  "min": -3.4482758620689653,
+  "win": 7,
+  "lose": 6,
+  "changed": 2,
+  "hit_new": [],
+  "hit_lost": [
+   "SWaT A38"
+  ]
+ },
+ {
+  "name": "polarity_noATF · second 对 raw · ema60",
+  "new": "polarity_noATF/4x8/second/max/ema60",
+  "ref": "polarity_noATF/4x8/raw/max/ema60",
+  "d": [
+   2.59239,
+   -0.55829,
+   8.73712
+  ],
+  "s": [
+   [
+    4.45402,
+    6.89655,
+    5.17241
+   ],
+   [
+    -3.66713,
+    -8.57143,
+    2.85714
+   ],
+   [
+    6.99027,
+    0.0,
+    18.18182
+   ]
+  ],
+  "ci": [
+   [
+    -3.83184,
+    -10.77474,
+    0.63147
+   ],
+   [
+    8.99564,
+    9.50888,
+    18.30422
+   ]
+  ],
+  "worst": "SWaT Hit@1",
+  "min": -8.571428571428571,
+  "win": 17,
+  "lose": 16,
+  "changed": 27,
+  "hit_new": [
+   "MSDS network-iteration-2000",
+   "MSDS image-iteration-1750",
+   "SWaT A19",
+   "SWaT A33",
+   "WADI.A2 A07"
+  ],
+  "hit_lost": [
+   "SWaT A02",
+   "SWaT A23",
+   "SWaT A32",
+   "SWaT A34",
+   "SWaT A38",
+   "WADI.A2 A09"
+  ]
+ },
+ {
+  "name": "polarity_noATF · second 对 raw · avg",
+  "new": "polarity_noATF/4x8/second/max/avg",
+  "ref": "polarity_noATF/4x8/raw/max/avg",
+  "d": [
+   1.39862,
+   -1.51067,
+   9.77609
+  ],
+  "s": [
+   [
+    4.96716,
+    6.89655,
+    5.17241
+   ],
+   [
+    -5.02212,
+    -11.42857,
+    1.42857
+   ],
+   [
+    4.25082,
+    0.0,
+    22.72727
+   ]
+  ],
+  "ci": [
+   [
+    -4.91387,
+    -11.75101,
+    1.34617
+   ],
+   [
+    8.00345,
+    8.58098,
+    19.45365
+   ]
+  ],
+  "worst": "SWaT Hit@1",
+  "min": -11.428571428571429,
+  "win": 17,
+  "lose": 16,
+  "changed": 26,
+  "hit_new": [
+   "MSDS network-iteration-2000",
+   "MSDS image-iteration-1750",
+   "SWaT A19",
+   "SWaT A33",
+   "WADI.A2 A07"
+  ],
+  "hit_lost": [
+   "SWaT A02",
+   "SWaT A06",
+   "SWaT A23",
+   "SWaT A32",
+   "SWaT A34",
+   "SWaT A38",
+   "WADI.A2 A09"
+  ]
+ },
+ {
+  "name": "polarity_noATF · second 等权对 EMA",
+  "new": "polarity_noATF/4x8/second/max/avg",
+  "ref": "polarity_noATF/4x8/second/max/ema60",
+  "d": [
+   -0.64821,
+   -0.95238,
+   -0.47619
+  ],
+  "s": [
+   [
+    0.57471,
+    0.0,
+    0.0
+   ],
+   [
+    -1.01398,
+    -2.85714,
+    -1.42857
+   ],
+   [
+    -1.50536,
+    0.0,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -2.33701,
+    -2.85714,
+    -2.85714
+   ],
+   [
+    0.77367,
+    0.0,
+    1.42857
+   ]
+  ],
+  "worst": "SWaT Hit@1",
+  "min": -2.857142857142857,
+  "win": 6,
+  "lose": 7,
+  "changed": 5,
+  "hit_new": [],
+  "hit_lost": [
+   "SWaT A06"
+  ]
+ },
+ {
+  "name": "polarity_noATF · second 对 lse4 · ema60",
+  "new": "polarity_noATF/4x8/second/max/ema60",
+  "ref": "polarity_noATF/4x8/lse4/max/ema60",
+  "d": [
+   2.14738,
+   0.0,
+   6.75773
+  ],
+  "s": [
+   [
+    2.18391,
+    0.0,
+    6.89655
+   ],
+   [
+    1.21933,
+    0.0,
+    4.28571
+   ],
+   [
+    3.0389,
+    0.0,
+    9.09091
+   ]
+  ],
+  "ci": [
+   [
+    -0.24154,
+    -2.85714,
+    1.14943
+   ],
+   [
+    4.92786,
+    2.85714,
+    14.44395
+   ]
+  ],
+  "worst": "MSDS Hit@1",
+  "min": 0.0,
+  "win": 14,
+  "lose": 4,
+  "changed": 5,
+  "hit_new": [
+   "SWaT A31"
+  ],
+  "hit_lost": [
+   "SWaT A38"
+  ]
+ },
+ {
+  "name": "polarity_noATF · second 对 lse4 · avg",
+  "new": "polarity_noATF/4x8/second/max/avg",
+  "ref": "polarity_noATF/4x8/lse4/max/avg",
+  "d": [
+   1.78893,
+   0.0,
+   6.95477
+  ],
+  "s": [
+   [
+    2.47126,
+    0.0,
+    10.34483
+   ],
+   [
+    1.38036,
+    0.0,
+    1.42857
+   ],
+   [
+    1.51515,
+    0.0,
+    9.09091
+   ]
+  ],
+  "ci": [
+   [
+    -0.08224,
+    -2.85714,
+    1.14943
+   ],
+   [
+    3.77794,
+    2.85714,
+    14.83804
+   ]
+  ],
+  "worst": "MSDS Hit@1",
+  "min": 0.0,
+  "win": 15,
+  "lose": 4,
+  "changed": 2,
+  "hit_new": [
+   "SWaT A31"
+  ],
+  "hit_lost": [
+   "SWaT A06"
+  ]
+ },
+ {
+  "name": "polarity_noATF · 简式对主式",
+  "new": "polarity_noATF/4x8/second/max/avg",
+  "ref": "polarity_noATF/4x8/lse4/max/ema60",
+  "d": [
+   1.49917,
+   -0.95238,
+   6.28153
+  ],
+  "s": [
+   [
+    2.75862,
+    0.0,
+    6.89655
+   ],
+   [
+    0.20535,
+    -2.85714,
+    2.85714
+   ],
+   [
+    1.53354,
+    0.0,
+    9.09091
+   ]
+  ],
+  "ci": [
+   [
+    -0.70116,
+    -3.80952,
+    0.95238
+   ],
+   [
+    3.68023,
+    1.90476,
+    13.71249
+   ]
+  ],
+  "worst": "SWaT Hit@1",
+  "min": -2.857142857142857,
+  "win": 17,
+  "lose": 6,
+  "changed": 4,
+  "hit_new": [
+   "SWaT A31"
+  ],
+  "hit_lost": [
+   "SWaT A06",
+   "SWaT A38"
+  ]
+ },
+ {
+  "name": "反号 · 4x8/lse4/max/ema60",
+  "new": "polarity/4x8/lse4/max/ema60",
+  "ref": "pair/4x8/lse4/max/ema60",
+  "d": [
+   12.23981,
+   16.907,
+   10.73046
+  ],
+  "s": [
+   [
+    3.711,
+    3.44828,
+    13.7931
+   ],
+   [
+    12.19518,
+    20.0,
+    4.7619
+   ],
+   [
+    20.81325,
+    27.27273,
+    13.63636
+   ]
+  ],
+  "ci": [
+   [
+    5.06022,
+    6.44574,
+    3.76574
+   ],
+   [
+    20.34095,
+    28.14748,
+    19.07822
+   ]
+  ],
+  "worst": "MSDS Hit@1",
+  "min": 3.4482758620689653,
+  "win": 26,
+  "lose": 19,
+  "changed": 37,
+  "hit_new": [
+   "MSDS network-iteration-500",
+   "MSDS network-iteration-4500",
+   "SWaT A19",
+   "SWaT A20",
+   "SWaT A23",
+   "SWaT A24",
+   "SWaT A31",
+   "SWaT A32",
+   "SWaT A33",
+   "SWaT A37",
+   "SWaT A40",
+   "WADI.A2 A01",
+   "WADI.A2 A07",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS boot-iteration-250",
+   "SWaT A10",
+   "SWaT A30"
+  ]
+ },
+ {
+  "name": "反号·绕过 · 4x8/lse4/max/ema60",
+  "new": "polarity_noATF/4x8/lse4/max/ema60",
+  "ref": "pair_noATF/4x8/lse4/max/ema60",
+  "d": [
+   9.501,
+   14.46783,
+   7.59964
+  ],
+  "s": [
+   [
+    7.84072,
+    13.7931,
+    3.44828
+   ],
+   [
+    6.77984,
+    11.42857,
+    5.71429
+   ],
+   [
+    13.88243,
+    18.18182,
+    13.63636
+   ]
+  ],
+  "ci": [
+   [
+    1.52055,
+    1.41753,
+    0.27915
+   ],
+   [
+    18.11891,
+    27.73907,
+    16.24272
+   ]
+  ],
+  "worst": "MSDS Recall@3",
+  "min": 3.4482758620689653,
+  "win": 26,
+  "lose": 16,
+  "changed": 34,
+  "hit_new": [
+   "MSDS image-iteration-1750",
+   "MSDS boot-iteration-1000",
+   "MSDS network-iteration-4500",
+   "MSDS network-iteration-5000+boot-iteration-1250",
+   "SWaT A01",
+   "SWaT A19",
+   "SWaT A20",
+   "SWaT A27",
+   "SWaT A33",
+   "SWaT A38",
+   "WADI.A2 A07",
+   "WADI.A2 A08",
+   "WADI.A2 A11"
+  ],
+  "hit_lost": [
+   "SWaT A24",
+   "SWaT A31",
+   "WADI.A2 A09"
+  ]
+ },
+ {
+  "name": "绕过·正 · 4x8/lse4/max/ema60",
+  "new": "pair_noATF/4x8/lse4/max/ema60",
+  "ref": "pair/4x8/lse4/max/ema60",
+  "d": [
+   -2.71516,
+   -3.84236,
+   -1.84654
+  ],
+  "s": [
+   [
+    -14.08046,
+    -17.24138,
+    -10.34483
+   ],
+   [
+    2.34825,
+    5.71429,
+    -4.28571
+   ],
+   [
+    3.58672,
+    0.0,
+    9.09091
+   ]
+  ],
+  "ci": [
+   [
+    -9.81281,
+    -14.64159,
+    -9.39991
+   ],
+   [
+    5.06009,
+    6.81594,
+    6.51291
+   ]
+  ],
+  "worst": "MSDS Hit@1",
+  "min": -17.24137931034483,
+  "win": 16,
+  "lose": 31,
+  "changed": 35,
+  "hit_new": [
+   "MSDS network-iteration-500",
+   "SWaT A24",
+   "SWaT A31",
+   "SWaT A40",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS image-iteration-750",
+   "MSDS network-iteration-1500",
+   "MSDS image-iteration-1750",
+   "MSDS boot-iteration-1000",
+   "MSDS image-iteration-2750",
+   "MSDS network-iteration-5000+boot-iteration-1250",
+   "SWaT A01",
+   "WADI.A2 A11"
+  ]
+ },
+ {
+  "name": "绕过·反 · 4x8/lse4/max/ema60",
+  "new": "polarity_noATF/4x8/lse4/max/ema60",
+  "ref": "polarity/4x8/lse4/max/ema60",
+  "d": [
+   -5.45398,
+   -6.28153,
+   -4.97736
+  ],
+  "s": [
+   [
+    -9.95074,
+    -6.89655,
+    -20.68966
+   ],
+   [
+    -3.06709,
+    -2.85714,
+    -3.33333
+   ],
+   [
+    -3.3441,
+    -9.09091,
+    9.09091
+   ]
+  ],
+  "ci": [
+   [
+    -13.51275,
+    -18.62368,
+    -12.52874
+   ],
+   [
+    2.29987,
+    6.08449,
+    3.54142
+   ]
+  ],
+  "worst": "MSDS Recall@3",
+  "min": -20.689655172413794,
+  "win": 17,
+  "lose": 24,
+  "changed": 36,
+  "hit_new": [
+   "MSDS boot-iteration-250",
+   "SWaT A10",
+   "SWaT A27",
+   "SWaT A30",
+   "SWaT A38",
+   "WADI.A2 A08"
+  ],
+  "hit_lost": [
+   "MSDS image-iteration-750",
+   "MSDS network-iteration-1500",
+   "MSDS image-iteration-2750",
+   "SWaT A23",
+   "SWaT A24",
+   "SWaT A31",
+   "SWaT A32",
+   "SWaT A37",
+   "WADI.A2 A01",
+   "WADI.A2 A09"
+  ]
+ },
+ {
+  "name": "pair · 加前文 · 4x8/lse4/max/ema60",
+  "new": "pair/4x8/lse4/max/ema60",
+  "ref": "pair_postOnly/4x8/lse4/max/ema60",
+  "d": [
+   11.98613,
+   11.8555,
+   10.57471
+  ],
+  "s": [
+   [
+    13.07882,
+    24.13793,
+    1.72414
+   ],
+   [
+    19.95635,
+    11.42857,
+    30.0
+   ],
+   [
+    2.92323,
+    0.0,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    0.48602,
+    -4.32027,
+    -1.7168
+   ],
+   [
+    24.03064,
+    27.87618,
+    23.10177
+   ]
+  ],
+  "worst": "WADI.A2 Hit@1",
+  "min": 0.0,
+  "win": 45,
+  "lose": 24,
+  "changed": 55,
+  "hit_new": [
+   "MSDS network-iteration-1000",
+   "MSDS image-iteration-750",
+   "MSDS network-iteration-1500",
+   "MSDS network-iteration-2000",
+   "MSDS network-iteration-2500",
+   "MSDS boot-iteration-500",
+   "MSDS image-iteration-1750",
+   "MSDS network-iteration-3500+boot-iteration-750",
+   "MSDS network-iteration-4000",
+   "MSDS boot-iteration-1000",
+   "MSDS image-iteration-2750",
+   "MSDS network-iteration-5000+boot-iteration-1250",
+   "MSDS network-iteration-5500",
+   "SWaT A01",
+   "SWaT A06",
+   "SWaT A08",
+   "SWaT A10",
+   "SWaT A21",
+   "SWaT A25",
+   "SWaT A30",
+   "WADI.A2 A09",
+   "WADI.A2 A11"
+  ],
+  "hit_lost": [
+   "MSDS network-iteration-500",
+   "MSDS image-iteration-500",
+   "MSDS image-iteration-1500",
+   "MSDS image-iteration-2000",
+   "MSDS image-iteration-2500",
+   "MSDS image-iteration-3000",
+   "SWaT A32",
+   "SWaT A35",
+   "SWaT A40",
+   "WADI.A2 A01",
+   "WADI.A2 A08"
+  ]
+ },
+ {
+  "name": "pair · 加前文 · full/lse4/max/ema60",
+  "new": "pair/full/lse4/max/ema60",
+  "ref": "pair_postOnly/full/lse4/max/ema60",
+  "d": [
+   14.16618,
+   12.80788,
+   16.88063
+  ],
+  "s": [
+   [
+    13.07882,
+    24.13793,
+    1.72414
+   ],
+   [
+    20.40635,
+    14.28571,
+    26.19048
+   ],
+   [
+    9.01338,
+    0.0,
+    22.72727
+   ]
+  ],
+  "ci": [
+   [
+    2.4253,
+    -3.22936,
+    5.01432
+   ],
+   [
+    26.10598,
+    28.90305,
+    29.13455
+   ]
+  ],
+  "worst": "WADI.A2 Hit@1",
+  "min": 0.0,
+  "win": 44,
+  "lose": 22,
+  "changed": 55,
+  "hit_new": [
+   "MSDS network-iteration-1000",
+   "MSDS image-iteration-750",
+   "MSDS network-iteration-1500",
+   "MSDS network-iteration-2000",
+   "MSDS network-iteration-2500",
+   "MSDS boot-iteration-500",
+   "MSDS image-iteration-1750",
+   "MSDS network-iteration-3500+boot-iteration-750",
+   "MSDS network-iteration-4000",
+   "MSDS boot-iteration-1000",
+   "MSDS image-iteration-2750",
+   "MSDS network-iteration-5000+boot-iteration-1250",
+   "MSDS network-iteration-5500",
+   "SWaT A06",
+   "SWaT A10",
+   "SWaT A11",
+   "SWaT A21",
+   "SWaT A23",
+   "SWaT A25",
+   "SWaT A30",
+   "SWaT A37",
+   "WADI.A2 A07",
+   "WADI.A2 A09"
+  ],
+  "hit_lost": [
+   "MSDS network-iteration-500",
+   "MSDS image-iteration-500",
+   "MSDS image-iteration-1500",
+   "MSDS image-iteration-2000",
+   "MSDS image-iteration-2500",
+   "MSDS image-iteration-3000",
+   "SWaT A19",
+   "SWaT A32",
+   "SWaT A36",
+   "WADI.A2 A01",
+   "WADI.A2 A08"
+  ]
+ },
+ {
+  "name": "polarity · 加前文 · 4x8/lse4/max/ema60",
+  "new": "polarity/4x8/lse4/max/ema60",
+  "ref": "polarity_postOnly/4x8/lse4/max/ema60",
+  "d": [
+   30.87432,
+   34.70667,
+   33.20147
+  ],
+  "s": [
+   [
+    36.81445,
+    48.27586,
+    41.37931
+   ],
+   [
+    29.87007,
+    28.57143,
+    30.95238
+   ],
+   [
+    25.93843,
+    27.27273,
+    27.27273
+   ]
+  ],
+  "ci": [
+   [
+    19.54592,
+    18.79982,
+    20.41947
+   ],
+   [
+    41.978,
+    49.85819,
+    46.70955
+   ]
+  ],
+  "worst": "WADI.A2 MRR",
+  "min": 25.93842672628895,
+  "win": 51,
+  "lose": 16,
+  "changed": 65,
+  "hit_new": [
+   "MSDS network-iteration-500",
+   "MSDS network-iteration-1000",
+   "MSDS image-iteration-750",
+   "MSDS network-iteration-1500",
+   "MSDS network-iteration-2000",
+   "MSDS network-iteration-2500",
+   "MSDS boot-iteration-500",
+   "MSDS network-iteration-3000",
+   "MSDS image-iteration-1750",
+   "MSDS network-iteration-3500+boot-iteration-750",
+   "MSDS network-iteration-4000",
+   "MSDS boot-iteration-1000",
+   "MSDS network-iteration-4500",
+   "MSDS image-iteration-2750",
+   "MSDS network-iteration-5500",
+   "MSDS network-iteration-6000",
+   "SWaT A01",
+   "SWaT A08",
+   "SWaT A19",
+   "SWaT A20",
+   "SWaT A21",
+   "SWaT A23",
+   "SWaT A24",
+   "SWaT A25",
+   "SWaT A31",
+   "SWaT A33",
+   "SWaT A37",
+   "WADI.A2 A07",
+   "WADI.A2 A09",
+   "WADI.A2 A11",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS boot-iteration-250",
+   "MSDS image-iteration-2000",
+   "SWaT A35",
+   "WADI.A2 A08"
+  ]
+ },
+ {
+  "name": "polarity · 加前文 · full/lse4/max/ema60",
+  "new": "polarity/full/lse4/max/ema60",
+  "ref": "polarity_postOnly/full/lse4/max/ema60",
+  "d": [
+   24.76471,
+   24.83654,
+   26.67911
+  ],
+  "s": [
+   [
+    36.81445,
+    48.27586,
+    41.37931
+   ],
+   [
+    22.67593,
+    17.14286,
+    20.47619
+   ],
+   [
+    14.80376,
+    9.09091,
+    18.18182
+   ]
+  ],
+  "ci": [
+   [
+    16.27179,
+    14.3514,
+    11.82107
+   ],
+   [
+    33.36324,
+    35.71578,
+    41.16173
+   ]
+  ],
+  "worst": "WADI.A2 Hit@1",
+  "min": 9.090909090909092,
+  "win": 48,
+  "lose": 15,
+  "changed": 56,
+  "hit_new": [
+   "MSDS network-iteration-500",
+   "MSDS network-iteration-1000",
+   "MSDS image-iteration-750",
+   "MSDS network-iteration-1500",
+   "MSDS network-iteration-2000",
+   "MSDS network-iteration-2500",
+   "MSDS boot-iteration-500",
+   "MSDS network-iteration-3000",
+   "MSDS image-iteration-1750",
+   "MSDS network-iteration-3500+boot-iteration-750",
+   "MSDS network-iteration-4000",
+   "MSDS boot-iteration-1000",
+   "MSDS network-iteration-4500",
+   "MSDS image-iteration-2750",
+   "MSDS network-iteration-5500",
+   "MSDS network-iteration-6000",
+   "SWaT A01",
+   "SWaT A08",
+   "SWaT A21",
+   "SWaT A24",
+   "SWaT A25",
+   "SWaT A31",
+   "SWaT A37",
+   "WADI.A2 A07"
+  ],
+  "hit_lost": [
+   "MSDS boot-iteration-250",
+   "MSDS image-iteration-2000",
+   "SWaT A20"
+  ]
+ },
+ {
+  "name": "反号 · 4x8/second/max/avg",
+  "new": "polarity/4x8/second/max/avg",
+  "ref": "pair/4x8/second/max/avg",
+  "d": [
+   14.18341,
+   18.98492,
+   12.09882
+  ],
+  "s": [
+   [
+    4.31445,
+    3.44828,
+    15.51724
+   ],
+   [
+    11.19695,
+    17.14286,
+    7.14286
+   ],
+   [
+    27.03882,
+    36.36364,
+    13.63636
+   ]
+  ],
+  "ci": [
+   [
+    6.80358,
+    7.57128,
+    4.46947
+   ],
+   [
+    22.05932,
+    31.17779,
+    20.94641
+   ]
+  ],
+  "worst": "MSDS Hit@1",
+  "min": 3.4482758620689653,
+  "win": 30,
+  "lose": 20,
+  "changed": 40,
+  "hit_new": [
+   "MSDS network-iteration-500",
+   "MSDS boot-iteration-500",
+   "MSDS network-iteration-4500",
+   "SWaT A19",
+   "SWaT A20",
+   "SWaT A23",
+   "SWaT A31",
+   "SWaT A32",
+   "SWaT A33",
+   "SWaT A37",
+   "SWaT A40",
+   "WADI.A2 A01",
+   "WADI.A2 A07",
+   "WADI.A2 A11",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS boot-iteration-250",
+   "MSDS boot-iteration-1000",
+   "SWaT A10",
+   "SWaT A30"
+  ]
+ },
+ {
+  "name": "反号·绕过 · 4x8/second/max/avg",
+  "new": "polarity_noATF/4x8/second/max/avg",
+  "ref": "pair_noATF/4x8/second/max/avg",
+  "d": [
+   8.19053,
+   8.38334,
+   13.40499
+  ],
+  "s": [
+   [
+    8.64122,
+    10.34483,
+    10.34483
+   ],
+   [
+    5.06794,
+    5.71429,
+    7.14286
+   ],
+   [
+    10.86244,
+    9.09091,
+    22.72727
+   ]
+  ],
+  "ci": [
+   [
+    -0.02525,
+    -4.10808,
+    4.76638
+   ],
+   [
+    16.72001,
+    21.17025,
+    23.05478
+   ]
+  ],
+  "worst": "SWaT MRR",
+  "min": 5.067935228772104,
+  "win": 28,
+  "lose": 16,
+  "changed": 34,
+  "hit_new": [
+   "MSDS image-iteration-1750",
+   "MSDS boot-iteration-1000",
+   "MSDS network-iteration-4500",
+   "MSDS network-iteration-5000+boot-iteration-1250",
+   "SWaT A01",
+   "SWaT A19",
+   "SWaT A20",
+   "SWaT A25",
+   "SWaT A27",
+   "SWaT A33",
+   "WADI.A2 A07",
+   "WADI.A2 A08"
+  ],
+  "hit_lost": [
+   "MSDS image-iteration-2000",
+   "SWaT A06",
+   "SWaT A24",
+   "SWaT A32",
+   "SWaT A35",
+   "WADI.A2 A09"
+  ]
+ },
+ {
+  "name": "绕过·正 · 4x8/second/max/avg",
+  "new": "pair_noATF/4x8/second/max/avg",
+  "ref": "pair/4x8/second/max/avg",
+  "d": [
+   2.4415,
+   4.51709,
+   -1.46888
+  ],
+  "s": [
+   [
+    -10.82923,
+    -10.34483,
+    -12.06897
+   ],
+   [
+    3.16975,
+    5.71429,
+    -1.42857
+   ],
+   [
+    14.98398,
+    18.18182,
+    9.09091
+   ]
+  ],
+  "ci": [
+   [
+    -4.65702,
+    -6.14122,
+    -8.99836
+   ],
+   [
+    10.22712,
+    15.95462,
+    6.87457
+   ]
+  ],
+  "worst": "MSDS Recall@3",
+  "min": -12.068965517241379,
+  "win": 20,
+  "lose": 29,
+  "changed": 40,
+  "hit_new": [
+   "MSDS network-iteration-500",
+   "MSDS boot-iteration-500",
+   "MSDS image-iteration-2000",
+   "SWaT A31",
+   "SWaT A32",
+   "SWaT A35",
+   "SWaT A40",
+   "WADI.A2 A11",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS image-iteration-750",
+   "MSDS network-iteration-1500",
+   "MSDS image-iteration-1750",
+   "MSDS boot-iteration-1000",
+   "MSDS image-iteration-2750",
+   "MSDS network-iteration-5000+boot-iteration-1250",
+   "SWaT A01",
+   "SWaT A25"
+  ]
+ },
+ {
+  "name": "绕过·反 · 4x8/second/max/avg",
+  "new": "polarity_noATF/4x8/second/max/avg",
+  "ref": "polarity/4x8/second/max/avg",
+  "d": [
+   -3.55137,
+   -6.08449,
+   -0.16271
+  ],
+  "s": [
+   [
+    -6.50246,
+    -3.44828,
+    -17.24138
+   ],
+   [
+    -2.95927,
+    -5.71429,
+    -1.42857
+   ],
+   [
+    -1.19239,
+    -9.09091,
+    18.18182
+   ]
+  ],
+  "ci": [
+   [
+    -11.65705,
+    -18.67144,
+    -8.80131
+   ],
+   [
+    4.15659,
+    6.64278,
+    9.60143
+   ]
+  ],
+  "worst": "MSDS Recall@3",
+  "min": -17.24137931034483,
+  "win": 20,
+  "lose": 21,
+  "changed": 36,
+  "hit_new": [
+   "MSDS boot-iteration-250",
+   "MSDS boot-iteration-1000",
+   "SWaT A10",
+   "SWaT A27",
+   "SWaT A30",
+   "WADI.A2 A08"
+  ],
+  "hit_lost": [
+   "MSDS image-iteration-750",
+   "MSDS network-iteration-1500",
+   "MSDS image-iteration-2750",
+   "SWaT A06",
+   "SWaT A23",
+   "SWaT A24",
+   "SWaT A32",
+   "SWaT A37",
+   "WADI.A2 A01",
+   "WADI.A2 A09"
+  ]
+ },
+ {
+  "name": "pair · 加前文 · 4x8/second/max/avg",
+  "new": "pair/4x8/second/max/avg",
+  "ref": "pair_postOnly/4x8/second/max/avg",
+  "d": [
+   10.21394,
+   8.62815,
+   10.09852
+  ],
+  "s": [
+   [
+    12.47537,
+    20.68966,
+    1.72414
+   ],
+   [
+    22.00453,
+    14.28571,
+    28.57143
+   ],
+   [
+    -3.83807,
+    -9.09091,
+    0.0
+   ]
+  ],
+  "ci": [
+   [
+    -0.72248,
+    -6.25765,
+    -1.75729
+   ],
+   [
+    21.68033,
+    23.29303,
+    22.22742
+   ]
+  ],
+  "worst": "WADI.A2 Hit@1",
+  "min": -9.090909090909092,
+  "win": 42,
+  "lose": 26,
+  "changed": 57,
+  "hit_new": [
+   "MSDS network-iteration-1000",
+   "MSDS image-iteration-750",
+   "MSDS network-iteration-1500",
+   "MSDS network-iteration-2000",
+   "MSDS network-iteration-2500",
+   "MSDS image-iteration-1750",
+   "MSDS network-iteration-3500+boot-iteration-750",
+   "MSDS network-iteration-4000",
+   "MSDS boot-iteration-1000",
+   "MSDS image-iteration-2750",
+   "MSDS network-iteration-5000+boot-iteration-1250",
+   "MSDS network-iteration-5500",
+   "SWaT A01",
+   "SWaT A06",
+   "SWaT A08",
+   "SWaT A10",
+   "SWaT A21",
+   "SWaT A24",
+   "SWaT A25",
+   "SWaT A30",
+   "WADI.A2 A09"
+  ],
+  "hit_lost": [
+   "MSDS network-iteration-500",
+   "MSDS image-iteration-500",
+   "MSDS image-iteration-1500",
+   "MSDS image-iteration-2000",
+   "MSDS image-iteration-2500",
+   "MSDS image-iteration-3000",
+   "SWaT A32",
+   "SWaT A35",
+   "SWaT A40",
+   "WADI.A2 A01",
+   "WADI.A2 A08"
+  ]
+ },
+ {
+  "name": "pair · 加前文 · full/second/max/avg",
+  "new": "pair/full/second/max/avg",
+  "ref": "pair_postOnly/full/second/max/avg",
+  "d": [
+   12.27373,
+   9.58053,
+   16.88063
+  ],
+  "s": [
+   [
+    12.47537,
+    20.68966,
+    1.72414
+   ],
+   [
+    21.90241,
+    17.14286,
+    26.19048
+   ],
+   [
+    2.4434,
+    -9.09091,
+    22.72727
+   ]
+  ],
+  "ci": [
+   [
+    0.30144,
+    -7.35057,
+    5.29825
+   ],
+   [
+    24.58447,
+    26.6848,
+    28.90944
+   ]
+  ],
+  "worst": "WADI.A2 Hit@1",
+  "min": -9.090909090909092,
+  "win": 44,
+  "lose": 26,
+  "changed": 57,
+  "hit_new": [
+   "MSDS network-iteration-1000",
+   "MSDS image-iteration-750",
+   "MSDS network-iteration-1500",
+   "MSDS network-iteration-2000",
+   "MSDS network-iteration-2500",
+   "MSDS image-iteration-1750",
+   "MSDS network-iteration-3500+boot-iteration-750",
+   "MSDS network-iteration-4000",
+   "MSDS boot-iteration-1000",
+   "MSDS image-iteration-2750",
+   "MSDS network-iteration-5000+boot-iteration-1250",
+   "MSDS network-iteration-5500",
+   "SWaT A06",
+   "SWaT A10",
+   "SWaT A11",
+   "SWaT A21",
+   "SWaT A23",
+   "SWaT A24",
+   "SWaT A25",
+   "SWaT A30",
+   "SWaT A37",
+   "WADI.A2 A07",
+   "WADI.A2 A09"
+  ],
+  "hit_lost": [
+   "MSDS network-iteration-500",
+   "MSDS image-iteration-500",
+   "MSDS image-iteration-1500",
+   "MSDS image-iteration-2000",
+   "MSDS image-iteration-2500",
+   "MSDS image-iteration-3000",
+   "SWaT A19",
+   "SWaT A32",
+   "SWaT A36",
+   "WADI.A2 A01",
+   "WADI.A2 A08",
+   "WADI.A2 A15"
+  ]
+ },
+ {
+  "name": "polarity · 加前文 · 4x8/second/max/avg",
+  "new": "polarity/4x8/second/max/avg",
+  "ref": "polarity_postOnly/4x8/second/max/avg",
+  "d": [
+   29.66423,
+   32.60487,
+   33.51893
+  ],
+  "s": [
+   [
+    36.95813,
+    44.82759,
+    41.37931
+   ],
+   [
+    29.17471,
+    25.71429,
+    31.90476
+   ],
+   [
+    22.85984,
+    27.27273,
+    27.27273
+   ]
+  ],
+  "ci": [
+   [
+    18.275,
+    16.64129,
+    21.28729
+   ],
+   [
+    40.82116,
+    47.75638,
+    46.38477
+   ]
+  ],
+  "worst": "WADI.A2 MRR",
+  "min": 22.85984103902061,
+  "win": 50,
+  "lose": 16,
+  "changed": 63,
+  "hit_new": [
+   "MSDS network-iteration-500",
+   "MSDS network-iteration-1000",
+   "MSDS image-iteration-750",
+   "MSDS network-iteration-1500",
+   "MSDS network-iteration-2000",
+   "MSDS network-iteration-2500",
+   "MSDS boot-iteration-500",
+   "MSDS network-iteration-3000",
+   "MSDS image-iteration-1750",
+   "MSDS network-iteration-3500+boot-iteration-750",
+   "MSDS network-iteration-4000",
+   "MSDS network-iteration-4500",
+   "MSDS image-iteration-2750",
+   "MSDS network-iteration-5500",
+   "MSDS network-iteration-6000",
+   "SWaT A01",
+   "SWaT A08",
+   "SWaT A19",
+   "SWaT A21",
+   "SWaT A23",
+   "SWaT A24",
+   "SWaT A25",
+   "SWaT A31",
+   "SWaT A33",
+   "SWaT A37",
+   "WADI.A2 A07",
+   "WADI.A2 A09",
+   "WADI.A2 A11",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS boot-iteration-250",
+   "MSDS image-iteration-2000",
+   "SWaT A35",
+   "WADI.A2 A08"
+  ]
+ },
+ {
+  "name": "polarity · 加前文 · full/second/max/avg",
+  "new": "polarity/full/second/max/avg",
+  "ref": "polarity_postOnly/full/second/max/avg",
+  "d": [
+   24.15557,
+   22.73474,
+   22.69642
+  ],
+  "s": [
+   [
+    36.95813,
+    44.82759,
+    41.37931
+   ],
+   [
+    21.86552,
+    14.28571,
+    17.61905
+   ],
+   [
+    13.64305,
+    9.09091,
+    9.09091
+   ]
+  ],
+  "ci": [
+   [
+    15.71161,
+    12.61024,
+    6.58958
+   ],
+   [
+    32.67974,
+    33.58113,
+    38.24995
+   ]
+  ],
+  "worst": "WADI.A2 Hit@1",
+  "min": 9.090909090909092,
+  "win": 49,
+  "lose": 17,
+  "changed": 58,
+  "hit_new": [
+   "MSDS network-iteration-500",
+   "MSDS network-iteration-1000",
+   "MSDS image-iteration-750",
+   "MSDS network-iteration-1500",
+   "MSDS network-iteration-2000",
+   "MSDS network-iteration-2500",
+   "MSDS boot-iteration-500",
+   "MSDS network-iteration-3000",
+   "MSDS image-iteration-1750",
+   "MSDS network-iteration-3500+boot-iteration-750",
+   "MSDS network-iteration-4000",
+   "MSDS network-iteration-4500",
+   "MSDS image-iteration-2750",
+   "MSDS network-iteration-5500",
+   "MSDS network-iteration-6000",
+   "SWaT A01",
+   "SWaT A08",
+   "SWaT A21",
+   "SWaT A24",
+   "SWaT A31",
+   "SWaT A37",
+   "WADI.A2 A07"
+  ],
+  "hit_lost": [
+   "MSDS boot-iteration-250",
+   "MSDS image-iteration-2000",
+   "SWaT A20"
+  ]
+ },
+ {
+  "name": "主式对原生组合",
+  "new": "polarity/4x8/lse4/max/ema60",
+  "ref": "base/full/raw/lme1/r3",
+  "d": [
+   24.78624,
+   27.81012,
+   27.88476
+  ],
+  "s": [
+   [
+    19.19951,
+    27.58621,
+    25.86207
+   ],
+   [
+    23.50121,
+    28.57143,
+    21.42857
+   ],
+   [
+    31.658,
+    27.27273,
+    36.36364
+   ]
+  ],
+  "ci": [
+   [
+    9.39035,
+    8.79236,
+    13.34225
+   ],
+   [
+    39.77207,
+    46.24608,
+    42.765
+   ]
+  ],
+  "worst": "MSDS MRR",
+  "min": 19.199507389162562,
+  "win": 44,
+  "lose": 23,
+  "changed": 62,
+  "hit_new": [
+   "MSDS network-iteration-1000",
+   "MSDS image-iteration-750",
+   "MSDS network-iteration-1500",
+   "MSDS network-iteration-2000",
+   "MSDS network-iteration-2500",
+   "MSDS boot-iteration-500",
+   "MSDS image-iteration-1750",
+   "MSDS network-iteration-3500+boot-iteration-750",
+   "MSDS network-iteration-4000",
+   "MSDS boot-iteration-1000",
+   "MSDS network-iteration-4500",
+   "MSDS image-iteration-2750",
+   "MSDS network-iteration-5000+boot-iteration-1250",
+   "MSDS network-iteration-5500",
+   "SWaT A01",
+   "SWaT A06",
+   "SWaT A19",
+   "SWaT A21",
+   "SWaT A23",
+   "SWaT A24",
+   "SWaT A25",
+   "SWaT A31",
+   "SWaT A32",
+   "SWaT A33",
+   "SWaT A37",
+   "SWaT A40",
+   "WADI.A2 A01",
+   "WADI.A2 A07",
+   "WADI.A2 A09",
+   "WADI.A2 A11",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS image-iteration-500",
+   "MSDS boot-iteration-250",
+   "MSDS image-iteration-1500",
+   "MSDS image-iteration-2000",
+   "MSDS image-iteration-2500",
+   "MSDS image-iteration-3000",
+   "SWaT A07",
+   "SWaT A27",
+   "WADI.A2 A03-04",
+   "WADI.A2 A08"
+  ]
+ },
+ {
+  "name": "简式对原生组合",
+  "new": "polarity/4x8/second/max/avg",
+  "ref": "base/full/raw/lme1/r3",
+  "d": [
+   24.38281,
+   26.6607,
+   29.35164
+  ],
+  "s": [
+   [
+    18.50985,
+    24.13793,
+    29.31034
+   ],
+   [
+    23.59873,
+    28.57143,
+    22.38095
+   ],
+   [
+    31.03984,
+    27.27273,
+    36.36364
+   ]
+  ],
+  "ci": [
+   [
+    9.06535,
+    7.50261,
+    14.96543
+   ],
+   [
+    39.50628,
+    45.04075,
+    43.81954
+   ]
+  ],
+  "worst": "MSDS MRR",
+  "min": 18.50985221674877,
+  "win": 43,
+  "lose": 23,
+  "changed": 62,
+  "hit_new": [
+   "MSDS network-iteration-1000",
+   "MSDS image-iteration-750",
+   "MSDS network-iteration-1500",
+   "MSDS network-iteration-2000",
+   "MSDS network-iteration-2500",
+   "MSDS boot-iteration-500",
+   "MSDS image-iteration-1750",
+   "MSDS network-iteration-3500+boot-iteration-750",
+   "MSDS network-iteration-4000",
+   "MSDS network-iteration-4500",
+   "MSDS image-iteration-2750",
+   "MSDS network-iteration-5000+boot-iteration-1250",
+   "MSDS network-iteration-5500",
+   "SWaT A01",
+   "SWaT A06",
+   "SWaT A19",
+   "SWaT A21",
+   "SWaT A23",
+   "SWaT A24",
+   "SWaT A25",
+   "SWaT A31",
+   "SWaT A32",
+   "SWaT A33",
+   "SWaT A37",
+   "SWaT A40",
+   "WADI.A2 A01",
+   "WADI.A2 A07",
+   "WADI.A2 A09",
+   "WADI.A2 A11",
+   "WADI.A2 A12"
+  ],
+  "hit_lost": [
+   "MSDS image-iteration-500",
+   "MSDS boot-iteration-250",
+   "MSDS image-iteration-1500",
+   "MSDS image-iteration-2000",
+   "MSDS image-iteration-2500",
+   "MSDS image-iteration-3000",
+   "SWaT A07",
+   "SWaT A27",
+   "WADI.A2 A03-04",
+   "WADI.A2 A08"
+  ]
+ }
+]

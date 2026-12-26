@@ -1,0 +1,3 @@
+# CPU replay and archive verification, Python 3.12
+numpy==2.5.4
+scipy==1.18.1

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.test-*/
+/analysis/
+/MRTRACE_RCA/local/
+/MRTRACE_RCA/weights/*.pt
+/MRTRACE_RCA/archive/results/
+/peaks/p0/
+/peaks/archive_check/
+/peaks/conditional/*.csv
+/peaks/conditional/*.json
+/peaks/vote/*.csv
+/peaks/vote/*.json

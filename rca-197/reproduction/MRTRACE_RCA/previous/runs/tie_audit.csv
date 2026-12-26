@@ -1,0 +1,7 @@
+﻿uid,event,rule,stored_rank,replayed_rank,stored_top3,replayed_top3,stored_first_ties,replayed_first_ties,max_score_gap,roundoff_bound
+1-009,A14,pair/left4right8.rel0.5-max/rev0.6,44,43,"[17, 16, 39]","[17, 16, 39]",1,1,0.0,5.683321126761091e-14
+1-023,A30,pair/near2.rel1-max/rev0.6,5,5,"[8, 4, 7]","[4, 8, 7]",1,2,0.0,4.102344078353117e-14
+1-023,A30,pair/near4.rel1-max/rev0.6,1,1,"[9, 3, 8]","[9, 3, 4]",1,1,0.0,3.789490177151253e-14
+1-023,A30,pair/left2right4.rel1-max/rev0.6,6,6,"[8, 4, 7]","[4, 8, 7]",1,2,0.0,3.789490177151253e-14
+1-023,A30,pair/left4right8.rel1-max/rev0.6,1,1,"[9, 3, 8]","[9, 3, 4]",1,1,0.0,3.423325261498574e-14
+1-023,A30,pair/left4right2.rel1-max/rev0.6,1,1,"[9, 3, 8]","[9, 3, 4]",1,1,0.0,4.102344078353117e-14

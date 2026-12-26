@@ -1,0 +1,38 @@
+﻿code,计算操作
+raw,不校正
+lse4,上轮基线，减 LogSumExp(4z)/4
+mean,减通道均值
+median,减中位数
+max,减第一名
+second,减第二名
+top2,减前两名均值
+top3,减前三名均值
+top4,减前四名均值
+loo,减最强其他候选
+runner23,减第二与第三名的均值
+trim,两端各裁去一成名次后减均值
+q75,减 75% 分位数
+q90,减 90% 分位数
+q95,减 95% 分位数
+midrange,减最大值和最小值的均值
+halfmean,减第一名和全体均值的均值
+highmean,减 0.75 倍第一名加 0.25 倍均值
+high90,减 0.9 倍第一名加 0.1 倍均值
+blend2,减 0.75 倍第一名加 0.25 倍第二名
+blend3,减 0.5 倍第一名加 0.25 倍第二名与第三名
+std,按通道做 Z 标准化
+robust,减中位数再除 1.4826 倍 MAD
+iqr,减中位数再除四分位距
+range,减最小值后除极差
+rank,通道中间名次取负
+ranklog,负对数名次分位
+mean1s,减均值与一个标准差之和
+mean2s,减均值与两个标准差之和
+hinge2,两条直线近似前两名的 LogSumExp
+hinge3,三条直线近似前三名的 LogSumExp
+lse2only,只对前两名算 LogSumExp(4z)/4
+lse4only,只对前四名算 LogSumExp(4z)/4
+lse0.5,相对分系数 0.5
+lse1,相对分系数 1
+lse2,相对分系数 2
+lse8,相对分系数 8

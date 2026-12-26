@@ -1,0 +1,2944 @@
+{
+  "version": 1,
+  "repository": "ayumurephael/Diagnostic-test-20261225",
+  "tag": "rca-197-19k-v1",
+  "assets": {
+    "rca-cache-01.zip": {
+      "bytes": 42897164,
+      "sha256": "74e89ab439acaa30a8d584a0a62b0527b7c941af9790abfb1ab250cbb963c025"
+    },
+    "rca-cache-02.zip": {
+      "bytes": 42764530,
+      "sha256": "1d01a90547049efc99e8b5b0e00058f34260f5767f5f6f13b687674a48265026"
+    },
+    "rca-cache-03.zip": {
+      "bytes": 42870602,
+      "sha256": "44f97f7a83ccf98d084faa2f47a1c4bad364ca01378077be40aa32dc13a9b913"
+    },
+    "rca-cache-04.zip": {
+      "bytes": 42630988,
+      "sha256": "beece424cd892be0bb60d8c00c83534ede6d39e0957125f670c4e572f9d0712b"
+    },
+    "rca-cache-05.zip": {
+      "bytes": 26583132,
+      "sha256": "bf4978c5427177a41ec3d57d4af955c329226f6e8be50f2316acb15d4fc38666"
+    },
+    "rca-pilot-01.zip": {
+      "bytes": 9194876,
+      "sha256": "056bf5f33ed182c2808e6faf81ee0f8f87b7f8e2f55e93071e870d0aee34a870"
+    },
+    "rca-locked-01.zip": {
+      "bytes": 175472,
+      "sha256": "4da7268c395e4004e1642ce1d58d6d802fa675e7e52071c5a44a82b15034ca2d"
+    },
+    "rca-wide-01.zip": {
+      "bytes": 4879616,
+      "sha256": "a9b895b8c1ea3ebc9e4122c6692747f44ff9e4b47d21682c679a91e10675fd61"
+    },
+    "rca-deep-01.zip": {
+      "bytes": 31578906,
+      "sha256": "17fa96d716c4f22b3879d3ec35b47bc4d735e0322e4715ed1708c7ff627c5e1e"
+    },
+    "rca-deep-02.zip": {
+      "bytes": 19510944,
+      "sha256": "e7a977176f7efa52ba23d3dd36fc4caf20b4092d970d9c51eeb5d90316e7d698"
+    }
+  },
+  "groups": {
+    "cache": {
+      "runtime": "eyJjb2RlIjogIjlkZTRjYmRiNzA3NzA0MzA2MWI0YTc4YjJiZTdmMzljYmM3M2RiMGQxZjQ3ZWI4Y2M1MDVkYWQ2ZmM5MzZlMGQiLCAiZGV2aWNlIjogImN1ZGEiLCAiZmlsZXMiOiBbIjA2ZTA4NzAyZjRiODA1NWU0M2Q0M2ZmOWZkNzY0NzNmNjI5ZGY4MmFlMDNiZWI2YzJkMTFlYjIzNzA0ODYxNjIiLCAiODZjNmEwZWQ4YjRiMzQ1ODhiMGQyOTk5ZDAyZmQ3NjQ1OTdmNzIxOTFjMDRhNmQzZGVhOTdlODIzMDYwMTNlNiIsICI2YzhlZTM4YjkxZTMyYjk5Y2Y1MGIyZmM5OWM5NTcxYzE3NDZkZDU4YTkwMTM1MWQ0Nzc0NjM4YjdjZjUwMDc5Il0sICJncHUiOiAiTlZJRElBIEgxMDAgUENJZSIsICJudW1weSI6ICIyLjIuNiIsICJwb3J0YWJsZSI6IGZhbHNlLCAicmVjb3JkX2RyaWZ0IjogZmFsc2UsICJ0b3JjaCI6ICIyLjEwLjArY3UxMjgiLCAid2VpZ2h0IjogIjg1MzQ1ODQwZjAyOGIzZjY5YjcxYzdkNzZjMjBhNjM3MWJmOTZlMmE1MmVlZDg2M2M2MmU3ODUwNDY3ODMzMjQifQ==",
+      "arms": {
+        "pair": {
+          "files": 75,
+          "bytes": 1097384,
+          "tree": "3d8c73db3d57bf8ec4f6d3842af0a6bd98447cb06dd08b8f814807e6a0a3525d",
+          "size": 942256,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_noATF": {
+          "files": 75,
+          "bytes": 1165085,
+          "tree": "1e4413320587fce65222c475325c66f70e59960457eed74d8cf802c5771aef7e",
+          "size": 1008508,
+          "asset": "rca-cache-01.zip"
+        },
+        "polarity": {
+          "files": 75,
+          "bytes": 1092838,
+          "tree": "9a312eec3f8acfe57ce6e323cb97b1ffc4504382c7a969598f618a2170caaf53",
+          "size": 936508,
+          "asset": "rca-cache-01.zip"
+        },
+        "polarity_noATF": {
+          "files": 75,
+          "bytes": 1175235,
+          "tree": "7a52ce705663f4d312ac4e467a88f81ef147f770cb3f0e97fd0726792368ae09",
+          "size": 1017892,
+          "asset": "rca-cache-01.zip"
+        },
+        "base": {
+          "files": 75,
+          "bytes": 5838359,
+          "tree": "fece11a372cc4bc6378d75401916aa346f18d4f20768eec8715ce4cb768258a8",
+          "size": 5683732,
+          "asset": "rca-cache-01.zip"
+        },
+        "base_neg": {
+          "files": 75,
+          "bytes": 5650793,
+          "tree": "14b6109230c1a4eac5f9276fc23e07bc43e101bc1ca77d740773052e25984ab3",
+          "size": 5492336,
+          "asset": "rca-cache-01.zip"
+        },
+        "base_neg_noATF": {
+          "files": 75,
+          "bytes": 6447719,
+          "tree": "bb931c1858b2e19b308e477ddadcf65dcd061e06f153dc2f43da5f59545015de",
+          "size": 6298012,
+          "asset": "rca-cache-01.zip"
+        },
+        "base_noATF": {
+          "files": 75,
+          "bytes": 6348920,
+          "tree": "8728ad3a8e740664f200bf93e85fcb787c914d6edc20b0271e9fa3c0227020f3",
+          "size": 6195036,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_align": {
+          "files": 75,
+          "bytes": 1099407,
+          "tree": "f96dec933b2514a5237950075414a5df1e5134124b785d513e4e3b68818ad8e7",
+          "size": 944444,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_both50": {
+          "files": 75,
+          "bytes": 1123380,
+          "tree": "fa697e9066a43929dbe0ec0743819a713e50ce3f87c2fb58a9027950d8a07702",
+          "size": 967240,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_cap128": {
+          "files": 75,
+          "bytes": 669036,
+          "tree": "d8a814f02075916b7d69d97ff90784246d989734711d4ca9a44c67c549bb5ebb",
+          "size": 514592,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_cap32": {
+          "files": 75,
+          "bytes": 339001,
+          "tree": "1c58caa4ae72e2ed497b0cab486122aa926bca92aee8e7e61ed7a7aa3ace5785",
+          "size": 184700,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_cap64": {
+          "files": 75,
+          "bytes": 455818,
+          "tree": "cd41552467b09df17b0b2d9be4a64e82ecab06e11c7b5adb491f7208a7e58c36",
+          "size": 302012,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_clip10": {
+          "files": 75,
+          "bytes": 1097093,
+          "tree": "a5293fced7f1cd7d7dc701bd9d951e95de1dfb3ebafc2252b09945026d9c7bd6",
+          "size": 943048,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_clip20": {
+          "files": 75,
+          "bytes": 1105293,
+          "tree": "9d6e96fc97aabc08bc1cddab327352cb2cd98871561342590c1bf00c1fc9c17f",
+          "size": 951344,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_clip3": {
+          "files": 75,
+          "bytes": 1109003,
+          "tree": "13af613333b799bbddbd10e37713c471c044411d1d2b24ef7c00088a0be0e345",
+          "size": 954560,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_clip5": {
+          "files": 75,
+          "bytes": 1104621,
+          "tree": "39da220afd9ca1864887582fd5035f9a2528341a6fd7dd97f3f5f7901be6ccc1",
+          "size": 950608,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_fineKV": {
+          "files": 75,
+          "bytes": 1095920,
+          "tree": "157ed452cc1f587b3708b9c502903f2fe712c99a10c5db69252313f49d9e676e",
+          "size": 941184,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_fineQ": {
+          "files": 75,
+          "bytes": 1150170,
+          "tree": "80f4bacf08228a0a8515b07fa20a2ef1dd7be6d6181762b47d0be94d13a724cb",
+          "size": 996100,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_fineRel": {
+          "files": 75,
+          "bytes": 1093742,
+          "tree": "9ada44500c2f9c16a9ec9413652691bea8ef85a5e3edcd9c1b27bd805b298876",
+          "size": 938248,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_fineTime": {
+          "files": 75,
+          "bytes": 1148368,
+          "tree": "09e67f030fb39162aa25591a75fc59b2e9b972cf19d0d68bb728eea64645d855",
+          "size": 992900,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_fixedRead": {
+          "files": 75,
+          "bytes": 1105000,
+          "tree": "3df49c5eabcc3e983ed4cb569e9191398eb39e3eff34885033816344eefc0c54",
+          "size": 952304,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_floor16": {
+          "files": 75,
+          "bytes": 1098087,
+          "tree": "bf7578007ace3daf2e45c7037aac431eaee621563d07db500ff356fbf35be86c",
+          "size": 944364,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_floor32": {
+          "files": 75,
+          "bytes": 1101054,
+          "tree": "6bd6d594b5c34153d1eee7b0cb871c0455f6aaf426d9cf4101475b85f084f024",
+          "size": 948364,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_floor8": {
+          "files": 75,
+          "bytes": 1096772,
+          "tree": "9de0ea407e71e19c2ff442feaa2c93cfbe4b14678b9c15c38ccdc9767517f3a7",
+          "size": 943056,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_gain005": {
+          "files": 75,
+          "bytes": 1103173,
+          "tree": "eff3d1b8c058c72c1922d71c443fec62a577130b884a82ea00c20748ea69e143",
+          "size": 950596,
+          "asset": "rca-cache-01.zip"
+        },
+        "pair_gain010": {
+          "files": 75,
+          "bytes": 1111013,
+          "tree": "2ad956c6535ee6f35182a6b92cada91830c4cd9392ff6288b30969de5ded4b0c",
+          "size": 958276,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_gain020": {
+          "files": 75,
+          "bytes": 1125911,
+          "tree": "5a4bcb54691da51c33cd17b140b36befb2da1799096239ca23dbfb31d82a24c1",
+          "size": 973476,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_kv50": {
+          "files": 75,
+          "bytes": 1095474,
+          "tree": "a03be165d561dce6ab99adc4cf28d75d2c3091b86e0bd926fa081eab4cd05931",
+          "size": 940520,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_lag150": {
+          "files": 75,
+          "bytes": 1096206,
+          "tree": "05ae95362fe84f5f16683948a6c822558184b2cb4e0f0792fecf3bcd51181d92",
+          "size": 942504,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_lag50": {
+          "files": 75,
+          "bytes": 1094819,
+          "tree": "2024fad0833b6b6eeb22b5c39c19fd56eb22841d6aa148c3614bcad65cb20f59",
+          "size": 941508,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_longPost": {
+          "files": 75,
+          "bytes": 1097309,
+          "tree": "f81c1212dab79b726aa4a5f813d0bbb67fd478b3ddc9ac38f5fe69fb12042134",
+          "size": 942292,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_longPre": {
+          "files": 75,
+          "bytes": 1124922,
+          "tree": "507b4cf7bde7d4f82747c5faea0f048d9e4c277a066afd625193aa89ee576a85",
+          "size": 970320,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_mass100": {
+          "files": 75,
+          "bytes": 1110623,
+          "tree": "99155e3ac509bcdd05a8d1c7760942e81a0588049300b2a08df27100706db342",
+          "size": 958164,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_mass25": {
+          "files": 75,
+          "bytes": 1100290,
+          "tree": "d856a7c2873adf2a6073d6104ee998a225e8b965018e63ad7becb14455ba19e0",
+          "size": 946960,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_mass50": {
+          "files": 75,
+          "bytes": 1110479,
+          "tree": "6ce03aeb9a1f62f03ea1b38ed6c8d4e430b4a0dccb9de7192166f79b582e7c1c",
+          "size": 957336,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_mm1": {
+          "files": 75,
+          "bytes": 1101886,
+          "tree": "435e8854018d6f34152dd639934fd2eda5d0769cf7a9422a92c03f6b6c03aba8",
+          "size": 949360,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_mm2": {
+          "files": 75,
+          "bytes": 1099727,
+          "tree": "d17557cc68710c4381e5ec9e54f0bb4913de530e2c53a406d8970c50471693e2",
+          "size": 947252,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_noATF_shift-16": {
+          "files": 75,
+          "bytes": 1159783,
+          "tree": "966a44220482d6fc48ef0b97b37af253635955dc27c383be00b6836822228729",
+          "size": 1004412,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_noATF_shift-4": {
+          "files": 75,
+          "bytes": 1156310,
+          "tree": "b7caa3b2451d2f02b2696de9b683913bdfc9790e4fd506d6495aef78555a9270",
+          "size": 1001024,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_noATF_shift-8": {
+          "files": 75,
+          "bytes": 1162000,
+          "tree": "12dddc3ed76b631957672beae76416468b81c07c0768240428e3d01620197e38",
+          "size": 1006720,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_noATF_shift16": {
+          "files": 75,
+          "bytes": 1161496,
+          "tree": "393ed63d20b78e687767be9c4f0869aca5e26a804fb711dbdbd87368514a9b97",
+          "size": 1006336,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_noATF_shift4": {
+          "files": 75,
+          "bytes": 1160637,
+          "tree": "d5a4a5b52902ac0547edf8bca7440e49d943f504a12caeec214130731dba7db1",
+          "size": 1005608,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_noATF_shift8": {
+          "files": 75,
+          "bytes": 1163388,
+          "tree": "eea7679d137789d6dc898588ffb04f7b08b8f407b6634fa3ce9791baf2458b97",
+          "size": 1008248,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_noCarry": {
+          "files": 75,
+          "bytes": 1090144,
+          "tree": "a307e49265e3c14c1ef3e4f99c94f45cd8488b1e00832ad6a44c706313396fd4",
+          "size": 936764,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_noCompetition": {
+          "files": 75,
+          "bytes": 1128093,
+          "tree": "77eed26e0cbe812ea256f278ccb6fd6e73a85842c17c06107b28480c2471b8f0",
+          "size": 975428,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_noFF": {
+          "files": 75,
+          "bytes": 1038304,
+          "tree": "4eaf92d1c4602524025af005680a1c9847608f46a211e569bc53f9f772b49c1a",
+          "size": 884076,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_noGRU": {
+          "files": 75,
+          "bytes": 1093264,
+          "tree": "2b54d80a436d0e4779e7b44df785cf053941f89e66d323622f714fec11a96b08",
+          "size": 939956,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_noLag": {
+          "files": 75,
+          "bytes": 1095126,
+          "tree": "516ac1c693aacbfe9c725c9dc05ec85e99acf6f57472c01f456653036d0f03dc",
+          "size": 942040,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_noMessage": {
+          "files": 75,
+          "bytes": 927647,
+          "tree": "6d806bf92f90294a2a1dd36cb920097d2bad168e2cd006f72c3730d285657214",
+          "size": 772388,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_noRedund": {
+          "files": 75,
+          "bytes": 1026191,
+          "tree": "b40466d70553da9b37bf1f56f08a3d9a87b0bf22bc001948e9af3ca7a83a48f5",
+          "size": 871036,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_noRelation": {
+          "files": 75,
+          "bytes": 1053039,
+          "tree": "0a9b1d7e00dd599b66dc9d9e236ee2690e74e82d5e9e9a175a3913ec31b1605e",
+          "size": 897512,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_noTemporal": {
+          "files": 75,
+          "bytes": 929768,
+          "tree": "c113a2979f980cfea8dd836a224fd55b9568bb516f453f7596290d80ad796a51",
+          "size": 774188,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_pastOnly": {
+          "files": 75,
+          "bytes": 646872,
+          "tree": "f6314baeccbf7d3977e59d6f34e9b0bfa0934902bc58044b106a5e93459fccd9",
+          "size": 489340,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_perm17": {
+          "files": 75,
+          "bytes": 1103095,
+          "tree": "21f4297f1b7d7fc4cddcbf1bb06cb98b3d5a77b6ce122c5f2ce76ddcdba24fcf",
+          "size": 948188,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_perm23": {
+          "files": 75,
+          "bytes": 1103642,
+          "tree": "89ccc761b49895ed2ef728ba5121de2d972c4e75db8c02aa5356793e312ad47d",
+          "size": 948708,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_perm47": {
+          "files": 75,
+          "bytes": 1104393,
+          "tree": "483e87d8194b7cd9c8cb1283a97372192bce117fe0487aa0d4bacac32d890ed2",
+          "size": 949548,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_phase1": {
+          "files": 75,
+          "bytes": 1098565,
+          "tree": "2f8de69a1bf5e498bedf8e5062214b8b2d0be78b990473652c8183878a4df99d",
+          "size": 943748,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_phase2": {
+          "files": 75,
+          "bytes": 1097114,
+          "tree": "9272fa9acc8eca0209c350b07c19a3c984d28a8697537b63370ad0a275e5b3a9",
+          "size": 942224,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_phase3": {
+          "files": 75,
+          "bytes": 1098052,
+          "tree": "eba9b54021b423aea4c6dd19ef6df528cf88809df9d6c245fe6ca8c397f85486",
+          "size": 943192,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_phase4": {
+          "files": 75,
+          "bytes": 1098111,
+          "tree": "89fbe4290cad892f597f0ff07468eda6be801ccb98204b87d19c8bd10a955c8c",
+          "size": 943248,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_phase5": {
+          "files": 75,
+          "bytes": 1095832,
+          "tree": "598da78ea6d93afa17afe33a43a82823c0bfb79147367ae35f553689f3611a90",
+          "size": 941108,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_phase6": {
+          "files": 75,
+          "bytes": 1098080,
+          "tree": "eac63b80c03dd8c4d706ddcc83baafe7d09d535037d8323e84b87be982198846",
+          "size": 943328,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_phase7": {
+          "files": 75,
+          "bytes": 1099887,
+          "tree": "876093655be22a5e7a0897612a35697fc0de8afc2a3eccbadfb442d00acd724f",
+          "size": 945236,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_postOnly": {
+          "files": 75,
+          "bytes": 644192,
+          "tree": "34add8f3508d79f8326f6c0c3d2aba91a2662d0815ddc72741c92f4062b4635d",
+          "size": 488856,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_q25": {
+          "files": 75,
+          "bytes": 1145398,
+          "tree": "2c7609c4a6ca886eed78c7054dbe6a9d446fb3bc0e3753e8a321b5c459b89cdc",
+          "size": 990496,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_q50": {
+          "files": 75,
+          "bytes": 1126301,
+          "tree": "8f89be269d269247758501a8d14b38e316cb020ca183793e7583ef4d4066e970",
+          "size": 971588,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_q75": {
+          "files": 75,
+          "bytes": 1110009,
+          "tree": "e0d3c6b2a3126b6071aa26389cf9734d794c2e08135965366729b3602d19af01",
+          "size": 955700,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_ref128": {
+          "files": 75,
+          "bytes": 945658,
+          "tree": "ee7d5427c1db2eec040b8f54b312e915ffab9fd5001e482617fe7009a2507aa2",
+          "size": 787320,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_ref256": {
+          "files": 75,
+          "bytes": 960403,
+          "tree": "0d91ad4612c9e286af2b17c4330bf12b1beecbf0a553c3d64faf95aa2de2bfc6",
+          "size": 802272,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_ref32": {
+          "files": 75,
+          "bytes": 938394,
+          "tree": "1ac6323df00cef37ff9d1a02055bc8a0e3880d2dd50b0b1c1c9a88131d841344",
+          "size": 780036,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_ref512": {
+          "files": 75,
+          "bytes": 967831,
+          "tree": "a7bae0229fad0de28f9ea7d5dc08dfdbf75b6871104912d79e12123254ade0b2",
+          "size": 809564,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_ref64": {
+          "files": 75,
+          "bytes": 939762,
+          "tree": "0de54719f77c166279f29d5e2722a9e5783b417dae6252cfaa494fb92ec768fa",
+          "size": 781180,
+          "asset": "rca-cache-02.zip"
+        },
+        "pair_rel25": {
+          "files": 75,
+          "bytes": 1065488,
+          "tree": "35694017726177cb9d46449b15fb4cc7b1bd23d49f007344bfabc6d3aba45e97",
+          "size": 911324,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_rel50": {
+          "files": 75,
+          "bytes": 1084928,
+          "tree": "5d0aa6ddf6f7117490ccf3c6f0e9fdb8ac6707627ec6aa679132bb27313d7bdf",
+          "size": 931848,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_rel75": {
+          "files": 75,
+          "bytes": 1102298,
+          "tree": "6a78bfab8ba77b81a0a257dcb3f53b95f08edbd8601dcb9dc2c7b146eb2364f3",
+          "size": 948576,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_route0": {
+          "files": 75,
+          "bytes": 1052589,
+          "tree": "b5ba85094d8a4a18414aabe84fb5be9669c72e274857847cc464ea099a5b8978",
+          "size": 897488,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_routeEarly": {
+          "files": 75,
+          "bytes": 1108546,
+          "tree": "8c59a254aa2b912b0e05dca55551481d668413ae34598b84e9d3799443332208",
+          "size": 954700,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_routeLate": {
+          "files": 75,
+          "bytes": 1124856,
+          "tree": "e67f6cd472757186e46c9a8b02dd49761251bfd1a6d45d1223d3715ccda1f27e",
+          "size": 971664,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_scale0.5": {
+          "files": 75,
+          "bytes": 1103949,
+          "tree": "bdd5a91a1c2acd37f5277239576ca0d61e523dc5f183dc31a6ce093588f95d9b",
+          "size": 946816,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_scale0.75": {
+          "files": 75,
+          "bytes": 1104774,
+          "tree": "dbbccadb2a89fa06da5303405961a12fa870abc7b37dafb101a4a25533812f49",
+          "size": 947960,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_scale1.25": {
+          "files": 75,
+          "bytes": 1095515,
+          "tree": "3584c49108f28e430d914fa6ecea8e4481d029758718bc382da1679a166b75af",
+          "size": 939484,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_scale1.5": {
+          "files": 75,
+          "bytes": 1091190,
+          "tree": "a687818c00aaeca762ef055ca563cb7ead33af2f2ad6b17b6080613116011066",
+          "size": 935268,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_shift-1": {
+          "files": 75,
+          "bytes": 1098588,
+          "tree": "8d35944fda7dbc7f6c5aee241ab595d0cec3ac0b752250b9cea48626d6d3bd16",
+          "size": 941360,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_shift-16": {
+          "files": 75,
+          "bytes": 1098175,
+          "tree": "f2d9449ebc8a7da98ffd19a3311e106811bd614b4bb1a90b78b0df56371c19de",
+          "size": 940784,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_shift-32": {
+          "files": 75,
+          "bytes": 1095920,
+          "tree": "65ea531d30baf99a37585b44d6ee81d4bb922c7c20bc7ac4b5745393ecc656ac",
+          "size": 938740,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_shift-4": {
+          "files": 75,
+          "bytes": 1097230,
+          "tree": "93ab5bd652d08d32dd7c86d19dac82e97db70761f974b46336969ce78f3b8ac4",
+          "size": 939884,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_shift-8": {
+          "files": 75,
+          "bytes": 1099026,
+          "tree": "4089bf28921013afd2482299183d41a5a08223957fa7b7f7b3d2817b90aea601",
+          "size": 941788,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_shift1": {
+          "files": 75,
+          "bytes": 1095138,
+          "tree": "df96192bf0b5b13d8b23e97476250d5f0c04cfbb9cd1223dd7f20ab94577b16b",
+          "size": 938368,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_shift16": {
+          "files": 75,
+          "bytes": 1095196,
+          "tree": "b5609f6b8e8e28501306522e51b7386cc20d8fad27d938e725c4530e9ad7777c",
+          "size": 938440,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_shift32": {
+          "files": 75,
+          "bytes": 1098746,
+          "tree": "26371435c7598af18dc761810a7dbac51e8822c24ef9cf0b61b4e0d5e433cf87",
+          "size": 941616,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_shift4": {
+          "files": 75,
+          "bytes": 1096697,
+          "tree": "17ac3acb410bc570a24f9983a5d9c069fbd9efcb30305d35f1c66647e0031eb1",
+          "size": 940116,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_shift8": {
+          "files": 75,
+          "bytes": 1098602,
+          "tree": "c2e0911e9533717fd06ea2f433d6a1a357518c582496c02907a35f71474dfcd2",
+          "size": 941460,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_shortPost": {
+          "files": 75,
+          "bytes": 866439,
+          "tree": "abb520f61e2a7d90d071e332ad11942868b914631ef2b50e1f035f080220f168",
+          "size": 712440,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_shortPre": {
+          "files": 75,
+          "bytes": 866962,
+          "tree": "bc51e093431b984bff1a103dab2b0cecc64e36b773f2d757ed851d61808cf541",
+          "size": 713788,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_strongRedund": {
+          "files": 75,
+          "bytes": 1122972,
+          "tree": "d63535272c86ff7eee3be8fc439364f994f90658b1195d32336dac8254cb8c20",
+          "size": 969520,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_time17": {
+          "files": 75,
+          "bytes": 1022705,
+          "tree": "ccc22778dc57c72eabda6abee9a2323c27292976da68535ed66f4ec526aa1854",
+          "size": 865160,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_time23": {
+          "files": 75,
+          "bytes": 1025470,
+          "tree": "ac83f886e6c1e50b9598bf103a53d9c22c7cc07a8242d4d3b7574cccd2f27607",
+          "size": 867656,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_time47": {
+          "files": 75,
+          "bytes": 1017403,
+          "tree": "9d191a766e625a4509b03412dc61dc4f45c6de07997ec947ab7b19e10fc4eac0",
+          "size": 859392,
+          "asset": "rca-cache-03.zip"
+        },
+        "pair_uniform": {
+          "files": 75,
+          "bytes": 1077668,
+          "tree": "0066e7bea0cc13df7b9a5b218abd868afcba1f78696e7f6c9358b15f2172a875",
+          "size": 925268,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_align": {
+          "files": 75,
+          "bytes": 1093236,
+          "tree": "8193a10b89e0b0dd075a58af71bc88178aa7b174094688da1ddfac6458a0d8a8",
+          "size": 938048,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_both50": {
+          "files": 75,
+          "bytes": 1125735,
+          "tree": "5b701f7159713c6a82da1d64ca9ffe228ffbc1d43c5c7df76ae0ce00c686bba8",
+          "size": 969592,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_cap128": {
+          "files": 75,
+          "bytes": 668508,
+          "tree": "a6d60661a0487ed53f2a927a3a07c9fc86ab4757ce254981bd1f58e4fa9179df",
+          "size": 513692,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_cap32": {
+          "files": 75,
+          "bytes": 339319,
+          "tree": "cdaa884857277ee7fd8ac88c11b4877b1b6a000b65616296008a03093d746669",
+          "size": 184580,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_cap64": {
+          "files": 75,
+          "bytes": 458517,
+          "tree": "9c481ce2fb14ff830ab3b47258c53a4830a3801ca96d33fcff99e63ecd0cfc9a",
+          "size": 304132,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_clip10": {
+          "files": 75,
+          "bytes": 1090976,
+          "tree": "213f2c8f4bb5e50db70239686c4c205f23623d9dea6680777e2f29072207da64",
+          "size": 936480,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_clip20": {
+          "files": 75,
+          "bytes": 1098081,
+          "tree": "3a23e06e35f89961bc0343dee5aee13c872b21edf596f9982a54c3c7cb8c27cc",
+          "size": 943792,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_clip3": {
+          "files": 75,
+          "bytes": 1110014,
+          "tree": "cc2722dfd9a8fdc44b47e48f23b73d41a60d1efec77fe767d8f00845834b4656",
+          "size": 955056,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_clip5": {
+          "files": 75,
+          "bytes": 1102475,
+          "tree": "eb5fefe4b9d5e6e2d02e758ba7dd823f2318d83a97374c68d23384b840256695",
+          "size": 948208,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_fineKV": {
+          "files": 75,
+          "bytes": 1097957,
+          "tree": "7550c49e7667fb72df9f8dab61edc6452da0e3a98f5362f1ec10c6a97ded68f5",
+          "size": 942656,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_fineQ": {
+          "files": 75,
+          "bytes": 1151613,
+          "tree": "38d497a0bb7f0d04b29f1fbd8fb30a75e139447fbf4c10c8314f3a774705622a",
+          "size": 996976,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_fineRel": {
+          "files": 75,
+          "bytes": 1096341,
+          "tree": "c033ef26be100816f0b38803cbf623f900085906696f368f5c4f26157d3bf4a8",
+          "size": 940192,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_fineTime": {
+          "files": 75,
+          "bytes": 1152769,
+          "tree": "492032b901b9ed2a1e364a15860038eb903d127373714a28be13bf78085bc1e2",
+          "size": 997184,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_fixedRead": {
+          "files": 75,
+          "bytes": 1102520,
+          "tree": "5bfb93a8fdfebb08991d8126ee5d1972444b6077222c93da3cbc3628c1730001",
+          "size": 949404,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_floor16": {
+          "files": 75,
+          "bytes": 1092556,
+          "tree": "db3fb805b4537ca09b129011d7d960659a4298bc3063cb539e39e86067870409",
+          "size": 938556,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_floor32": {
+          "files": 75,
+          "bytes": 1095296,
+          "tree": "625a0038661b72bded3ab86b7fedbc690e85ffbf3e7912017882f60efd276d8e",
+          "size": 942316,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_floor8": {
+          "files": 75,
+          "bytes": 1091233,
+          "tree": "e9107c5571653441d26fac316ff5d17737f54576f4ddf5e6c7890a208a4499b1",
+          "size": 937168,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_gain005": {
+          "files": 75,
+          "bytes": 1101999,
+          "tree": "6ce4a6e3d18da8f0a71ba04f90c506ee61f422283542a0b62257885f099260ba",
+          "size": 948856,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_gain010": {
+          "files": 75,
+          "bytes": 1112797,
+          "tree": "7df2baadb52a8479219b826375fac6a43c0a638a8be6bba2add76b8a5a005509",
+          "size": 959768,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_gain020": {
+          "files": 75,
+          "bytes": 1133312,
+          "tree": "441e26a76bc1a6562935fae4775b8a7224a2e33fe099b4223c9acdaca9c92ac8",
+          "size": 980444,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_kv50": {
+          "files": 75,
+          "bytes": 1091718,
+          "tree": "b14c17611a673dc6bdfafffb69284c33751288d384ebd670aaa0be4d983764b7",
+          "size": 936376,
+          "asset": "rca-cache-03.zip"
+        },
+        "polarity_lag150": {
+          "files": 75,
+          "bytes": 1091105,
+          "tree": "4b50839b87c6404ab74c1b37441947e095a59e228ed0f8507c9775c82492cced",
+          "size": 936976,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_lag50": {
+          "files": 75,
+          "bytes": 1089826,
+          "tree": "33d74f8c04bdfb98a3ed64a70d964c0a9100e407437268b804dd7dbed94fb765",
+          "size": 936440,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_longPost": {
+          "files": 75,
+          "bytes": 1091788,
+          "tree": "00ca232624f80bdf4465b19bf467b48e9cf5a9c03ff56171ded784bda45422e8",
+          "size": 936524,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_longPre": {
+          "files": 75,
+          "bytes": 1118784,
+          "tree": "5b690ca2fb1faaef2ff4b8f91e8c9ca9f9d5a37e0870b1123fd75110965fef06",
+          "size": 963596,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_mass100": {
+          "files": 75,
+          "bytes": 1109717,
+          "tree": "b12e8d759ed77d4ef9ac117a39287c5d22ef1f3ff6b44595be5c361d152357e4",
+          "size": 957392,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_mass25": {
+          "files": 75,
+          "bytes": 1093857,
+          "tree": "e560fe958eb7f5a8bbd0800b9b2aeab37227b64964e5bda313a216887c0a34e3",
+          "size": 940140,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_mass50": {
+          "files": 75,
+          "bytes": 1104283,
+          "tree": "be27aefcd4c5aa6b4ca225131518a4a2a6f96a298e7c459eafd037f4a048017d",
+          "size": 950844,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_mm1": {
+          "files": 75,
+          "bytes": 1088768,
+          "tree": "9379e2f79ed58e0d91e0297f535d33a92322657a3d33243aa1c173d641a13802",
+          "size": 935428,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_mm2": {
+          "files": 75,
+          "bytes": 1089606,
+          "tree": "dcfce94dd749982ba8de99074cfb5560fe2a42cde1afdb830bf855b8f1b00542",
+          "size": 936592,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_noATF_shift-16": {
+          "files": 75,
+          "bytes": 1169169,
+          "tree": "02a271305504792ac6eb5716f7170926db3f2a7187ce7d377710bddaac26fcc6",
+          "size": 1013264,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_noATF_shift-4": {
+          "files": 75,
+          "bytes": 1172806,
+          "tree": "90b7c4e8b95b85f636d7894c8ba7ad2ea52452a01d6f636ed789140cab172bf2",
+          "size": 1017112,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_noATF_shift-8": {
+          "files": 75,
+          "bytes": 1169427,
+          "tree": "2094078830dd144dcec6c31144d8436f2874cc25517688355ce9bce1fedaadc8",
+          "size": 1013780,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_noATF_shift16": {
+          "files": 75,
+          "bytes": 1173402,
+          "tree": "470bd7140f2a85e3a12b6d5ff6b86e19bf4b498a8156e2dd9b953398d9d40379",
+          "size": 1018204,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_noATF_shift4": {
+          "files": 75,
+          "bytes": 1174295,
+          "tree": "a319c2c99fd5417f4e008898affc36ac529ebb1f31718530b11c896f173a9c13",
+          "size": 1018800,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_noATF_shift8": {
+          "files": 75,
+          "bytes": 1173846,
+          "tree": "8f0b3894f3f970295cc0a596f0b8439dd309bd72f95192b4545e722a572316fa",
+          "size": 1018576,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_noCarry": {
+          "files": 75,
+          "bytes": 1086142,
+          "tree": "37ffac7a7f14fc3a30adec09d3f506f16d21f84f27bcdd8103b5fa2f15c243f8",
+          "size": 932464,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_noCompetition": {
+          "files": 75,
+          "bytes": 1122915,
+          "tree": "f115b17b7ca4cd1e0c5d3005310bdc67d5eca75d0a6fe406508070a886c21704",
+          "size": 969964,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_noFF": {
+          "files": 75,
+          "bytes": 1045360,
+          "tree": "4c099875bcd5a34d9e553c8b187986655dc06b0a1e2f78a85d00613512c93fe9",
+          "size": 890392,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_noGRU": {
+          "files": 75,
+          "bytes": 1087741,
+          "tree": "6c4f2e658162a80699fda6d46764bfffc5c336481221ffe8e1f997607cb94ad9",
+          "size": 934192,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_noLag": {
+          "files": 75,
+          "bytes": 1089538,
+          "tree": "2ee7d7305b6e4923001711027595e53b2153a878a98271890e555b3459afd621",
+          "size": 936200,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_noMessage": {
+          "files": 75,
+          "bytes": 931246,
+          "tree": "8dec5a6b2eeff7bc0943a4cfc645582217ce52bd0d5b6ab482797a22b5007a38",
+          "size": 775212,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_noRedund": {
+          "files": 75,
+          "bytes": 1025404,
+          "tree": "9ffb566be97c98bfff7486adb52087e89a581a9cef56612c17baeb582c045dad",
+          "size": 870300,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_noRelation": {
+          "files": 75,
+          "bytes": 1057491,
+          "tree": "9db6e35ac78a966e4dfed4240f262572f9cdece5bb77c7afab4f5e59e3c82056",
+          "size": 901748,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_noTemporal": {
+          "files": 75,
+          "bytes": 922923,
+          "tree": "932b291582c7fc0a382b38900aefbab930c580104115fd97d324de0d46502bda",
+          "size": 766832,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_pastOnly": {
+          "files": 75,
+          "bytes": 646661,
+          "tree": "61a3f0589b4c02180d5791a772a25484d6b7d9ca70a8328949e52af9e42e45fd",
+          "size": 488964,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_perm17": {
+          "files": 75,
+          "bytes": 1100826,
+          "tree": "71e9e02e8811cc2b11a929fcf585e4bda639203d0866fa34b6dda551ffe93800",
+          "size": 945528,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_perm23": {
+          "files": 75,
+          "bytes": 1097807,
+          "tree": "3a485c768ebd0d62151e5f74f668bf5e2cf8c2424eacc98b2a6122fb2d2699c2",
+          "size": 942152,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_perm47": {
+          "files": 75,
+          "bytes": 1099048,
+          "tree": "6cadc654b7918fa04476d19762dd1fb9515db4432c19379182f68332d8b9b201",
+          "size": 943504,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_phase1": {
+          "files": 75,
+          "bytes": 1094766,
+          "tree": "88554a69789bd65282f08aea73337800efb5c27c1bbb3314c92044ace2aab467",
+          "size": 939704,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_phase2": {
+          "files": 75,
+          "bytes": 1095756,
+          "tree": "e7c741887c212f5440e62a3de1acf0704bb291403d7be7a994fe13aa728b4b5c",
+          "size": 940568,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_phase3": {
+          "files": 75,
+          "bytes": 1093904,
+          "tree": "4bc13228bb1f5c8b7b47d8439ffe52f513dd426952a2aa89b0e919962344a428",
+          "size": 938820,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_phase4": {
+          "files": 75,
+          "bytes": 1092912,
+          "tree": "ef1d4ffaacf99082c36755a44d06888ba3d8f4d99cdb7d4eb1205fccd75fb4fa",
+          "size": 937760,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_phase5": {
+          "files": 75,
+          "bytes": 1095324,
+          "tree": "0ea0d01a8ec8b6de6950ad5672b077266423229a122bdd99245781afabf5b713",
+          "size": 940060,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_phase6": {
+          "files": 75,
+          "bytes": 1095359,
+          "tree": "70cdf8da8fb3f4516472156a8e718c83281835e813aa848ed3bce6413f3dc14f",
+          "size": 940080,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_phase7": {
+          "files": 75,
+          "bytes": 1098139,
+          "tree": "021ba1fb907f86a066a6c9270ba0304b8924ed88bc71cd273711abbaadf47262",
+          "size": 943028,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_postOnly": {
+          "files": 75,
+          "bytes": 646878,
+          "tree": "62619a54b05d320aa22c822233516cc37a02ce889dbcf599c36a6232b1b29108",
+          "size": 491172,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_q25": {
+          "files": 75,
+          "bytes": 1150747,
+          "tree": "84370acce50f5bbcc656409b346838431ca89ceb0a6ebe8597f0ef1bdcbdebd6",
+          "size": 995288,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_q50": {
+          "files": 75,
+          "bytes": 1126187,
+          "tree": "39dd4c29a8cc19fef666c13ea51f00a9f49b5ad6276b63db567651938f09cb2f",
+          "size": 971440,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_q75": {
+          "files": 75,
+          "bytes": 1106272,
+          "tree": "02ac2039c8a9c67b0826dc874be7b4c87bf76e55292ddf2e1d055dbc7730c3a9",
+          "size": 951512,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_ref128": {
+          "files": 75,
+          "bytes": 944854,
+          "tree": "90b62050b6840f5a81a5f8199a5b7078fa8f7dac68d25e30240d947e1ee5e887",
+          "size": 785988,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_ref256": {
+          "files": 75,
+          "bytes": 958495,
+          "tree": "ccf82ffb961e4ddfa7d629bb9b753f557cf40cb1f2c36f5ee5ee0a70bee9a43d",
+          "size": 799680,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_ref32": {
+          "files": 75,
+          "bytes": 937418,
+          "tree": "5b65682ec6aa505aee2116d24a3f9e5d8593af7d44472ecaa8edad53911fceb2",
+          "size": 778652,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_ref512": {
+          "files": 75,
+          "bytes": 968510,
+          "tree": "2e2dd7e75bf802a679682cc7258dc76cccd5166367c31bee2bec60cef52b2509",
+          "size": 809604,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_ref64": {
+          "files": 75,
+          "bytes": 939616,
+          "tree": "4e2f70efab649ef3afc9c77289908287c9603e2653c7b588fcedcda8a0277fda",
+          "size": 780744,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_rel25": {
+          "files": 75,
+          "bytes": 1066954,
+          "tree": "ea463ae8a849824d81e6a5f627c84b2b1f5397cdeea788596a2b8b40ebfc521f",
+          "size": 912244,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_rel50": {
+          "files": 75,
+          "bytes": 1083572,
+          "tree": "72bd750980dbb7467e8433b2e8ea71bd30a984292070cb3ab476db8e8676f70e",
+          "size": 929900,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_rel75": {
+          "files": 75,
+          "bytes": 1101274,
+          "tree": "c623f938060ead6e3fc6308083e4fb6c79ca4a4c940f39e820abd5e173f5faf0",
+          "size": 947308,
+          "asset": "rca-cache-04.zip"
+        },
+        "polarity_route0": {
+          "files": 75,
+          "bytes": 1057191,
+          "tree": "e186a3f3e82273cae8c8cf665a7eb1d3d90081239e4cd0aca705183fc0277410",
+          "size": 901732,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_routeEarly": {
+          "files": 75,
+          "bytes": 1113247,
+          "tree": "da66e70710f4be778d8acb93459d70d03bf76738690a4e067509015898ebaf5a",
+          "size": 958424,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_routeLate": {
+          "files": 75,
+          "bytes": 1127089,
+          "tree": "57f15b7710c7b8b6e95db506abbf27dd3346d6d029e9730ff8dd3409a60b7f94",
+          "size": 973468,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_scale0.5": {
+          "files": 75,
+          "bytes": 1112248,
+          "tree": "34071903dc985d5b5824de7c9d6a6bd24bc1ef1eea2b11297328f84ca647eec5",
+          "size": 954608,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_scale0.75": {
+          "files": 75,
+          "bytes": 1105211,
+          "tree": "3453e94932ecb2c48d4a92343f6ae0ae05bd813b32db12c91daa56d81208da8f",
+          "size": 948056,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_scale1.25": {
+          "files": 75,
+          "bytes": 1085139,
+          "tree": "5a6433aab05ce0318f4d078aac50f948e1841d5986b2214d4d566c7bb2b4af96",
+          "size": 928240,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_scale1.5": {
+          "files": 75,
+          "bytes": 1075605,
+          "tree": "238e66c1a040984add4c1c14420224f170d9c69002ebf64b8131a336653f7c09",
+          "size": 919460,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_shift-1": {
+          "files": 75,
+          "bytes": 1093696,
+          "tree": "67e0f52de9b29b4a51a50d653f7c38cba2ca10d4f2b3770c745921d3519a5bac",
+          "size": 936388,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_shift-16": {
+          "files": 75,
+          "bytes": 1091552,
+          "tree": "b7e705630a62dfe7b7f92f209f442b8611e11617d11c4924805b766a4a6c0350",
+          "size": 933900,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_shift-32": {
+          "files": 75,
+          "bytes": 1087518,
+          "tree": "0ebbf48e0d00b1f6c6f43c06af63b16d41c537f1916fba74fd0ca05a412a55f5",
+          "size": 929836,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_shift-4": {
+          "files": 75,
+          "bytes": 1092625,
+          "tree": "8a0cf42a57900b053d2a4344ef5d7380b7237942d22f8c6bcea0a96c9de06509",
+          "size": 935288,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_shift-8": {
+          "files": 75,
+          "bytes": 1096084,
+          "tree": "048bb208a014a24344b9fc97a0a609e26418efc9486e503568ba32dd75671cb9",
+          "size": 938692,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_shift1": {
+          "files": 75,
+          "bytes": 1093631,
+          "tree": "6f88c6d51745449d9fc998a6809c527ad21c867c04e6cf508f63a28637d6c3a6",
+          "size": 936616,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_shift16": {
+          "files": 75,
+          "bytes": 1098700,
+          "tree": "bd0d56de4417bd1a7723908af6a200c36bc0bb487656ff49035b8d9079e51141",
+          "size": 941636,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_shift32": {
+          "files": 75,
+          "bytes": 1094429,
+          "tree": "e82c7815311b80a1f653c4791f150722ad8a61a0edf6902e1b9e459f860b2edd",
+          "size": 937188,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_shift4": {
+          "files": 75,
+          "bytes": 1092653,
+          "tree": "7752b7d724a5fd94b61c1488c0f781a2a2c99ef962de87e3d09feae530d592ae",
+          "size": 935448,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_shift8": {
+          "files": 75,
+          "bytes": 1093804,
+          "tree": "a3be4de51ca82a50c4fff99078ffcd0cf40b7e335bcbb2dda63ad7d11030fdb1",
+          "size": 936552,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_shortPost": {
+          "files": 75,
+          "bytes": 858638,
+          "tree": "69690e4cada7f0c70ef41d06b1c020ce910038299bf128c64dcc667fa10da605",
+          "size": 704584,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_shortPre": {
+          "files": 75,
+          "bytes": 868600,
+          "tree": "980395b292453caf4fee378d8ff0c3fc177da931c642cfad34fef46c1d983668",
+          "size": 715180,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_strongRedund": {
+          "files": 75,
+          "bytes": 1129798,
+          "tree": "ed572e9f3d08ab1365d5476b70e150f2959022888af19306e287f6755ef28c1f",
+          "size": 975548,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_time17": {
+          "files": 75,
+          "bytes": 1009598,
+          "tree": "de13f137f85ae78902f46bb6fc4a71c50e21353b86e734a3a6575eae2f03c8f1",
+          "size": 851412,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_time23": {
+          "files": 75,
+          "bytes": 1017023,
+          "tree": "64cfa62f8e267482ddb6b9e09714bc5bc0bf588411b315f6057eb382f0288218",
+          "size": 858944,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_time47": {
+          "files": 75,
+          "bytes": 1006866,
+          "tree": "888c2cfff72a3318bbf8ce6c7bc69d0de12d60a630e78e11bf22e0bcaa88083a",
+          "size": 848368,
+          "asset": "rca-cache-05.zip"
+        },
+        "polarity_uniform": {
+          "files": 75,
+          "bytes": 1071148,
+          "tree": "2845a8f3484e309bd2e3dbc8c3fe0272d700b74839c759c7b6a14ba4d27fd7d8",
+          "size": 918296,
+          "asset": "rca-cache-05.zip"
+        },
+        "randomSigns101": {
+          "files": 75,
+          "bytes": 1109953,
+          "tree": "e0e17d9fc82511533a42888ff74660ee0601191f2a4c6703759a2b2dc8bd3ff1",
+          "size": 953748,
+          "asset": "rca-cache-05.zip"
+        },
+        "randomSigns17": {
+          "files": 75,
+          "bytes": 1109055,
+          "tree": "25c0e01583035b421d2aa5e99579905b51e1996bf6f01451b2f141cc59d7570b",
+          "size": 952476,
+          "asset": "rca-cache-05.zip"
+        },
+        "randomSigns23": {
+          "files": 75,
+          "bytes": 1103821,
+          "tree": "ee74afca85784cb284f9863319bee850b9b96f6e8087c2eb5f99e6b03a5c3249",
+          "size": 947256,
+          "asset": "rca-cache-05.zip"
+        },
+        "randomSigns47": {
+          "files": 75,
+          "bytes": 1113143,
+          "tree": "c80f9cc861d0ed39adccc59db2213340b403e4703a57a39d5d837edffc97d51d",
+          "size": 956932,
+          "asset": "rca-cache-05.zip"
+        },
+        "randomSigns71": {
+          "files": 75,
+          "bytes": 1107904,
+          "tree": "99eca34918e7147e46fba4d40afca9f9d6bebf5daa3c8cb12c571b08f5438b50",
+          "size": 950948,
+          "asset": "rca-cache-05.zip"
+        }
+      }
+    },
+    "pilot": {
+      "runtime": "eyJjb2RlIjogIjlkZTRjYmRiNzA3NzA0MzA2MWI0YTc4YjJiZTdmMzljYmM3M2RiMGQxZjQ3ZWI4Y2M1MDVkYWQ2ZmM5MzZlMGQiLCAiZGV2aWNlIjogImN1ZGEiLCAiZmlsZXMiOiBbIjA2ZTA4NzAyZjRiODA1NWU0M2Q0M2ZmOWZkNzY0NzNmNjI5ZGY4MmFlMDNiZWI2YzJkMTFlYjIzNzA0ODYxNjIiLCAiODZjNmEwZWQ4YjRiMzQ1ODhiMGQyOTk5ZDAyZmQ3NjQ1OTdmNzIxOTFjMDRhNmQzZGVhOTdlODIzMDYwMTNlNiIsICI2YzhlZTM4YjkxZTMyYjk5Y2Y1MGIyZmM5OWM5NTcxYzE3NDZkZDU4YTkwMTM1MWQ0Nzc0NjM4YjdjZjUwMDc5Il0sICJncHUiOiAiTlZJRElBIEgxMDAgUENJZSIsICJudW1weSI6ICIyLjIuNiIsICJwb3J0YWJsZSI6IGZhbHNlLCAicmVjb3JkX2RyaWZ0IjogZmFsc2UsICJ0b3JjaCI6ICIyLjEwLjArY3UxMjgiLCAid2VpZ2h0IjogIjg1MzQ1ODQwZjAyOGIzZjY5YjcxYzdkNzZjMjBhNjM3MWJmOTZlMmE1MmVlZDg2M2M2MmU3ODUwNDY3ODMzMjQifQ==",
+      "arms": {
+        "pair": {
+          "files": 5,
+          "bytes": 78574,
+          "tree": "2a4d59d1eb99063ff2e9703900150afe2f4bfed4f85536ea92e55a99a74d27a4",
+          "size": 22324,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noATF": {
+          "files": 5,
+          "bytes": 81694,
+          "tree": "35f4915afc7d1738f625efdc244e38357d92f66b6d35aaeb3457a5f8d24563fc",
+          "size": 22732,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity": {
+          "files": 5,
+          "bytes": 79262,
+          "tree": "512eb4e301950cffc4608218da3e5e720d88f53a0e46507e6c7a524253fee100",
+          "size": 22284,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noATF": {
+          "files": 5,
+          "bytes": 82695,
+          "tree": "220fa57b3938ce41c525fb836698cec8842677924e9883cde959f12dcb374db4",
+          "size": 22760,
+          "asset": "rca-pilot-01.zip"
+        },
+        "base": {
+          "files": 5,
+          "bytes": 60422,
+          "tree": "dee33a6a30328612f5afb036705d385cd39909a883204fbf5f032d0626256a91",
+          "size": 15564,
+          "asset": "rca-pilot-01.zip"
+        },
+        "base_neg": {
+          "files": 5,
+          "bytes": 62377,
+          "tree": "b63994341751858d64a268aa0a48f8bcf48b0da5ff30ddbe37b11a597b8026b2",
+          "size": 14572,
+          "asset": "rca-pilot-01.zip"
+        },
+        "base_neg_noATF": {
+          "files": 5,
+          "bytes": 64878,
+          "tree": "6dfb0ee56f25f840e95c000b3734db161677f2b35b10e12564b6bc4ef974f5b7",
+          "size": 15308,
+          "asset": "rca-pilot-01.zip"
+        },
+        "base_noATF": {
+          "files": 5,
+          "bytes": 62559,
+          "tree": "59e9a8614b7069811d23040f1b761ce36b0b0a927b5c06b0b2c38dfa44746c6b",
+          "size": 15104,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_align": {
+          "files": 5,
+          "bytes": 81964,
+          "tree": "1a54fca17f530c2c3b09a5b662f7b6ed6ab15de983d4f5026c83247ac2089ee7",
+          "size": 23464,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_both50": {
+          "files": 5,
+          "bytes": 91320,
+          "tree": "3567c9d28270f35c7b8dea00807ba7e855b2a1e9433a9cb9b6e06bf1ce40da36",
+          "size": 22852,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_cap128": {
+          "files": 5,
+          "bytes": 82490,
+          "tree": "c33e0c3cec663f22e2cc8fa2b33c937de8a51a264c335aae43555447ee2a3f20",
+          "size": 23580,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_cap32": {
+          "files": 5,
+          "bytes": 68679,
+          "tree": "bf56d3a95f4668135f876b3529b644c97dcf414123bb76fe567910ccf509031d",
+          "size": 15444,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_cap64": {
+          "files": 5,
+          "bytes": 81638,
+          "tree": "b53f1e49ad22fed16641bb0b68afcab267d6934a4523d81e3663ed9fafc17b82",
+          "size": 22916,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_clip10": {
+          "files": 5,
+          "bytes": 89557,
+          "tree": "32872e807f3e2150634458167d0d8039a402dd9733d17c3bf510484305289967",
+          "size": 22988,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_clip20": {
+          "files": 5,
+          "bytes": 90181,
+          "tree": "b33e7755d0f5236de1d2fbbf738a43f3d0ef5a6735b64c1b08aa09b77068e90b",
+          "size": 23184,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_clip3": {
+          "files": 5,
+          "bytes": 71742,
+          "tree": "779e43a2490553f9930eae6c62197f0b918cde6452a84d449a3c04a98d5654b2",
+          "size": 22784,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_clip5": {
+          "files": 5,
+          "bytes": 70610,
+          "tree": "8f2989a00b82fc95c92f804a489ff749bddb6653840d46912eb57d6931441e51",
+          "size": 21940,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_fineKV": {
+          "files": 5,
+          "bytes": 82506,
+          "tree": "640a84612da0048e3b69378b6d18a1af29cf70bca61b5f9be9b46b4438604cb7",
+          "size": 23320,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_fineQ": {
+          "files": 5,
+          "bytes": 100803,
+          "tree": "5a8b5f6adfe1a42c3518639d4dfa13e09dd0230bebfb86452cf3a84301a05956",
+          "size": 24000,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_fineRel": {
+          "files": 5,
+          "bytes": 81205,
+          "tree": "1a44a6773db7bed01a475621c254733fa2a64b9c2f39d714fa57fd62e433da30",
+          "size": 23140,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_fineTime": {
+          "files": 5,
+          "bytes": 71626,
+          "tree": "66b3b768458d394e05448ae7849e46a52e5ee366f76282472137795d4006e76d",
+          "size": 21552,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_fixedRead": {
+          "files": 5,
+          "bytes": 81742,
+          "tree": "bdadeb6ce4a2799272fbca85dbc3ee1820bf9e9921e30575b295a820f480f466",
+          "size": 22168,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_floor16": {
+          "files": 5,
+          "bytes": 82644,
+          "tree": "3a5ab6b08bc15e3e3de6656cdd88f0c0d7b6bda58b393492b84d44c09bf434ac",
+          "size": 23312,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_floor32": {
+          "files": 5,
+          "bytes": 92297,
+          "tree": "2cc6c2b76b08a5e92b4c86f4be9faabc8a2f493a392081b2f975ea98fab3e616",
+          "size": 23412,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_floor8": {
+          "files": 5,
+          "bytes": 81857,
+          "tree": "23dbfc2917174b31efd44e22599a2536fb35dcd529777f5043f0a98c0e34c198",
+          "size": 23052,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_gain005": {
+          "files": 5,
+          "bytes": 71254,
+          "tree": "f086ffd93b71a77a3f2e29d3b4bf9286a135ecd9c5e01ee205876e6ea56a12ef",
+          "size": 21996,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_gain010": {
+          "files": 5,
+          "bytes": 71215,
+          "tree": "74ef340e36f03a032141c166f3c312ca49a73ad4bc3f9d2ccb1c46bddcaa2f37",
+          "size": 22220,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_gain020": {
+          "files": 5,
+          "bytes": 90917,
+          "tree": "be14193003d4b01b9294efef37106fad64f1cebdd8ea1efc59ed6cccc361d59c",
+          "size": 23852,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_kv50": {
+          "files": 5,
+          "bytes": 90854,
+          "tree": "d97a15b0216a9b57c0512731b09a2b93a7f13c34c944a89e058703f1d24db318",
+          "size": 23472,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_lag150": {
+          "files": 5,
+          "bytes": 81377,
+          "tree": "41de34ae5a8606c6effaad68188bb831ee01c1cedc29f1f4d5701bc6ca826748",
+          "size": 22604,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_lag50": {
+          "files": 5,
+          "bytes": 71189,
+          "tree": "6381d6f14dfcc10e7473ff77efab5d6ceec74060be1ea2add69b7d1850267c9a",
+          "size": 22164,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_longPost": {
+          "files": 5,
+          "bytes": 82012,
+          "tree": "ceff42a2abb139796d47bc4d7784313bbde11db5d0e7a445f017855a0797277c",
+          "size": 22392,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_longPre": {
+          "files": 5,
+          "bytes": 82780,
+          "tree": "a9202a3451ea083f49920e5a022618118a63777b535656389eecd9fa94ab864a",
+          "size": 23160,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_mass100": {
+          "files": 5,
+          "bytes": 84333,
+          "tree": "4e67c14a73b050f586e3dfc5c066af0a619c3774658e8f28f622d0c56b68c957",
+          "size": 25236,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_mass25": {
+          "files": 5,
+          "bytes": 82108,
+          "tree": "dd575fce9f199a03fb626dd2f67dacf7b8700a244d349033d434a8eda8af88b4",
+          "size": 23612,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_mass50": {
+          "files": 5,
+          "bytes": 71894,
+          "tree": "b8d2c1d9452ffbd990ac05da046f249ada829a53e259f228c68819190b6f1bd0",
+          "size": 23436,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_mm1": {
+          "files": 5,
+          "bytes": 89193,
+          "tree": "d4b0aade94a29bda5c7c0718ce29cf0d3b27e949baaa543dce169b537254e9d6",
+          "size": 23532,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_mm2": {
+          "files": 5,
+          "bytes": 89326,
+          "tree": "97a09a3c64de13e72f87f7aac07c5921e1d41d6c4e26449436df2428b42d7e70",
+          "size": 23080,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noATF_shift-16": {
+          "files": 5,
+          "bytes": 95217,
+          "tree": "fa0ca7b1a973eb921beda25614949c9523a4df244fe350701115bd24f9227e51",
+          "size": 23876,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noATF_shift-4": {
+          "files": 5,
+          "bytes": 104379,
+          "tree": "6d21f657b02895153da166dd99c820301e691d1124a6ca9e65f5299dd0921a66",
+          "size": 23260,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noATF_shift-8": {
+          "files": 5,
+          "bytes": 115419,
+          "tree": "ca69f742100ecb49a3ff0979ae8b5ebbee5b5b66001980b667f3be1d5f539243",
+          "size": 24356,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noATF_shift16": {
+          "files": 5,
+          "bytes": 95841,
+          "tree": "2bc72d0a9216a5c453e6d8dd027f03ca2c2f0a67b4b948e073382485e3ede274",
+          "size": 23860,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noATF_shift4": {
+          "files": 5,
+          "bytes": 82801,
+          "tree": "1cc818af3c52b5e245ddcf6b84b06c6d85e391a787bf7f2b477b8b54438cc6e5",
+          "size": 22464,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noATF_shift8": {
+          "files": 5,
+          "bytes": 105107,
+          "tree": "29bb248118cd3c33c5032b71dcb0fce4def1075f3f5bbff1f4db6cbd313384d4",
+          "size": 23496,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noCarry": {
+          "files": 5,
+          "bytes": 81653,
+          "tree": "462bdb38007f8ad489f7325e01c77867a06ed6bda52c13e45b4d5bf0f7b595c1",
+          "size": 22432,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noCompetition": {
+          "files": 5,
+          "bytes": 73755,
+          "tree": "ff4003d76505af2c4070cccbd88ecd5838c7ec9643703ec10483b90ebbe559e6",
+          "size": 22360,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noFF": {
+          "files": 5,
+          "bytes": 98750,
+          "tree": "e28526abd0586eb0fa8cd1d05289deabfbe5e37ebe621d79c48e10a43dca0a29",
+          "size": 33140,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noGRU": {
+          "files": 5,
+          "bytes": 70935,
+          "tree": "7b4871d937c81d6beb414e8427592e962c550cd6e52448bb1a48658f524104af",
+          "size": 22212,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noLag": {
+          "files": 5,
+          "bytes": 81249,
+          "tree": "28882a8c94ac7c41ed6e259e32a57f667f54d58febd9fcec45ba9beedeca3088",
+          "size": 22612,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noMessage": {
+          "files": 5,
+          "bytes": 73203,
+          "tree": "3f1f9e5c0c7c25d9d7234318380ae4beb9bef10d82feb8f7423d053d5d225ee8",
+          "size": 23096,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noRedund": {
+          "files": 5,
+          "bytes": 92549,
+          "tree": "800dd989b421848d8c6f76384c11a79e52dd7be9caa0452cdacdbb48a84aef05",
+          "size": 24268,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noRelation": {
+          "files": 5,
+          "bytes": 72790,
+          "tree": "43c8883aa3c6f7b82a48ce884f803896b950118a376f278ce11aa9be9d89a5fa",
+          "size": 22724,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_noTemporal": {
+          "files": 5,
+          "bytes": 94534,
+          "tree": "d32b4b55a1d7e83349f3b4b53a1fed979927ca878d47cd7cfb828d28ffcc9e7f",
+          "size": 24128,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_pastOnly": {
+          "files": 5,
+          "bytes": 54886,
+          "tree": "35f53a0dab693b96ea7a1c720bd0fdf2dc60f45c10047a1bb64af5c76b783005",
+          "size": 15340,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_perm17": {
+          "files": 5,
+          "bytes": 71666,
+          "tree": "35f496bc9348f75067eb128a27355c7a8fdec8b7cf28751b5cf7e4f2d8539cb1",
+          "size": 21984,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_perm23": {
+          "files": 5,
+          "bytes": 71325,
+          "tree": "f1cf3572b2c41f020cb1bea3c234e73db5360bdbe737ee0391a374780d1600f6",
+          "size": 21960,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_perm47": {
+          "files": 5,
+          "bytes": 81276,
+          "tree": "8bef45b21c40221bfe6d41ced0bbef227e3997ae46c5853c7b425774904e321e",
+          "size": 22440,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_phase1": {
+          "files": 5,
+          "bytes": 72839,
+          "tree": "5d71a183c48dfc86ba83c1eac8285d320203f771c51cd5e7420f901a0e67de9b",
+          "size": 23312,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_phase2": {
+          "files": 5,
+          "bytes": 92085,
+          "tree": "1bdbb100cde7513305a106a9e6a7e409ed3d63e713b44758c2297988c0e7c380",
+          "size": 25440,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_phase3": {
+          "files": 5,
+          "bytes": 91711,
+          "tree": "81806abf0ae8fef79746dec0c56c107e08327e03d952437cd06184f1493c764c",
+          "size": 23920,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_phase4": {
+          "files": 5,
+          "bytes": 102209,
+          "tree": "866c4bdbf4daa447b641151a0ca44feff901e0c18aa08334ab82993b65b92d73",
+          "size": 24516,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_phase5": {
+          "files": 5,
+          "bytes": 81610,
+          "tree": "47406c9da5dbc3c97f5ba9a0fe4a4af0b9ea2a0ecf249bc8884f4f248f65ac25",
+          "size": 23528,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_phase6": {
+          "files": 5,
+          "bytes": 81605,
+          "tree": "a8a9c6c42b8e2f8f4d96be301bb3b6f82cd432c7cc4ed8f2c054c1de777f5fab",
+          "size": 23352,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_phase7": {
+          "files": 5,
+          "bytes": 81219,
+          "tree": "1b089e6ea80eab6ac7d54bc5bc87c6b4f11c73dabfcb92d60b059a3867b38837",
+          "size": 23280,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_postOnly": {
+          "files": 5,
+          "bytes": 75393,
+          "tree": "3bdf47edcb03a49e67e94df61fc47699d9bc51a6fbea99022e3854d0aa1f8beb",
+          "size": 24368,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_q25": {
+          "files": 5,
+          "bytes": 108229,
+          "tree": "2c04d9480cbc16c2d8963078cd3db1ff228098cd387965eafe158f08787caf32",
+          "size": 24692,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_q50": {
+          "files": 5,
+          "bytes": 79364,
+          "tree": "36bcda7f1dafdb2c38edd562f195611becf6a308cebe6333a7571d44752d4454",
+          "size": 22192,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_q75": {
+          "files": 5,
+          "bytes": 79546,
+          "tree": "132d4b7acf92015c028e6d2d5e982b3f48397fc5644fa69b1e08eb20aa860bd1",
+          "size": 21796,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_ref128": {
+          "files": 5,
+          "bytes": 80883,
+          "tree": "1113bba7e6746def77e01ff9c3d3650e96522bacd89b121e13489d926e7c189a",
+          "size": 22012,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_ref256": {
+          "files": 5,
+          "bytes": 62203,
+          "tree": "6f3086c0cdc0fed486c6877cae4c1686179390a53c6af5bab770bb0d632b8eef",
+          "size": 21536,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_ref32": {
+          "files": 5,
+          "bytes": 61591,
+          "tree": "6451034b897d7030a165f2314ef5f6738cdb1980d1cc2d32f6e80783879d0e2b",
+          "size": 21272,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_ref512": {
+          "files": 5,
+          "bytes": 81254,
+          "tree": "63444cba65e69535e81fef46708799230ade310a49b27e5516c7d007ea097497",
+          "size": 22636,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_ref64": {
+          "files": 5,
+          "bytes": 91006,
+          "tree": "4d9facf85443dee365162defd82ee68064e48fd90aad6c8207aa7e5373b9d05c",
+          "size": 23324,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_rel25": {
+          "files": 5,
+          "bytes": 70645,
+          "tree": "7c84f924894723700f00c8c854bd5a01e512fd433323cc61cbcec63c9883d106",
+          "size": 22048,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_rel50": {
+          "files": 5,
+          "bytes": 100267,
+          "tree": "4805d91d9fa83a5dbe462276ccbb78b0c3fd5e6682ef423e588af30cd88355fd",
+          "size": 24120,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_rel75": {
+          "files": 5,
+          "bytes": 70656,
+          "tree": "6de4d87782d0d6be5f210b1f689cc88659b3df6948a9f7fdf832deb739b918fb",
+          "size": 21916,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_route0": {
+          "files": 5,
+          "bytes": 71576,
+          "tree": "0c0eb90ae644b47122b8f5510b9324cda280d2c111cda7f27774526f07dfd2b8",
+          "size": 22688,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_routeEarly": {
+          "files": 5,
+          "bytes": 82851,
+          "tree": "7ecba34aa41888ab04a7fed6f8a9f1ebfd282a0acde89546c7456cb951a4ecb9",
+          "size": 22716,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_routeLate": {
+          "files": 5,
+          "bytes": 82037,
+          "tree": "8ed6e821dfae9f1fc5501387730a57751981708c638e8c09cf1426e4d7f121fc",
+          "size": 23568,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_scale0.5": {
+          "files": 5,
+          "bytes": 92580,
+          "tree": "1431d0359ef2f0c7a11868951d71f8cddce8dad8d3c4ec86a614555e20805702",
+          "size": 23888,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_scale0.75": {
+          "files": 5,
+          "bytes": 83110,
+          "tree": "3ba55ea1752577e22c2d3e32b41f143455c4cc617a66add4ec53583f11bb29e3",
+          "size": 23352,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_scale1.25": {
+          "files": 5,
+          "bytes": 102435,
+          "tree": "1274267330d990b8a84c0bbd226dddc100e66fbaaa79e51882ceb90fc4c69c68",
+          "size": 23856,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_scale1.5": {
+          "files": 5,
+          "bytes": 91806,
+          "tree": "80135eac283160e1a127bd7897608c8406fc851fc7a50655b57989e1a20992b4",
+          "size": 23124,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_shift-1": {
+          "files": 5,
+          "bytes": 92615,
+          "tree": "843cb30808ab41b3478add63828cab99ccda2e7d3ad043d39c62c57484f6414e",
+          "size": 23320,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_shift-16": {
+          "files": 5,
+          "bytes": 82798,
+          "tree": "103e069dca917cc9641f21e868fb5b4e907904f089424574016b04f4da8eafbf",
+          "size": 23440,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_shift-32": {
+          "files": 5,
+          "bytes": 102289,
+          "tree": "35d0224cfa06927b07fe8f14e3c55606c9da49bcb5813a46917dcc78a5e962c0",
+          "size": 24796,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_shift-4": {
+          "files": 5,
+          "bytes": 92234,
+          "tree": "2f8780c1be28a9267b72795c16251dc2c3e6b309d3b982ddefb2dfa9f5cae6e1",
+          "size": 23756,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_shift-8": {
+          "files": 5,
+          "bytes": 90488,
+          "tree": "c6c15c8feced9323a6923649a0accecdb3dab3dfabcb43d04ed3da8905acf084",
+          "size": 22616,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_shift1": {
+          "files": 5,
+          "bytes": 91500,
+          "tree": "b1c269bf2fa367b38d68814dffd440491a0ffc2ed93936eec3a9b9fd6d5f6a94",
+          "size": 23872,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_shift16": {
+          "files": 5,
+          "bytes": 92541,
+          "tree": "ca8aeeffdcdf5632d9dde95c82960bd786b3009dd829818d7819374e8f7fa8d9",
+          "size": 24716,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_shift32": {
+          "files": 5,
+          "bytes": 83946,
+          "tree": "1a445156b69dc3a78b4ac6d8eed42df99dae77c0c00abdb3b331282048c9864a",
+          "size": 24216,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_shift4": {
+          "files": 5,
+          "bytes": 100762,
+          "tree": "8b536aafe3fd5f0ce54b5746f943d424bcde5e1d3873e883b39b861aae72e01d",
+          "size": 24232,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_shift8": {
+          "files": 5,
+          "bytes": 81494,
+          "tree": "c23609490e4ce61d5bbe2434ef2ba31ae00e1c7d914308459498e283eae9bc05",
+          "size": 21900,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_shortPost": {
+          "files": 5,
+          "bytes": 83190,
+          "tree": "5528c7a01f9711a4442f25dcfd7ca6f2b01dfbc58515acf8db93e58d73abd85d",
+          "size": 22004,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_shortPre": {
+          "files": 5,
+          "bytes": 73719,
+          "tree": "15a4662df86b93a5c15e130d0e05e37f5efd02a2e2bfd257b16ea289d5586cef",
+          "size": 23504,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_strongRedund": {
+          "files": 5,
+          "bytes": 52456,
+          "tree": "ac9e253ecea6fb10e4ac53fd8b555d032cf9b960977ce1b2b1791bf9e36ed972",
+          "size": 20396,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_time17": {
+          "files": 5,
+          "bytes": 103841,
+          "tree": "4f2bcfaabcd5b3965cd2133de510b5ae03367eb75190e22ee228e85f5c588941",
+          "size": 27708,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_time23": {
+          "files": 5,
+          "bytes": 74884,
+          "tree": "86c0263519c29d93265c7c29dcd3a7814905017f80cdc6bdcd9c99e24f8b00b8",
+          "size": 25164,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_time47": {
+          "files": 5,
+          "bytes": 83970,
+          "tree": "6eb28b861558d83aa4279a9039e9c115172b788c9fde87f5b46724398daf0a59",
+          "size": 25236,
+          "asset": "rca-pilot-01.zip"
+        },
+        "pair_uniform": {
+          "files": 5,
+          "bytes": 89067,
+          "tree": "7d894986fec076677000a34d4cbf08714e05bb674fe9647ab66991f766c1b8e0",
+          "size": 20740,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_align": {
+          "files": 5,
+          "bytes": 82567,
+          "tree": "148dd7565ebfe66ba7cfd6d875e2ebb25c9e01f6e2b0d8ee713a251c7a2e2aa7",
+          "size": 23368,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_both50": {
+          "files": 5,
+          "bytes": 71621,
+          "tree": "0cf494d923032b2b583c5ed6bdc30286ddca12dac8f8e6515ba61c03f9695c2f",
+          "size": 21612,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_cap128": {
+          "files": 5,
+          "bytes": 83099,
+          "tree": "f5a5bf77a3da63329ac603c8e9997b842bf2a786c94f9a7f57ee15d1532b18ea",
+          "size": 23252,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_cap32": {
+          "files": 5,
+          "bytes": 80847,
+          "tree": "a424ad4c1de68daff0e0dd65e5757a49679721c475ef9e117a0262152b2da10c",
+          "size": 16424,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_cap64": {
+          "files": 5,
+          "bytes": 82001,
+          "tree": "7470200ac4650ae8e2cecca6791ac0a58c6ee75143ff992de10bd3da2c897b31",
+          "size": 21940,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_clip10": {
+          "files": 5,
+          "bytes": 91461,
+          "tree": "1cf4e740ef0f36a66c9ad023068047161d3c3a9888c59a8441b946ab293bc994",
+          "size": 22892,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_clip20": {
+          "files": 5,
+          "bytes": 81559,
+          "tree": "2fbaedf17483438224f4bb4a9a633ef83f2834bbcf7ac3aa989e81f5dc4b2283",
+          "size": 21800,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_clip3": {
+          "files": 5,
+          "bytes": 102286,
+          "tree": "740a0cb5e247a0d5c65f4ff4605cd5bdf504baa900ea2c4e2d1b82b273db7d1d",
+          "size": 24012,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_clip5": {
+          "files": 5,
+          "bytes": 62217,
+          "tree": "0fdf1caa9bfa4a45c226d81e74ce59227eacae829b5fa99a4c72a741c11c8427",
+          "size": 21632,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_fineKV": {
+          "files": 5,
+          "bytes": 72837,
+          "tree": "62c781a1ac81dbf74500469da759724c9cf7ec1fdf168c76a4d93da0bd6adbcd",
+          "size": 22136,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_fineQ": {
+          "files": 5,
+          "bytes": 92797,
+          "tree": "42d5e2ca7ddcc3451dd1b6a00aaf9b8440e933db75d7dc074386c1682c9a5a54",
+          "size": 22776,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_fineRel": {
+          "files": 5,
+          "bytes": 63148,
+          "tree": "95ed99a42afa3bb53fd66144fb2a47702326f9c21b155f3b43f4c08e7bcda099",
+          "size": 21872,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_fineTime": {
+          "files": 5,
+          "bytes": 93912,
+          "tree": "cbb30d835256dd38e209ef1df3ceea92ad6bceb505f245a67a5dc19ccbc4ca6a",
+          "size": 23240,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_fixedRead": {
+          "files": 5,
+          "bytes": 92219,
+          "tree": "48ad078b9781be1ba460bafb267e1346e16be84ebfdca68d375957dd8cf0a14c",
+          "size": 21704,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_floor16": {
+          "files": 5,
+          "bytes": 82958,
+          "tree": "68037e5b65b81c710b70bcecd4468b99156548bb7ded53a374c15361779a5a55",
+          "size": 23164,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_floor32": {
+          "files": 5,
+          "bytes": 73229,
+          "tree": "6287b012f4b62e8b2ca3c71ce44b1df8ef02af3cee7c89233a51036c4b440cf9",
+          "size": 22596,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_floor8": {
+          "files": 5,
+          "bytes": 82759,
+          "tree": "b611530d132cb0e2a61664bfe68b59986da853c5662eeb59b345ea278828cd53",
+          "size": 22872,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_gain005": {
+          "files": 5,
+          "bytes": 91638,
+          "tree": "7558504fd3b1ab14e3fa9268dec8a927f4b7c7adfc041efa1ee41fca365666d2",
+          "size": 23028,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_gain010": {
+          "files": 5,
+          "bytes": 82541,
+          "tree": "68c677a5127cca86df0f99fa6435853ce17e0ab6ab96e2a17630bb68d5cdf82e",
+          "size": 22028,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_gain020": {
+          "files": 5,
+          "bytes": 92636,
+          "tree": "626919b0016201f4a40abc396a998757a5ed2947fc26b50bd900b0fe3fd907ea",
+          "size": 22944,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_kv50": {
+          "files": 5,
+          "bytes": 81341,
+          "tree": "7546ddf77dbe64d1c0509db7a5300b3feca34e9130474761b0e057d40d400122",
+          "size": 22712,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_lag150": {
+          "files": 5,
+          "bytes": 82408,
+          "tree": "aad740441e32003f2621d160d41d47abd6dbaac5d256fd8f91ef7cac02c49dec",
+          "size": 21956,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_lag50": {
+          "files": 5,
+          "bytes": 81871,
+          "tree": "90bf0f679f9558eae7d9fc9f176c8d34f773efacb1d552c3e11b0fbecf604926",
+          "size": 22116,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_longPost": {
+          "files": 5,
+          "bytes": 82696,
+          "tree": "cbcbab33e0ce95a464d3ead59d8237106521bbf852a9acb915fc5c08784b35d1",
+          "size": 22320,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_longPre": {
+          "files": 5,
+          "bytes": 83855,
+          "tree": "1afee64e6786a07ca606ede1921c11d9b2cee2b9a48af30f06316776a7888992",
+          "size": 22660,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_mass100": {
+          "files": 5,
+          "bytes": 95507,
+          "tree": "baa8146d1656e97407612f500231a18ab232d517101bf26da47b67c00db787fc",
+          "size": 26064,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_mass25": {
+          "files": 5,
+          "bytes": 72622,
+          "tree": "3afde0b86dceecec3f9854888ed1068f8b5fe2d9ad8114674e74b83f73e6db57",
+          "size": 22112,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_mass50": {
+          "files": 5,
+          "bytes": 93992,
+          "tree": "84f5cc59b2099c9aa69bd4c6853eb402b7d0e5fa7f506373a459279e5ef1b1f0",
+          "size": 24572,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_mm1": {
+          "files": 5,
+          "bytes": 80800,
+          "tree": "ddc092f845151987b251e7ee24d6db1fe7a9473608172e45b75a9cc3e275ff09",
+          "size": 22640,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_mm2": {
+          "files": 5,
+          "bytes": 90302,
+          "tree": "f1ba610f04f90d92c4c70d63fa77ef982bf1e5947130411c66d28db3b1f798c9",
+          "size": 22668,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noATF_shift-16": {
+          "files": 5,
+          "bytes": 87268,
+          "tree": "426097acc0493578b3e12c1653f07fdf828b655814d7815aed389b6e17f4e7c3",
+          "size": 23236,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noATF_shift-4": {
+          "files": 5,
+          "bytes": 74099,
+          "tree": "be7bc0a7ee864c1b18de3814de6ab4e74737f55717fbb8b36ef804ddf4d49c2a",
+          "size": 21428,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noATF_shift-8": {
+          "files": 5,
+          "bytes": 85443,
+          "tree": "8945a107601ce9658e360736e9bbd13be869077b5f6542421ce3d9a110eb695b",
+          "size": 22644,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noATF_shift16": {
+          "files": 5,
+          "bytes": 75823,
+          "tree": "20e353e9a8c401455cf00990c5ddc332c0ba3884a2feca6455c3ee9d34ce7a9d",
+          "size": 23140,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noATF_shift4": {
+          "files": 5,
+          "bytes": 84985,
+          "tree": "9519e61a4d0b721212b9c0d52b0f4d111171a048cdaa2aa67bcdd8797d1789a7",
+          "size": 23856,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noATF_shift8": {
+          "files": 5,
+          "bytes": 84679,
+          "tree": "011fd79442dbbc7d3c8f6eb280bc644864f16105f4fc1219bf689cd2f4daef9f",
+          "size": 22488,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noCarry": {
+          "files": 5,
+          "bytes": 82248,
+          "tree": "48738058a4fec2e100de846cdecb667dbfdf1beb94055bd8f20a6a6b0a528b3a",
+          "size": 21992,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noCompetition": {
+          "files": 5,
+          "bytes": 84810,
+          "tree": "a31024ce1269a7270cb0944cf756c28ef8955b9f7013c08748077e170228168c",
+          "size": 22300,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noFF": {
+          "files": 5,
+          "bytes": 89686,
+          "tree": "966ae615b5acee675d58326d870efa47667311f098acc9e52d723835d99800ac",
+          "size": 32452,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noGRU": {
+          "files": 5,
+          "bytes": 102080,
+          "tree": "18c46e3933dfa61bd8a7aa32848f2a2bd3d5eb065e543b055b5f40b6f6c854bf",
+          "size": 24032,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noLag": {
+          "files": 5,
+          "bytes": 91684,
+          "tree": "fa17038041978d701601af6fe177e0155bb28b9a24dcb66a981917469dce8c6c",
+          "size": 22512,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noMessage": {
+          "files": 5,
+          "bytes": 73362,
+          "tree": "fb11d2c3a3be0055fbe24c7604096267cd14bb661a72fb237c2c556c93eafd7c",
+          "size": 22668,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noRedund": {
+          "files": 5,
+          "bytes": 103797,
+          "tree": "0bc2313d5fdb3f02f49d86bc3dc4140940f62c87f58bd9dcfe6d67fe30808290",
+          "size": 24532,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noRelation": {
+          "files": 5,
+          "bytes": 93952,
+          "tree": "1fdd21a31f20ab27efa61fc7fefe4c372eb6a5332b1c7453285d340c71316844",
+          "size": 22952,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_noTemporal": {
+          "files": 5,
+          "bytes": 85093,
+          "tree": "926146e655d0d5dd15fd531f62d93b350138ea8e4b9ccb4702ee688342f247d1",
+          "size": 23748,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_pastOnly": {
+          "files": 5,
+          "bytes": 55433,
+          "tree": "1fb964bb3356af90a6af37c5140749ed51b8d3acebc4285379e77e3275c26b1c",
+          "size": 15716,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_perm17": {
+          "files": 5,
+          "bytes": 82208,
+          "tree": "5e3c052d831fe4134ba76a6c6d5a031f7e529c593ac3dd6a71fca775ce21c233",
+          "size": 22056,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_perm23": {
+          "files": 5,
+          "bytes": 82216,
+          "tree": "2eac0e19fb463229d4f43f0d06c37d1f2598189aa534dd386d1b2c4c06eb7ad8",
+          "size": 22124,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_perm47": {
+          "files": 5,
+          "bytes": 82005,
+          "tree": "61f115535393ec32e3f6cd44baac10486bea3e63cebbb93cffdb09630e7cdc6a",
+          "size": 22388,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_phase1": {
+          "files": 5,
+          "bytes": 72948,
+          "tree": "815095d18311faa6b4b203f2f2bbc8606de9260ee92454ba9217bb5452445f7e",
+          "size": 23240,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_phase2": {
+          "files": 5,
+          "bytes": 92937,
+          "tree": "1ba729b6b47f2b53be2be41d0087be242a30b3c09d67600763e497bd7afba856",
+          "size": 24208,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_phase3": {
+          "files": 5,
+          "bytes": 82462,
+          "tree": "efda08b55b68b27adf0214d763072ed4bf74a24231b83b6999a1703a0049d0e6",
+          "size": 23140,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_phase4": {
+          "files": 5,
+          "bytes": 83299,
+          "tree": "583740839387af35beafef2ed5d5a5a2cfcae847d95f96921b02f8badbbfe490",
+          "size": 23036,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_phase5": {
+          "files": 5,
+          "bytes": 92734,
+          "tree": "6fc070c6736736137c8905d29b370103d525a8c5b4b0c02ac8e105727a15b97c",
+          "size": 23608,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_phase6": {
+          "files": 5,
+          "bytes": 72736,
+          "tree": "8fcf66cd8e03be9d18001493794887f5d4ecadf83758f800f5d950d2e8ecfdfa",
+          "size": 22528,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_phase7": {
+          "files": 5,
+          "bytes": 82857,
+          "tree": "15935ef6006b21a7a0b33f0bf3cbc595b80c2a7b367b3b7acfc58fbc53e89be3",
+          "size": 22600,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_postOnly": {
+          "files": 5,
+          "bytes": 86445,
+          "tree": "d6ab82903a1d2393aec0d42e86b3e3f15ac95a14d85f1571638f145aa173df23",
+          "size": 23952,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_q25": {
+          "files": 5,
+          "bytes": 91044,
+          "tree": "87502be27577da4bdb3eac373df9d0f7d47b1e962c17b175f81c65be0dd778e1",
+          "size": 22928,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_q50": {
+          "files": 5,
+          "bytes": 51827,
+          "tree": "69c2a61415d66c617770f7b551d85be673d65d6b7b418e66d6ba5f5bf19b29f7",
+          "size": 20248,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_q75": {
+          "files": 5,
+          "bytes": 80370,
+          "tree": "a202695023dabcd73dc84170330d10ea34bdb30f49ad827b3668148a5179b60f",
+          "size": 22560,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_ref128": {
+          "files": 5,
+          "bytes": 82339,
+          "tree": "62a291af82d9e840213938a294f19ecbff33d508ea3479defc1297bda3a4408f",
+          "size": 21612,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_ref256": {
+          "files": 5,
+          "bytes": 62366,
+          "tree": "badc45c18bdb24ff8a7b934069c1e1260d6bdc9273088df29b3835c1bdc71734",
+          "size": 20668,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_ref32": {
+          "files": 5,
+          "bytes": 92220,
+          "tree": "162e453346514818142e1bac1841154e1d156ef3a968d88425a53ace86655e85",
+          "size": 23264,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_ref512": {
+          "files": 5,
+          "bytes": 92470,
+          "tree": "78b3f7d2fc9fc04e3fbc07fee2627a2a9637ab5009de580bf9576f48efc37e72",
+          "size": 22320,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_ref64": {
+          "files": 5,
+          "bytes": 72805,
+          "tree": "0d4e35697fc95f99e7f0812fe6602ed436db3426e0058601634629f2707aff88",
+          "size": 22200,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_rel25": {
+          "files": 5,
+          "bytes": 81864,
+          "tree": "1fd9b7f8af678a04223b51fa437635b9e6c07f4fe38d1e93d41f459a46735a7d",
+          "size": 22112,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_rel50": {
+          "files": 5,
+          "bytes": 81558,
+          "tree": "a865098193126c78dad2f6a7d26695671ce0d3485782d015ec22e9d6e650a0d3",
+          "size": 22396,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_rel75": {
+          "files": 5,
+          "bytes": 92569,
+          "tree": "409497881b986831c26bfa0246a20783a651e989c0b37c8c131ae607f1589829",
+          "size": 23088,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_route0": {
+          "files": 5,
+          "bytes": 92123,
+          "tree": "8672b05a8aaa038e940a734cf37cef1a2a3b98b334b2db77217cc91381029f00",
+          "size": 22960,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_routeEarly": {
+          "files": 5,
+          "bytes": 84677,
+          "tree": "7401e14c75809e97f8d0953310e9ac85e9bb0c0c434c1eb4c8e281e5c2830fa8",
+          "size": 22660,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_routeLate": {
+          "files": 5,
+          "bytes": 83946,
+          "tree": "5073ed9763303e4fcbbc55fd9b60ff7f5b10f321af45f39cba5ee267d0f56863",
+          "size": 22420,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_scale0.5": {
+          "files": 5,
+          "bytes": 83890,
+          "tree": "3fd82f7f1c4f8ee6cd89fe3b4585ea2393c6400e8b8b49b8a666eb8f1ec557b2",
+          "size": 23412,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_scale0.75": {
+          "files": 5,
+          "bytes": 83859,
+          "tree": "a685e3a073128ab8033b0e379a7def73232a29dc3ee913a0bc8971a415d80bec",
+          "size": 23224,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_scale1.25": {
+          "files": 5,
+          "bytes": 72628,
+          "tree": "e5aaed9e133235959aed3e53bf008fa538cd5635e6af6f9a8f127063237830d6",
+          "size": 21752,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_scale1.5": {
+          "files": 5,
+          "bytes": 103467,
+          "tree": "026cff5c398e349c5e9d07ac54efec67e636a5d3827ef18d0895c173eb07368a",
+          "size": 23348,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_shift-1": {
+          "files": 5,
+          "bytes": 83343,
+          "tree": "211b6c3bbdfcd94427828dabc64bf86a328dee1b41aeae233087a23d5ff00a75",
+          "size": 22868,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_shift-16": {
+          "files": 5,
+          "bytes": 74591,
+          "tree": "ba260c7afef1a6e67579aa93f970b6530dcb32ce7eb116aa6a23c02ba893e617",
+          "size": 22564,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_shift-32": {
+          "files": 5,
+          "bytes": 73704,
+          "tree": "719f9974810c27b2c4b6ea593792a426ab755869752285dbb585c660ce20a685",
+          "size": 21476,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_shift-4": {
+          "files": 5,
+          "bytes": 83660,
+          "tree": "f0f5b9bbe8c6c3b3119d533bb9f2d1f448aa65c90cff421eb31ac2c5ffdec859",
+          "size": 22692,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_shift-8": {
+          "files": 5,
+          "bytes": 103099,
+          "tree": "60bde0d769b64986acd79abb4574c316fe52f71f1538121a3d207cd639a7a515",
+          "size": 24620,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_shift1": {
+          "files": 5,
+          "bytes": 83165,
+          "tree": "6781ff42bc27fa260d7f1a52c3de7e6b306bb52393cee28cac6f2ee03d411a90",
+          "size": 23308,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_shift16": {
+          "files": 5,
+          "bytes": 83464,
+          "tree": "e1afed6f8fdc2573a6b953e5aed18eb326fefd935ba66d86e9080d69794dc956",
+          "size": 23448,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_shift32": {
+          "files": 5,
+          "bytes": 94540,
+          "tree": "9c97f7d492071974ccf7778102d52ae8093ccd60d20201bcd2738db453cdfb2b",
+          "size": 24344,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_shift4": {
+          "files": 5,
+          "bytes": 82094,
+          "tree": "a741271a6114c28ed13cc418aad13f2837eb9d4a7a814fb738e07c0a60537faf",
+          "size": 23216,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_shift8": {
+          "files": 5,
+          "bytes": 102772,
+          "tree": "d3048c30172b2e5ec72685d43e6c8151e6b51ea2db71e73ea367ee1d461dd7bf",
+          "size": 23784,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_shortPost": {
+          "files": 5,
+          "bytes": 83645,
+          "tree": "93cb322393796dbf2fde777912d0c18db8bd14c82b9b770f308466823d938e93",
+          "size": 22624,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_shortPre": {
+          "files": 5,
+          "bytes": 105575,
+          "tree": "6ec5da023b5e8e7ddc53cd88236c3d33eb53112e61b6aa6d31318531c8add027",
+          "size": 23740,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_strongRedund": {
+          "files": 5,
+          "bytes": 73389,
+          "tree": "be9968d4cc1afda15bc8ff79c5756f83056d64891f74afa0132513fcd71df6e7",
+          "size": 21080,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_time17": {
+          "files": 5,
+          "bytes": 86480,
+          "tree": "5a9deb290f3b5d94f462cef748c94839d1c242c2dbda97eea3c38d27e76e675a",
+          "size": 26852,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_time23": {
+          "files": 5,
+          "bytes": 107013,
+          "tree": "933ceceaeb94741e7e75a404346a31fa78fa3d7531e3d2ada76819d14973c439",
+          "size": 27988,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_time47": {
+          "files": 5,
+          "bytes": 86444,
+          "tree": "9f04e7b3526fd974f7eb7acec64b1cce0c2343b56b3cd2abcaaf19567586f06e",
+          "size": 26380,
+          "asset": "rca-pilot-01.zip"
+        },
+        "polarity_uniform": {
+          "files": 5,
+          "bytes": 90645,
+          "tree": "c9ca3dec6a35045fce1045dbe66db6830353df9310f4e2cc0542ee4315538ac8",
+          "size": 19512,
+          "asset": "rca-pilot-01.zip"
+        },
+        "randomSigns101": {
+          "files": 5,
+          "bytes": 82626,
+          "tree": "3a77ec74a920ce14aedc7508be9b1db88ad361f04f4dea978d9cb1a692655f87",
+          "size": 22932,
+          "asset": "rca-pilot-01.zip"
+        },
+        "randomSigns17": {
+          "files": 5,
+          "bytes": 82422,
+          "tree": "d3245912380bf70bd24db84adf699b908b3bce10018a7579ab7485b32bef30d7",
+          "size": 22692,
+          "asset": "rca-pilot-01.zip"
+        },
+        "randomSigns23": {
+          "files": 5,
+          "bytes": 82423,
+          "tree": "786420da354912dda7763471806075f2e6badaaceadc7862d67e138e0013f4d3",
+          "size": 22740,
+          "asset": "rca-pilot-01.zip"
+        },
+        "randomSigns47": {
+          "files": 5,
+          "bytes": 92282,
+          "tree": "893162212c70e5f1a454b3c8dadad165ff84db96429be981b8e14f636f78e13d",
+          "size": 24036,
+          "asset": "rca-pilot-01.zip"
+        },
+        "randomSigns71": {
+          "files": 5,
+          "bytes": 83076,
+          "tree": "ba420501a7ade98aee33f20ffc676aad15ded6ddff8d7675757cf58bf0d7d00c",
+          "size": 23052,
+          "asset": "rca-pilot-01.zip"
+        },
+        "_tables": {
+          "files": 18,
+          "bytes": 42050202,
+          "tree": "d00e9dfebb2fcaa0a170dbbb32788dabaa8b603ccbd4c77654db28f26edd1fd7",
+          "size": 4673844,
+          "asset": "rca-pilot-01.zip"
+        }
+      }
+    },
+    "locked": {
+      "runtime": "eyJjb2RlIjogIjlkZTRjYmRiNzA3NzA0MzA2MWI0YTc4YjJiZTdmMzljYmM3M2RiMGQxZjQ3ZWI4Y2M1MDVkYWQ2ZmM5MzZlMGQiLCAiZGV2aWNlIjogImN1ZGEiLCAiZmlsZXMiOiBbIjA2ZTA4NzAyZjRiODA1NWU0M2Q0M2ZmOWZkNzY0NzNmNjI5ZGY4MmFlMDNiZWI2YzJkMTFlYjIzNzA0ODYxNjIiLCAiODZjNmEwZWQ4YjRiMzQ1ODhiMGQyOTk5ZDAyZmQ3NjQ1OTdmNzIxOTFjMDRhNmQzZGVhOTdlODIzMDYwMTNlNiIsICI2YzhlZTM4YjkxZTMyYjk5Y2Y1MGIyZmM5OWM5NTcxYzE3NDZkZDU4YTkwMTM1MWQ0Nzc0NjM4YjdjZjUwMDc5Il0sICJncHUiOiAiTlZJRElBIEgxMDAgUENJZSIsICJudW1weSI6ICIyLjIuNiIsICJwb3J0YWJsZSI6IGZhbHNlLCAicmVjb3JkX2RyaWZ0IjogZmFsc2UsICJ0b3JjaCI6ICIyLjEwLjArY3UxMjgiLCAid2VpZ2h0IjogIjg1MzQ1ODQwZjAyOGIzZjY5YjcxYzdkNzZjMjBhNjM3MWJmOTZlMmE1MmVlZDg2M2M2MmU3ODUwNDY3ODMzMjQifQ==",
+      "arms": {
+        "pair": {
+          "files": 5,
+          "bytes": 84180,
+          "tree": "85bb1eaa7e02258b855125876d1eae4a9812ae7cabf31702b2722a51ae1e9d84",
+          "size": 26484,
+          "asset": "rca-locked-01.zip"
+        },
+        "pair_noATF": {
+          "files": 5,
+          "bytes": 97125,
+          "tree": "9746a0b1a83b9007300bb64836f8624f27912809255a46038404cded09627716",
+          "size": 28500,
+          "asset": "rca-locked-01.zip"
+        },
+        "polarity": {
+          "files": 5,
+          "bytes": 74041,
+          "tree": "3014c3590fdf8231fd50e8f7d51b3233b8efad7249e75acf84baa54be93b74d3",
+          "size": 24888,
+          "asset": "rca-locked-01.zip"
+        },
+        "polarity_noATF": {
+          "files": 5,
+          "bytes": 98858,
+          "tree": "f52a4e4e078ac8ccb12948b98517aea46081f04801382e3275a9a8246b503680",
+          "size": 27800,
+          "asset": "rca-locked-01.zip"
+        },
+        "_tables": {
+          "files": 8,
+          "bytes": 558174,
+          "tree": "4dd760279a4198996c3be0dc1d89dea7abc6e40ae852fb28820575f326073a65",
+          "size": 67172,
+          "asset": "rca-locked-01.zip"
+        }
+      }
+    },
+    "wide": {
+      "runtime": "eyJjb2RlIjogIjlkZTRjYmRiNzA3NzA0MzA2MWI0YTc4YjJiZTdmMzljYmM3M2RiMGQxZjQ3ZWI4Y2M1MDVkYWQ2ZmM5MzZlMGQiLCAiZGV2aWNlIjogImN1ZGEiLCAiZmlsZXMiOiBbIjA2ZTA4NzAyZjRiODA1NWU0M2Q0M2ZmOWZkNzY0NzNmNjI5ZGY4MmFlMDNiZWI2YzJkMTFlYjIzNzA0ODYxNjIiLCAiODZjNmEwZWQ4YjRiMzQ1ODhiMGQyOTk5ZDAyZmQ3NjQ1OTdmNzIxOTFjMDRhNmQzZGVhOTdlODIzMDYwMTNlNiIsICI2YzhlZTM4YjkxZTMyYjk5Y2Y1MGIyZmM5OWM5NTcxYzE3NDZkZDU4YTkwMTM1MWQ0Nzc0NjM4YjdjZjUwMDc5Il0sICJncHUiOiAiTlZJRElBIEgxMDAgUENJZSIsICJudW1weSI6ICIyLjIuNiIsICJwb3J0YWJsZSI6IGZhbHNlLCAicmVjb3JkX2RyaWZ0IjogZmFsc2UsICJ0b3JjaCI6ICIyLjEwLjArY3UxMjgiLCAid2VpZ2h0IjogIjg1MzQ1ODQwZjAyOGIzZjY5YjcxYzdkNzZjMjBhNjM3MWJmOTZlMmE1MmVlZDg2M2M2MmU3ODUwNDY3ODMzMjQifQ==",
+      "arms": {
+        "pair": {
+          "files": 5,
+          "bytes": 2625775,
+          "tree": "c4cea4a20c60a6c4c9ed71cec55d477513448300904397fe6ae3fcdb66e6fbc4",
+          "size": 778564,
+          "asset": "rca-wide-01.zip"
+        },
+        "pair_noATF": {
+          "files": 5,
+          "bytes": 2642779,
+          "tree": "fd3e609c64c9e95d66055fa99df881137d7a168950242e6a67172eb34dff39a2",
+          "size": 738244,
+          "asset": "rca-wide-01.zip"
+        },
+        "polarity": {
+          "files": 5,
+          "bytes": 2650276,
+          "tree": "056d92c20c3a4bbfeb5d4989d33c14f2c428c9756771eea78a028ee10618b767",
+          "size": 770856,
+          "asset": "rca-wide-01.zip"
+        },
+        "polarity_noATF": {
+          "files": 5,
+          "bytes": 2660773,
+          "tree": "a9264efd25310e3dd03fa84d5c7b7ba3f68a073d266bbd27c4def496d40c7096",
+          "size": 750512,
+          "asset": "rca-wide-01.zip"
+        },
+        "_tables": {
+          "files": 8,
+          "bytes": 9628910,
+          "tree": "62a99faa104fb77e26f7b12f8a30888249c06216ef86280a01bd8034f88d5f48",
+          "size": 1840832,
+          "asset": "rca-wide-01.zip"
+        }
+      }
+    },
+    "deep": {
+      "runtime": "eyJjb2RlIjogIjlkZTRjYmRiNzA3NzA0MzA2MWI0YTc4YjJiZTdmMzljYmM3M2RiMGQxZjQ3ZWI4Y2M1MDVkYWQ2ZmM5MzZlMGQiLCAiZGV2aWNlIjogImN1ZGEiLCAiZmlsZXMiOiBbIjA2ZTA4NzAyZjRiODA1NWU0M2Q0M2ZmOWZkNzY0NzNmNjI5ZGY4MmFlMDNiZWI2YzJkMTFlYjIzNzA0ODYxNjIiLCAiODZjNmEwZWQ4YjRiMzQ1ODhiMGQyOTk5ZDAyZmQ3NjQ1OTdmNzIxOTFjMDRhNmQzZGVhOTdlODIzMDYwMTNlNiIsICI2YzhlZTM4YjkxZTMyYjk5Y2Y1MGIyZmM5OWM5NTcxYzE3NDZkZDU4YTkwMTM1MWQ0Nzc0NjM4YjdjZjUwMDc5Il0sICJncHUiOiAiTlZJRElBIEgxMDAgUENJZSIsICJudW1weSI6ICIyLjIuNiIsICJwb3J0YWJsZSI6IGZhbHNlLCAicmVjb3JkX2RyaWZ0IjogZmFsc2UsICJ0b3JjaCI6ICIyLjEwLjArY3UxMjgiLCAid2VpZ2h0IjogIjg1MzQ1ODQwZjAyOGIzZjY5YjcxYzdkNzZjMjBhNjM3MWJmOTZlMmE1MmVlZDg2M2M2MmU3ODUwNDY3ODMzMjQifQ==",
+      "arms": {
+        "pair": {
+          "files": 5,
+          "bytes": 36094418,
+          "tree": "f233b1dc363623c3deceb7760104b0ed83dca500ce587704c22a825811ae5ab0",
+          "size": 8235660,
+          "asset": "rca-deep-01.zip"
+        },
+        "pair_noATF": {
+          "files": 5,
+          "bytes": 36316713,
+          "tree": "0e1c81a8117d62de64b11f5e13272a886c2e1f2ba3324fe80b9f8b49a5f59eb6",
+          "size": 7643740,
+          "asset": "rca-deep-01.zip"
+        },
+        "polarity": {
+          "files": 5,
+          "bytes": 36311497,
+          "tree": "925c9a01c30e7b728d8bdbd907440a06ecb8d33f4c5fcb9818251f1cfdefa52a",
+          "size": 8082568,
+          "asset": "rca-deep-01.zip"
+        },
+        "polarity_noATF": {
+          "files": 5,
+          "bytes": 36145678,
+          "tree": "c1e0f2de7c0390bac068e203c38a78e68b792bc691f4d5c1bdf44de0e7ccd5d3",
+          "size": 7616444,
+          "asset": "rca-deep-01.zip"
+        },
+        "_tables": {
+          "files": 14,
+          "bytes": 129390110,
+          "tree": "23b8928bd3c4e86e1dce6fc8bef046480a54bb2bf4ba85252d412eaa7535b66c",
+          "size": 19510808,
+          "asset": "rca-deep-02.zip"
+        }
+      }
+    }
+  }
+}
